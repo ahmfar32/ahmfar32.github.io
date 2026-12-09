@@ -7,7 +7,7 @@
 
 
 
-const BRAND='MCServerHost';
+const BRAND='Mightycraft';
 const NOINDEX='noindex, nofollow';
 
 const NOINDEX_FOLLOW='noindex, follow';
@@ -22,7 +22,7 @@ return[page,section,BRAND].filter(Boolean).join(' | ');
 
 
 function localizedTitle(page){
-return page.includes(BRAND)?page:buildTitle(page);
+return/(MCServerHost|Mightycraft)/i.test(page)?page:buildTitle(page);
 }
 
 
@@ -86,9 +86,9 @@ return{
 
 const HUB_META={
 '/':{
-title:'MCServerHost: Free Minecraft Server Hosting',
+title:'Mightycraft:ServerHost',
 description:
-'MCServerHost gives you a free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel.',
+'Mightycraft gives you a free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel.',
 },
 '/products':{
 title:buildTitle('Minecraft Server Hosting Plans'),
