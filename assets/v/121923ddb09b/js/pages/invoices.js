@@ -1160,7 +1160,7 @@ function InvoiceDocument({ t, invoice }) {
     <article class="mcsh-bl-doc" aria-label=${t('bill.doc.label', { number })}>
       <div class="mcsh-bl-doc-head">
         <div class="mcsh-bl-issuer">
-          <img src="/assets/images/logo-128.webp" alt="" width="36" height="36" />
+          <img src="/assets/images/logo-128.png" alt="" width="36" height="36" />
           <div>
             <p class="mcsh-bl-issuer-name" translate="no">${branding.company_name || ''}</p>
             <p class="mcsh-bl-issuer-sub">${branding.support_email || ''}</p>

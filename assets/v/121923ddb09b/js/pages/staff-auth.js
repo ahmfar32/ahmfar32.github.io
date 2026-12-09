@@ -82,7 +82,7 @@ function StaffGate({ title, lede, children, foot, wide = false }) {
     <div class="mcsh-staff-gate">
       <aside class="mcsh-staff-gate__rail">
         <a class="mcsh-staff-brand mcsh-staff-gate__brand" href="/" onClick=${go('/')}>
-          <img src="/assets/images/logo-128.webp" alt="" width="28" height="28" />
+          <img src="/assets/images/logo-128.png" alt="" width="28" height="28" />
           <span class="mcsh-staff-mark">Staff</span>
           <span class="mcsh-staff-gate__brand-name">MCServerHost</span>
         </a>

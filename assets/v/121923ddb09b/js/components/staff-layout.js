@@ -475,7 +475,7 @@ export function StaffLayout({ children }) {
           onClick=${() => setDrawerOpen(true)}
         />
         <a class="mcsh-staff-brand" href="/staff" onMouseEnter=${() => prefetchRoute('/staff')} onClick=${go('/staff')}>
-          <img src="/assets/images/logo-128.webp" alt="" width="28" height="28" />
+          <img src="/assets/images/logo-128.png" alt="" width="28" height="28" />
           <span class="mcsh-staff-mark">Staff</span>
           <span class="mcsh-staff-brand__name">MCServerHost</span>
         </a>

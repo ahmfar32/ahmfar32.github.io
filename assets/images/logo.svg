@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="MightyCraft">
+  <rect width="1024" height="1024" rx="220" fill="#0A0A0A"/>
+  <polygon points="512,230 770,380 512,530 254,380" fill="#35F08A"/>
+  <polygon points="254,380 512,530 512,830 254,680" fill="#16C766"/>
+  <polygon points="512,530 770,380 770,680 512,830" fill="#0B9C52"/>
+  <polygon points="540,550 455,700 518,700 487,800 596,655 532,655" fill="#FFFFFF"/>
+</svg>

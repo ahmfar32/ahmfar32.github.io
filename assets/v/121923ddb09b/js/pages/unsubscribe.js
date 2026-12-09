@@ -42,7 +42,7 @@ function Frame({ children }) {
   return html`
     <main class="mcsh-auth">
       <div class="mcsh-auth__col">
-        <a class="mcsh-auth__logo" href="/"><img src="/assets/images/logo-128.webp" alt="MCServerHost" width="40" height="40" /></a>
+        <a class="mcsh-auth__logo" href="/"><img src="/assets/images/logo-128.png" alt="MCServerHost" width="40" height="40" /></a>
         ${children}
       </div>
     </main>

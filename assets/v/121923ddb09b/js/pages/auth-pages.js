@@ -62,7 +62,7 @@ return html`
       </a>
       <div class=${wide?'mcsh-auth__col mcsh-auth__col--wide':'mcsh-auth__col'}>
         <a class="mcsh-auth__logo" href="/" onClick=${go('/')}>
-          <img src="/assets/images/logo-128.webp" alt="MCServerHost" width="40" height="40" />
+          <img src="/assets/images/logo-128.png" alt="MCServerHost" width="40" height="40" />
         </a>
         ${children}
       </div>

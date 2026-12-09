@@ -451,7 +451,7 @@ link:{label:SUPPORT_EMAIL,href:`mailto:${SUPPORT_EMAIL}`},
 icon:'life-buoy',
 title:'Discord Community',
 body:'Join our Discord for real-time support and community discussions.',
-link:{label:'discord.gg/mcserverhost',href:DISCORD_URL,external:true},
+link:{label:'discord.gg/z6NbNNf59B',href:DISCORD_URL,external:true},
 },
 ];
 

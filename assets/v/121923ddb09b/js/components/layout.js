@@ -49,7 +49,7 @@ const html = htm.bind(h);
 const tn = useT('navigation');
 const tc = useT('common');
 
-export const DISCORD_URL = 'https://discord.gg/mcserverhost';
+export const DISCORD_URL = 'https://discord.gg/z6NbNNf59B';
 
 /**
  * The logo at the boot shell's own address, which carries the versioned
@@ -58,7 +58,7 @@ export const DISCORD_URL = 'https://discord.gg/mcserverhost';
  */
 let logo = null;
 function logoSrc() {
-  if (!logo) logo = `${assetPrefix()}/images/logo-128.webp`;
+  if (!logo) logo = `${assetPrefix()}/images/logo-128.png`;
   return logo;
 }
 

@@ -150,7 +150,7 @@ export function MethodMark({ id }) {
     return html`
       <img
         class="mcsh-paymark mcsh-paymark--brand"
-        src="/assets/images/logo-128.webp"
+        src="/assets/images/logo-128.png"
         alt=""
         width="22"
         height="22"
