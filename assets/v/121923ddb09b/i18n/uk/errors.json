@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Щось пішло не так",
+    "reloadPage": "Перезавантажити сторінку"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Сторінку не знайдено",
+    "description": "Сторінки, яку ви шукаєте, не існує, або її переміщено.",
+    "goHome": "На головну",
+    "getHelpOnDiscord": "Отримати допомогу в Discord",
+    "needAssistance": "Потрібна допомога? Наша спільнота готова допомогти!",
+    "logoAlt": "Логотип MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Ми скоро повернемося",
+    "description": "На MCServerHost тривають планові технічні роботи, щоб зробити сервіс кращим для вас.",
+    "backIn": "Повернемося через",
+    "days": "Дні",
+    "hours": "Години",
+    "minutes": "Хвилини",
+    "seconds": "Секунди",
+    "utc": "UTC",
+    "yourTimezone": "Ваш часовий пояс",
+    "updatesInfo": "Новини та інформація:",
+    "joinDiscord": "Приєднатися до нашого сервера Discord",
+    "thankYou": "Дякуємо за терпіння та розуміння."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Нам не вдалося це знайти",
+    "linkMayHaveExpired": "Термін дії посилання міг закінчитися, або воно належить іншому акаунту.",
+    "goToYourAccount": "Перейти до акаунта",
+    "takingYouThere": "Переходимо туди…"
+  },
+  "load": {
+    "title": "Це не завантажилося",
+    "body": "Щось пішло не так з нашого боку.",
+    "tryAgain": "Спробувати ще раз"
+  },
+  "route": {
+    "couldNotLoad": "Не вдалося завантажити цю сторінку",
+    "checkConnection": "Перевірте з’єднання та спробуйте ще раз.",
+    "retry": "Повторити",
+    "takingYouToStaffSignIn": "Переходимо до входу для команди…",
+    "takingYouToLogIn": "Переходимо до входу…"
+  },
+  "download": {
+    "incomplete": "Завантаження не завершено ({{got}} з {{expected}} байтів)"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Ceva nu a mers bine",
+    "reloadPage": "Reîncarcă pagina"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Pagina nu a fost găsită",
+    "description": "Pagina pe care o cauți nu există sau a fost mutată.",
+    "goHome": "Înapoi acasă",
+    "getHelpOnDiscord": "Cere ajutor pe Discord",
+    "needAssistance": "Ai nevoie de ajutor? Comunitatea noastră te poate ajuta!",
+    "logoAlt": "Logo MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Revenim imediat",
+    "description": "MCServerHost este în prezent în mentenanță programată, ca să-ți îmbunătățim experiența.",
+    "backIn": "Revenim în",
+    "days": "Zile",
+    "hours": "Ore",
+    "minutes": "Minute",
+    "seconds": "Secunde",
+    "utc": "UTC",
+    "yourTimezone": "Fusul tău orar",
+    "updatesInfo": "Pentru noutăți și informații:",
+    "joinDiscord": "Intră pe serverul nostru de Discord",
+    "thankYou": "Îți mulțumim pentru răbdare și înțelegere."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Nu am găsit asta",
+    "linkMayHaveExpired": "Linkul poate să fi expirat sau poate aparține altui cont.",
+    "goToYourAccount": "Mergi la contul tău",
+    "takingYouThere": "Te ducem acolo…"
+  },
+  "load": {
+    "title": "Asta nu s-a încărcat",
+    "body": "Ceva nu a mers bine din partea noastră.",
+    "tryAgain": "Încearcă din nou"
+  },
+  "route": {
+    "couldNotLoad": "Nu s-a putut încărca această pagină",
+    "checkConnection": "Verifică-ți conexiunea și încearcă din nou.",
+    "retry": "Încearcă din nou",
+    "takingYouToStaffSignIn": "Te ducem la autentificarea pentru echipă…",
+    "takingYouToLogIn": "Te ducem la autentificare…"
+  },
+  "download": {
+    "incomplete": "Descărcare incompletă ({{got}} din {{expected}} octeți)"
+  }
+}

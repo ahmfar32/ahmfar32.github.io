@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "Trang chủ",
+    "createServer": "Tạo máy chủ",
+    "serverList": "Danh sách máy chủ",
+    "community": "Cộng đồng",
+    "account": "Tài khoản",
+    "wallet": "Ví",
+    "servers": "Máy chủ",
+    "staffConsole": "Console đội ngũ",
+    "signOut": "Đăng xuất",
+    "login": "Đăng nhập",
+    "signUp": "Đăng ký",
+    "accountSettings": "Khu vực khách hàng",
+    "viewAllServers": "Xem tất cả máy chủ",
+    "viewAllCount": "Xem tất cả {{count}} máy chủ",
+    "myServers": "Máy chủ của tôi",
+    "openMainMenu": "Mở menu chính",
+    "noAddress": "Không có địa chỉ",
+    "addressNotSet": "Chưa đặt địa chỉ",
+    "externalServers": "Máy chủ bên ngoài",
+    "support": "Hỗ trợ",
+    "snapshots": "Bản chụp nhanh",
+    "noServersYet": "Chưa có máy chủ nào"
+  },
+  "discordBanner": {
+    "message": "Tham gia cộng đồng Discord của chúng tôi để nhận hỗ trợ, tin cập nhật và các sự kiện độc quyền!",
+    "messageMobile": "Tham gia máy chủ Discord của chúng tôi ngay hôm nay",
+    "joinNow": "Tham gia ngay",
+    "joinMobile": "Tham gia",
+    "dismiss": "Ẩn biểu ngữ"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "Đang tải…",
+    "backToHome": "Quay lại trang chủ"
+  },
+  "community": {
+    "forums": "Diễn đàn",
+    "members": "Thành viên",
+    "serverList": "Danh sách máy chủ",
+    "search": "Tìm kiếm"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "en": "Tiếng Anh",
+    "nl": "Tiếng Hà Lan",
+    "ru": "Tiếng Nga",
+    "es": "Tiếng Tây Ban Nha",
+    "fr": "Tiếng Pháp",
+    "de": "Tiếng Đức",
+    "pl": "Tiếng Ba Lan",
+    "pt": "Tiếng Bồ Đào Nha",
+    "cs": "Tiếng Séc",
+    "hi": "Tiếng Hindi",
+    "tr": "Tiếng Thổ Nhĩ Kỳ",
+    "it": "Tiếng Ý",
+    "bg": "Tiếng Bulgaria",
+    "vi": "Tiếng Việt",
+    "id": "Tiếng Indonesia",
+    "uk": "Tiếng Ukraina",
+    "ro": "Tiếng Romania",
+    "ar": "Tiếng Ả Rập",
+    "searchPlaceholder": "Tìm ngôn ngữ...",
+    "noResults": "Không tìm thấy ngôn ngữ nào",
+    "autoDetected": "Tự động nhận diện từ trình duyệt của bạn"
+  },
+  "languageBanner": {
+    "message": "Trang này cũng có bằng ngôn ngữ: {{language}}.",
+    "switch": "Chuyển sang {{language}}",
+    "dismiss": "Ẩn"
+  },
+  "currency": {
+    "label": "Tiền tệ",
+    "menuTitle": "Tiền tệ hiển thị",
+    "trigger": "Tiền tệ: {{name}} ({{code}})",
+    "note": "Giá hiển thị bằng loại tiền này chỉ là ước tính. Bạn thanh toán bằng chính loại tiền này. Hóa đơn và tín dụng vẫn tính bằng đô la Mỹ.",
+    "updateFailed": "Chúng tôi không thể đổi tiền tệ của bạn. Vui lòng thử lại."
+  },
+  "footer": {
+    "tagline": "Dịch vụ máy chủ Minecraft cao cấp với hiệu năng vượt trội, độ tin cậy cao và hỗ trợ 24/7.",
+    "allRightsReserved": "Bảo lưu mọi quyền.",
+    "tradingName": "MCServerHost là tên thương mại của Coritan LLC.",
+    "languages": "Ngôn ngữ",
+    "sections": {
+      "services": "Dịch vụ",
+      "community": "Cộng đồng",
+      "resources": "Tài nguyên",
+      "company": "Công ty",
+      "legal": "Pháp lý"
+    },
+    "links": {
+      "minecraftHosting": "Hosting máy chủ Minecraft",
+      "freeMinecraftHosting": "Hosting máy chủ Minecraft miễn phí",
+      "dedicatedServers": "Máy chủ chuyên dụng",
+      "accountArea": "Khu vực tài khoản",
+      "serverDashboard": "Bảng điều khiển máy chủ",
+      "communityForums": "Diễn đàn cộng đồng",
+      "minecraftServerList": "Danh sách máy chủ Minecraft",
+      "memberList": "Danh sách thành viên",
+      "guides": "Hướng dẫn",
+      "members": "Thành viên",
+      "careers": "Tuyển dụng",
+      "downloads": "Tải xuống",
+      "serviceStatus": "Trạng thái hệ thống",
+      "termsOfService": "Điều khoản dịch vụ",
+      "privacyPolicy": "Chính sách quyền riêng tư",
+      "refundPolicy": "Chính sách hoàn tiền",
+      "paynowTos": "Điều khoản PayNow",
+      "support": "Hỗ trợ",
+      "contactUs": "Liên hệ"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript đang tắt",
+      "body": "Bạn đang xem phiên bản đơn giản của trang này. Đăng nhập và đặt hàng cần có JavaScript. Hãy bật JavaScript cho trang web này rồi tải lại trang."
+    },
+    "needed": {
+      "title": "Trang này cần JavaScript",
+      "body": "Trang này đăng nhập cho bạn và tải tài khoản của bạn trong trình duyệt. Hãy bật JavaScript cho trang web này rồi tải lại trang."
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: dịch vụ máy chủ Minecraft chạy ổn định, không rắc rối",
+    "home": {
+      "title": "Hosting máy chủ Minecraft miễn phí",
+      "description": "MCServerHost cung cấp máy chủ Minecraft miễn phí và gói trả phí từ 2 GB đến 64 GB, có chống DDoS, thiết lập tức thì và bảng điều khiển đầy đủ."
+    },
+    "products": {
+      "title": "Thuê máy chủ Minecraft: gói hosting",
+      "description": "Gói máy chủ Minecraft từ 2 GB đến 64 GB, chạy trên phần cứng Tiết kiệm hoặc Hiệu năng cao. Mỗi gói đều có Paper, Fabric, Forge, Bedrock và proxy."
+    },
+    "create-free-server": {
+      "title": "Tạo máy chủ Minecraft miễn phí",
+      "description": "Tạo máy chủ Minecraft miễn phí với 4 GB RAM và chống DDoS. Không cần thẻ. Bạn có thể chuyển sang gói trả phí bất cứ khi nào thế giới của bạn lớn thêm."
+    },
+    "status": {
+      "title": "Trạng thái hệ thống",
+      "description": "Xem tải, bộ nhớ và ổ đĩa đang dùng của mọi node MCServerHost theo thời gian thực, nhóm theo vị trí, và đọc mọi sự cố đang diễn ra."
+    },
+    "community": {
+      "title": "Cộng đồng Minecraft",
+      "description": "Tìm máy chủ Minecraft để tham gia, đọc hướng dẫn của người chơi và trò chuyện cùng mọi người. Khung chat này cũng có trong máy chủ Discord của chúng tôi."
+    },
+    "community-servers": {
+      "title": "Danh sách máy chủ Minecraft | Cộng đồng",
+      "description": "Máy chủ Minecraft công khai bạn có thể tham gia ngay, kèm số người chơi trực tiếp, đánh giá từ người chơi và một địa chỉ để sao chép."
+    },
+    "community-guides": {
+      "title": "Hướng dẫn Minecraft từ người chơi | Cộng đồng",
+      "description": "Hướng dẫn thiết lập từng bước, mẹo về mod và hiệu năng, cùng cách làm cho máy chủ, do chính những người vận hành máy chủ Minecraft viết."
+    },
+    "community-guides-new": {
+      "title": "Viết hướng dẫn | Hướng dẫn",
+      "description": "Viết hướng dẫn cho cộng đồng. Bản nháp được giữ riêng tư cho đến khi đội ngũ phê duyệt."
+    },
+    "community-guides-mine": {
+      "title": "Bài viết của tôi | Hướng dẫn",
+      "description": "Bản nháp, hướng dẫn đã đăng của bạn và mọi thứ còn đang chờ đội ngũ xem xét."
+    },
+    "community-guides-moderation": {
+      "title": "Kiểm duyệt | Hướng dẫn",
+      "description": "Hướng dẫn và bình luận đang chờ người kiểm duyệt xem xét."
+    },
+    "minecraft-server-list": {
+      "title": "Danh sách máy chủ Minecraft | Cộng đồng",
+      "description": "Máy chủ Minecraft công khai bạn có thể tham gia ngay, kèm số người chơi trực tiếp, đánh giá từ người chơi và một địa chỉ để sao chép."
+    },
+    "downloads": {
+      "title": "Tải xuống",
+      "description": "Tải xuống plugin MCSH và các công cụ khác giúp bạn quản lý, theo dõi và mở rộng máy chủ Minecraft của mình trên MCServerHost."
+    },
+    "careers": {
+      "title": "Tuyển dụng",
+      "description": "Gia nhập đội ngũ hỗ trợ MCServerHost và giúp đỡ chủ máy chủ Minecraft. Chúng tôi có giờ làm linh hoạt, làm việc từ xa và hosting máy chủ miễn phí."
+    },
+    "email": {
+      "title": "Hosting email và SMTP relay",
+      "description": "Hộp thư trên tên miền riêng với webmail và IMAP, cùng SMTP relay có sự kiện gửi thư cho máy chủ và ứng dụng của bạn. Gói relay tính phí hàng tháng."
+    },
+    "object-storage": {
+      "title": "Lưu trữ đối tượng tương thích S3",
+      "description": "Lưu trữ tương thích S3 cho bản sao lưu, media và tệp tĩnh, có bucket, khóa truy cập và trình duyệt tệp. Bạn trả phí theo dung lượng lưu và số yêu cầu."
+    },
+    "refund-policy": {
+      "title": "Chính sách hoàn tiền",
+      "description": "Khi nào MCServerHost hoàn tiền một khoản thanh toán, tín dụng hạ cấp hoạt động ra sao, và điều gì xảy ra với dịch vụ bị tạm ngưng."
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "description": "Cách liên hệ với MCServerHost, và công ty đứng sau dịch vụ này."
+    },
+    "tos": {
+      "title": "Điều khoản dịch vụ",
+      "description": "Điều khoản dịch vụ của MCServerHost, gồm tài khoản, hosting, thanh toán, việc sử dụng được phép và tính sẵn sàng của dịch vụ."
+    },
+    "privacy": {
+      "title": "Chính sách quyền riêng tư",
+      "description": "Cách MCServerHost thu thập, sử dụng và bảo vệ dữ liệu tài khoản, thanh toán và dịch vụ."
+    },
+    "login": {
+      "title": "Đăng nhập",
+      "description": "Đăng nhập vào MCServerHost."
+    },
+    "signup": {
+      "title": "Tạo tài khoản",
+      "description": "Tạo tài khoản MCServerHost và khởi chạy máy chủ đầu tiên của bạn."
+    },
+    "forgot-password": {
+      "title": "Quên mật khẩu",
+      "description": "Đặt lại mật khẩu MCServerHost của bạn."
+    },
+    "reset-password": {
+      "title": "Đặt lại mật khẩu",
+      "description": "Chọn mật khẩu MCServerHost mới."
+    },
+    "verify-email": {
+      "title": "Xác minh email",
+      "description": "Xác nhận địa chỉ email MCServerHost của bạn."
+    },
+    "servers": {
+      "title": "Máy chủ",
+      "description": "Máy chủ MCServerHost của bạn."
+    },
+    "account": {
+      "title": "Khu vực khách hàng",
+      "description": "Cài đặt tài khoản."
+    },
+    "account-invoices": {
+      "title": "Hóa đơn | Khu vực khách hàng",
+      "description": "Hóa đơn của bạn."
+    },
+    "account-auto-pay": {
+      "title": "Tự động thanh toán | Khu vực khách hàng",
+      "description": "Thanh toán định kỳ và lịch thanh toán."
+    },
+    "account-profile": {
+      "title": "Cài đặt hồ sơ | Khu vực khách hàng",
+      "description": "Thông tin tài khoản và tùy chọn của bạn."
+    },
+    "support": {
+      "title": "Hỗ trợ",
+      "description": "Phiếu hỗ trợ MCServerHost."
+    },
+    "support-tickets": {
+      "title": "Phiếu hỗ trợ | Hỗ trợ",
+      "description": "Phiếu hỗ trợ MCServerHost của bạn."
+    },
+    "support-new": {
+      "title": "Phiếu hỗ trợ mới | Hỗ trợ",
+      "description": "Mở phiếu hỗ trợ MCServerHost."
+    },
+    "support-priority": {
+      "title": "Hỗ trợ ưu tiên cho máy chủ Minecraft",
+      "description": "Thêm hỗ trợ ưu tiên vào tài khoản MCServerHost của bạn. Phiếu hỗ trợ của bạn được xếp lên đầu hàng đợi, cho mọi máy chủ Minecraft trong tài khoản."
+    },
+    "not-found": {
+      "title": "Không tìm thấy trang",
+      "description": "Trang MCServerHost này không tồn tại."
+    },
+    "query": {
+      "community": "Cộng đồng",
+      "minecraftServers": "Máy chủ Minecraft",
+      "minecraftGuides": "Hướng dẫn Minecraft",
+      "serversTitle": "Máy chủ Minecraft {{label}}",
+      "guidesTitle": "Hướng dẫn Minecraft {{label}}",
+      "serversDescription": "Máy chủ Minecraft {{label}} công khai trên {{brand}}, kèm số người chơi trực tiếp, đánh giá từ người chơi và một địa chỉ để sao chép.",
+      "guidesDescription": "Hướng dẫn {{label}} cho máy chủ Minecraft, do chính những người vận hành viết.",
+      "page": "Trang {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "Phiên hỗ trợ",
+    "titleElevated": "Phiên đội ngũ",
+    "titleFull": "Phiên truy cập đầy đủ",
+    "body": "Đang xem tài khoản của {{email}}, chỉ đọc.",
+    "bodyElevated": "Đang ở trong tài khoản của {{email}} với tư cách đội ngũ. Mọi thay đổi máy chủ đều được ghi lại.",
+    "bodyFull": "Đang ở trong tài khoản của {{email}} với quyền truy cập đầy đủ. Mọi thay đổi đều được ghi lại.",
+    "thisCustomer": "khách hàng này",
+    "endSession": "Kết thúc phiên"
+  },
+  "staffBar": {
+    "title": "Đội ngũ",
+    "body": "Bạn đã đăng nhập vào console đội ngũ.",
+    "bodyNamed": "Đã đăng nhập vào console đội ngũ với tên {{name}}.",
+    "back": "Quay lại console đội ngũ",
+    "hide": "Ẩn trong lần truy cập này",
+    "pill": "Console đội ngũ"
+  }
+}

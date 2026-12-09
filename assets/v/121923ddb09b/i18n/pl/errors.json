@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Coś poszło nie tak",
+    "reloadPage": "Odśwież stronę"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Nie znaleziono strony",
+    "description": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+    "goHome": "Strona główna",
+    "getHelpOnDiscord": "Uzyskaj pomoc na Discordzie",
+    "needAssistance": "Potrzebujesz pomocy? Nasza społeczność jest tutaj, aby Ci pomóc!",
+    "logoAlt": "MCServerHost Logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Zaraz wrócimy",
+    "description": "MCServerHost przechodzi obecnie zaplanowane prace konserwacyjne w celu poprawy Twojego doświadczenia.",
+    "backIn": "Wrócimy za",
+    "days": "Dni",
+    "hours": "Godziny",
+    "minutes": "Minuty",
+    "seconds": "Sekundy",
+    "utc": "UTC",
+    "yourTimezone": "Twoja strefa czasowa",
+    "updatesInfo": "Aktualizacje i informacje:",
+    "joinDiscord": "Dołącz do naszego serwera Discord",
+    "thankYou": "Dziękujemy za cierpliwość i wyrozumiałość."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Nie udało się tego znaleźć",
+    "linkMayHaveExpired": "Link mógł wygasnąć lub należy do innego konta.",
+    "goToYourAccount": "Przejdź do konta",
+    "takingYouThere": "Przekierowywanie…"
+  },
+  "load": {
+    "title": "Nie udało się wczytać",
+    "body": "Coś poszło nie tak po naszej stronie.",
+    "tryAgain": "Spróbuj ponownie"
+  },
+  "route": {
+    "couldNotLoad": "Nie udało się wczytać tej strony",
+    "checkConnection": "Sprawdź połączenie i spróbuj ponownie.",
+    "retry": "Ponów",
+    "takingYouToStaffSignIn": "Przekierowujemy do logowania zespołu…",
+    "takingYouToLogIn": "Przekierowujemy do logowania…"
+  },
+  "download": {
+    "incomplete": "Pobieranie niekompletne ({{got}} z {{expected}} bajtów)"
+  }
+}

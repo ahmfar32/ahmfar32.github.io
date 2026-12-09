@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Terjadi kesalahan",
+    "reloadPage": "Muat ulang halaman"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Halaman tidak ditemukan",
+    "description": "Halaman yang Anda cari tidak ada atau sudah dipindahkan.",
+    "goHome": "Ke beranda",
+    "getHelpOnDiscord": "Dapatkan bantuan di Discord",
+    "needAssistance": "Butuh bantuan? Komunitas kami siap membantu!",
+    "logoAlt": "Logo MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Kami segera kembali",
+    "description": "MCServerHost sedang menjalani pemeliharaan terjadwal untuk meningkatkan pengalaman Anda.",
+    "backIn": "Kami akan kembali dalam",
+    "days": "Hari",
+    "hours": "Jam",
+    "minutes": "Menit",
+    "seconds": "Detik",
+    "utc": "UTC",
+    "yourTimezone": "Zona waktu Anda",
+    "updatesInfo": "Untuk pembaruan dan informasi:",
+    "joinDiscord": "Bergabung ke server Discord kami",
+    "thankYou": "Terima kasih atas kesabaran dan pengertian Anda."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Kami tidak dapat menemukannya",
+    "linkMayHaveExpired": "Tautan mungkin sudah kedaluwarsa, atau milik akun lain.",
+    "goToYourAccount": "Ke akun Anda",
+    "takingYouThere": "Mengarahkan Anda ke sana…"
+  },
+  "load": {
+    "title": "Tidak berhasil dimuat",
+    "body": "Terjadi masalah di sisi kami.",
+    "tryAgain": "Coba lagi"
+  },
+  "route": {
+    "couldNotLoad": "Tidak dapat memuat halaman ini",
+    "checkConnection": "Periksa koneksi Anda lalu coba lagi.",
+    "retry": "Coba lagi",
+    "takingYouToStaffSignIn": "Mengarahkan Anda ke halaman masuk tim kami…",
+    "takingYouToLogIn": "Mengarahkan Anda ke halaman masuk…"
+  },
+  "download": {
+    "incomplete": "Unduhan tidak lengkap ({{got}} dari {{expected}} byte)"
+  }
+}

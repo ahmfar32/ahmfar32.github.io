@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "حدث خطأ ما",
+    "reloadPage": "إعادة تحميل الصفحة"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "الصفحة غير موجودة",
+    "description": "الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "goHome": "الصفحة الرئيسية",
+    "getHelpOnDiscord": "الحصول على مساعدة عبر Discord",
+    "needAssistance": "تحتاج إلى مساعدة؟ مجتمعنا هنا لمساعدتك!",
+    "logoAlt": "شعار MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "سنعود قريبا",
+    "description": "يخضع MCServerHost حاليا لصيانة مجدولة لتحسين تجربتك.",
+    "backIn": "سنعود خلال",
+    "days": "أيام",
+    "hours": "ساعات",
+    "minutes": "دقائق",
+    "seconds": "ثوان",
+    "utc": "UTC",
+    "yourTimezone": "منطقتك الزمنية",
+    "updatesInfo": "للتحديثات والمعلومات:",
+    "joinDiscord": "الانضمام إلى سيرفر Discord الخاص بنا",
+    "thankYou": "شكرا لصبرك وتفهمك."
+  },
+  "compat": {
+    "weCouldNotFindThat": "تعذر علينا العثور على ذلك",
+    "linkMayHaveExpired": "قد تكون صلاحية الرابط انتهت، أو قد يكون تابعا لحساب آخر.",
+    "goToYourAccount": "الذهاب إلى حسابك",
+    "takingYouThere": "جاري نقلك إلى هناك…"
+  },
+  "load": {
+    "title": "تعذر التحميل",
+    "body": "حدث خطأ من جانبنا.",
+    "tryAgain": "إعادة المحاولة"
+  },
+  "route": {
+    "couldNotLoad": "تعذر تحميل هذه الصفحة",
+    "checkConnection": "تحقق من اتصالك وحاول مرة أخرى.",
+    "retry": "إعادة المحاولة",
+    "takingYouToStaffSignIn": "جاري نقلك إلى تسجيل دخول الفريق…",
+    "takingYouToLogIn": "جاري نقلك إلى تسجيل الدخول…"
+  },
+  "download": {
+    "incomplete": "التنزيل غير مكتمل ({{got}} من {{expected}} بايت)"
+  }
+}

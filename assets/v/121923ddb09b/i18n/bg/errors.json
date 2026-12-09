@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Нещо се обърка",
+    "reloadPage": "Презареди страницата"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Страницата не е намерена",
+    "description": "Страницата, която търсите, не съществува или е преместена.",
+    "goHome": "Към началото",
+    "getHelpOnDiscord": "Помощ в Discord",
+    "needAssistance": "Нужна ви е помощ? Общността ни е тук, за да помогне!",
+    "logoAlt": "Лого на MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Връщаме се скоро",
+    "description": "В момента MCServerHost е в планирана профилактика, за да подобрим услугите си.",
+    "backIn": "Връщаме се след",
+    "days": "Дни",
+    "hours": "Часове",
+    "minutes": "Минути",
+    "seconds": "Секунди",
+    "utc": "UTC",
+    "yourTimezone": "Вашата часова зона",
+    "updatesInfo": "Новини и информация:",
+    "joinDiscord": "Присъединете се към Discord сървъра ни",
+    "thankYou": "Благодарим ви за търпението и разбирането."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Не успяхме да намерим това",
+    "linkMayHaveExpired": "Линкът може да е изтекъл или да принадлежи на друг акаунт.",
+    "goToYourAccount": "Към вашия акаунт",
+    "takingYouThere": "Пренасочваме ви…"
+  },
+  "load": {
+    "title": "Съдържанието не се зареди",
+    "body": "Нещо се обърка от наша страна.",
+    "tryAgain": "Опитай отново"
+  },
+  "route": {
+    "couldNotLoad": "Страницата не можа да се зареди",
+    "checkConnection": "Проверете връзката си и опитайте отново.",
+    "retry": "Опитай отново",
+    "takingYouToStaffSignIn": "Пренасочваме ви към входа за служители…",
+    "takingYouToLogIn": "Пренасочваме ви към входа…"
+  },
+  "download": {
+    "incomplete": "Изтеглянето е непълно ({{got}} от {{expected}} байта)"
+  }
+}

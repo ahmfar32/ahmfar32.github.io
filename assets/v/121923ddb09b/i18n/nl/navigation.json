@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "Home",
+    "createServer": "Server aanmaken",
+    "serverList": "Serverlijst",
+    "community": "Community",
+    "account": "Account",
+    "wallet": "Portemonnee",
+    "servers": "Servers",
+    "staffConsole": "Staffconsole",
+    "signOut": "Uitloggen",
+    "login": "Inloggen",
+    "signUp": "Registreren",
+    "accountSettings": "Klantomgeving",
+    "viewAllServers": "Alle servers bekijken",
+    "viewAllCount": "Alle {{count}} servers bekijken",
+    "myServers": "Mijn servers",
+    "openMainMenu": "Hoofdmenu openen",
+    "noAddress": "Geen adres",
+    "addressNotSet": "Adres niet ingesteld",
+    "externalServers": "Externe servers",
+    "support": "Support",
+    "snapshots": "Snapshots",
+    "noServersYet": "Nog geen servers"
+  },
+  "discordBanner": {
+    "message": "Word lid van onze Discord-community voor ondersteuning, updates en exclusieve evenementen!",
+    "messageMobile": "Word vandaag lid van onze Discord",
+    "joinNow": "Nu deelnemen",
+    "joinMobile": "Deelnemen",
+    "dismiss": "Banner sluiten"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "Laden…",
+    "backToHome": "Terug naar home"
+  },
+  "community": {
+    "forums": "Forums",
+    "members": "Leden",
+    "serverList": "Serverlijst",
+    "search": "Zoeken"
+  },
+  "language": {
+    "label": "Taal",
+    "en": "Engels",
+    "nl": "Nederlands",
+    "ru": "Russisch",
+    "es": "Spaans",
+    "fr": "Frans",
+    "de": "Duits",
+    "pl": "Pools",
+    "pt": "Portugees",
+    "cs": "Tsjechisch",
+    "hi": "Hindi",
+    "tr": "Turks",
+    "it": "Italiaans",
+    "bg": "Bulgaars",
+    "vi": "Vietnamees",
+    "id": "Indonesisch",
+    "uk": "Oekraïens",
+    "ro": "Roemeens",
+    "ar": "Arabisch",
+    "searchPlaceholder": "Talen zoeken...",
+    "noResults": "Geen talen gevonden",
+    "autoDetected": "Automatisch gedetecteerd vanuit je browser"
+  },
+  "languageBanner": {
+    "message": "Deze pagina is ook beschikbaar in {{language}}.",
+    "switch": "Overschakelen naar {{language}}",
+    "dismiss": "Sluiten"
+  },
+  "currency": {
+    "label": "Valuta",
+    "menuTitle": "Weergavevaluta",
+    "trigger": "Valuta: {{name}} ({{code}})",
+    "note": "Prijzen worden in deze valuta getoond als schatting. Je betaalt in deze valuta. Facturen en tegoed blijven in Amerikaanse dollars.",
+    "updateFailed": "We konden je valuta niet wijzigen. Probeer het opnieuw."
+  },
+  "footer": {
+    "tagline": "Premium Minecraft-serverhosting met uitzonderlijke prestaties, betrouwbaarheid en 24/7 ondersteuning.",
+    "allRightsReserved": "Alle rechten voorbehouden.",
+    "tradingName": "MCServerHost is een handelsnaam van Coritan LLC.",
+    "languages": "Talen",
+    "sections": {
+      "services": "Diensten",
+      "community": "Community",
+      "resources": "Bronnen",
+      "company": "Bedrijf",
+      "legal": "Juridisch"
+    },
+    "links": {
+      "minecraftHosting": "Minecraft-hosting",
+      "freeMinecraftHosting": "Gratis Minecraft-hosting",
+      "dedicatedServers": "Dedicated servers",
+      "accountArea": "Accountgedeelte",
+      "serverDashboard": "Serverdashboard",
+      "communityForums": "Communityforums",
+      "minecraftServerList": "Minecraft-serverlijst",
+      "memberList": "Ledenlijst",
+      "guides": "Handleidingen",
+      "members": "Leden",
+      "careers": "Vacatures",
+      "downloads": "Downloads",
+      "serviceStatus": "Systeemstatus",
+      "termsOfService": "Servicevoorwaarden",
+      "privacyPolicy": "Privacybeleid",
+      "refundPolicy": "Terugbetalingsbeleid",
+      "paynowTos": "Paynow voorwaarden",
+      "support": "Support",
+      "contactUs": "Neem contact op"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript staat uit",
+      "body": "Je ziet de eenvoudige versie van deze pagina. Inloggen en bestellen werken alleen met JavaScript. Zet JavaScript aan voor deze site en laad de pagina opnieuw."
+    },
+    "needed": {
+      "title": "Deze pagina heeft JavaScript nodig",
+      "body": "Hier log je in en je account wordt in je browser geladen. Zet JavaScript aan voor deze site en laad de pagina opnieuw."
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: Minecraft-serverhosting die gewoon werkt",
+    "home": {
+      "title": "Minecraft-serverhosting & gratis server | MCServerHost",
+      "description": "Huur een Minecraft-server of start gratis, met pakketten van 2 tot 64 GB, DDoS-bescherming, directe installatie en een volledig controlepaneel."
+    },
+    "products": {
+      "title": "Minecraft-server huren: hostingpakketten",
+      "description": "Minecraft-server huren: pakketten van 2 tot 64 GB op Budget- of Performance-hardware. Paper, Fabric, Forge, Bedrock en proxy's op elk pakket."
+    },
+    "create-free-server": {
+      "title": "Gratis Minecraft-server maken",
+      "description": "Start een gratis Minecraft-server met 4 GB RAM en DDoS-bescherming. Geen kaart nodig. Stap over op een betaald pakket als je wereld groeit."
+    },
+    "status": {
+      "title": "Systeemstatus en serverbelasting",
+      "description": "Bekijk live de belasting, het geheugen en het schijfgebruik van elke MCServerHost-node, per locatie gegroepeerd, en lees elke open storingsmelding."
+    },
+    "community": {
+      "title": "Minecraft-community: servers en handleidingen",
+      "description": "Vind een Minecraft-server om op te spelen, lees handleidingen van spelers en chat met iedereen. Dezelfde chat draait ook in onze Discord-server."
+    },
+    "community-servers": {
+      "title": "Minecraft-serverlijst | Community",
+      "description": "Openbare Minecraft-servers waar je nu meteen op kunt spelen, met live spelersaantallen, beoordelingen van spelers en één adres om te kopiëren."
+    },
+    "community-guides": {
+      "title": "Minecraft-handleidingen | Community",
+      "description": "Installatiehandleidingen, mod- en prestatietips en uitleg over serverbeheer, geschreven door mensen die zelf Minecraft-servers draaien."
+    },
+    "community-guides-new": {
+      "title": "Schrijf een handleiding | Handleidingen",
+      "description": "Schrijf een handleiding voor de community. Concepten blijven privé totdat het team ze goedkeurt."
+    },
+    "community-guides-mine": {
+      "title": "Mijn artikelen | Handleidingen",
+      "description": "Je concepten, je gepubliceerde handleidingen en alles wat nog op het team wacht."
+    },
+    "community-guides-moderation": {
+      "title": "Moderatie | Handleidingen",
+      "description": "Handleidingen en reacties die wachten tot een moderator ernaar kijkt."
+    },
+    "minecraft-server-list": {
+      "title": "Minecraft-serverlijst | Community",
+      "description": "Openbare Minecraft-servers waar je nu meteen op kunt spelen, met live spelersaantallen, beoordelingen van spelers en één adres om te kopiëren."
+    },
+    "downloads": {
+      "title": "Downloads: MCSH-plugin voor Minecraft",
+      "description": "Download de MCSH-plugin en andere tools waarmee je jouw Minecraft-server op MCServerHost kunt beheren, controleren en uitbreiden."
+    },
+    "careers": {
+      "title": "Vacatures bij het supportteam",
+      "description": "Kom bij het MCServerHost-supportteam en help eigenaren van Minecraft-servers. We bieden flexibele uren, werken op afstand en gratis serverhosting."
+    },
+    "email": {
+      "title": "E-mailhosting en SMTP-relay",
+      "description": "Mailserver huren: mailboxen op je eigen domein met webmail en IMAP, plus een SMTP-relay met bezorgevents voor je servers en apps."
+    },
+    "object-storage": {
+      "title": "S3-compatibele Object Storage",
+      "description": "S3-compatibele opslag voor back-ups, media en statische bestanden, met buckets en toegangssleutels. Je betaalt voor wat je opslaat en opvraagt."
+    },
+    "refund-policy": {
+      "title": "Terugbetalingsbeleid",
+      "description": "Wanneer MCServerHost een betaling terugbetaalt, hoe downgradetegoed werkt en wat er met een opgeschorte dienst gebeurt."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Hoe je MCServerHost bereikt, en het bedrijf erachter."
+    },
+    "tos": {
+      "title": "Servicevoorwaarden",
+      "description": "De servicevoorwaarden van MCServerHost over accounts, hosting, facturering, acceptabel gebruik en beschikbaarheid."
+    },
+    "privacy": {
+      "title": "Privacybeleid",
+      "description": "Hoe MCServerHost account-, facturerings- en dienstgegevens verzamelt, gebruikt en beschermt."
+    },
+    "login": {
+      "title": "Inloggen",
+      "description": "Log in bij MCServerHost."
+    },
+    "signup": {
+      "title": "Account aanmaken",
+      "description": "Maak een MCServerHost-account aan en zet je eerste server op."
+    },
+    "forgot-password": {
+      "title": "Wachtwoord vergeten",
+      "description": "Stel je MCServerHost-wachtwoord opnieuw in."
+    },
+    "reset-password": {
+      "title": "Wachtwoord opnieuw instellen",
+      "description": "Kies een nieuw MCServerHost-wachtwoord."
+    },
+    "verify-email": {
+      "title": "E-mail verifiëren",
+      "description": "Bevestig je MCServerHost-e-mailadres."
+    },
+    "servers": {
+      "title": "Servers",
+      "description": "Je MCServerHost-servers."
+    },
+    "account": {
+      "title": "Klantenomgeving",
+      "description": "Accountinstellingen."
+    },
+    "account-invoices": {
+      "title": "Facturen | Klantenomgeving",
+      "description": "Je facturen."
+    },
+    "account-auto-pay": {
+      "title": "Automatisch betalen | Klantenomgeving",
+      "description": "Terugkerende betalingen en schema's."
+    },
+    "account-profile": {
+      "title": "Profielinstellingen | Klantenomgeving",
+      "description": "Je accountgegevens en voorkeuren."
+    },
+    "support": {
+      "title": "Ondersteuning",
+      "description": "MCServerHost-ondersteuningstickets."
+    },
+    "support-tickets": {
+      "title": "Tickets | Ondersteuning",
+      "description": "Je MCServerHost-ondersteuningstickets."
+    },
+    "support-new": {
+      "title": "Nieuw ticket | Ondersteuning",
+      "description": "Open een MCServerHost-ondersteuningsticket."
+    },
+    "support-priority": {
+      "title": "Prioriteitsondersteuning Minecraft-servers",
+      "description": "Voeg prioriteitsondersteuning toe aan je MCServerHost-account. Je tickets gaan vooraan in de rij, voor elke Minecraft-server op het account."
+    },
+    "not-found": {
+      "title": "Pagina niet gevonden",
+      "description": "Die MCServerHost-pagina bestaat niet."
+    },
+    "query": {
+      "community": "Community",
+      "minecraftServers": "Minecraft-servers",
+      "minecraftGuides": "Minecraft-handleidingen",
+      "serversTitle": "{{label}} Minecraft-servers",
+      "guidesTitle": "{{label}} Minecraft-handleidingen",
+      "serversDescription": "Openbare {{label}} Minecraft-servers op {{brand}}, met live spelersaantallen, beoordelingen van spelers en één adres om te kopiëren.",
+      "guidesDescription": "{{label}}-handleidingen voor Minecraft-servers, geschreven door de mensen die ze draaien.",
+      "page": "Pagina {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "Ondersteuningssessie",
+    "titleElevated": "Medewerkerssessie",
+    "titleFull": "Sessie met volledige toegang",
+    "body": "Account van {{email}}, alleen-lezen.",
+    "bodyElevated": "In het account van {{email}} als staff. Serverwijzigingen worden vastgelegd.",
+    "bodyFull": "In het account van {{email}} met volledige toegang. Elke wijziging wordt vastgelegd.",
+    "thisCustomer": "deze klant",
+    "endSession": "Sessie beëindigen"
+  },
+  "staffBar": {
+    "title": "Staff",
+    "body": "Je bent ingelogd in de staffconsole.",
+    "bodyNamed": "Ingelogd in de staffconsole als {{name}}.",
+    "back": "Terug naar de staffconsole",
+    "hide": "Verbergen voor dit bezoek",
+    "pill": "Staffconsole"
+  }
+}

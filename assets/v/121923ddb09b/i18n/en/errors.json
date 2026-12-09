@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Something went wrong",
+    "reloadPage": "Reload Page"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "goHome": "Go Home",
+    "getHelpOnDiscord": "Get Help on Discord",
+    "needAssistance": "Need assistance? Our community is here to help!",
+    "logoAlt": "MCServerHost Logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "We'll Be Right Back",
+    "description": "MCServerHost is currently undergoing scheduled maintenance to improve your experience.",
+    "backIn": "We'll be back in",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "utc": "UTC",
+    "yourTimezone": "Your timezone",
+    "updatesInfo": "For updates and information:",
+    "joinDiscord": "Join our Discord Server",
+    "thankYou": "Thank you for your patience and understanding."
+  },
+  "compat": {
+    "weCouldNotFindThat": "We could not find that",
+    "linkMayHaveExpired": "The link may have expired, or it may belong to a different account.",
+    "goToYourAccount": "Go to your account",
+    "takingYouThere": "Taking you there…"
+  },
+  "load": {
+    "title": "That didn’t load",
+    "body": "Something went wrong on our side.",
+    "tryAgain": "Try again"
+  },
+  "route": {
+    "couldNotLoad": "Couldn’t load this page",
+    "checkConnection": "Check your connection and try again.",
+    "retry": "Retry",
+    "takingYouToStaffSignIn": "Taking you to staff sign in…",
+    "takingYouToLogIn": "Taking you to log in…"
+  },
+  "download": {
+    "incomplete": "Download incomplete ({{got}} of {{expected}} bytes)"
+  }
+}

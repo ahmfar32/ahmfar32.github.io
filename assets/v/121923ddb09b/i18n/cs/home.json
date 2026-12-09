@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "Minecraft servery,",
+    "titleLine2": "které prostě fungují.",
+    "description": "Už vás nebaví čekat ve frontě? Získejte Minecraft server zdarma se 4 GB RAM a nízkým pingem po celém světě. Žádná karta, žádný háček, žádné skryté podmínky. Stačí kliknout na „Vytvořit server“ a za méně než minutu hrajete.",
+    "createServer": "Vytvořit server",
+    "joinDiscord": "Přidat se na Discord",
+    "playersOnline": "Hráčů online",
+    "serversOnline": "Serverů online",
+    "activeServers": "Aktivních serverů",
+    "registeredUsers": "Registrovaných uživatelů"
+  },
+  "features": {
+    "heading": "Proč si vybrat <hl>MCServerHost</hl>?",
+    "subtitle": "Zažijte nejpokročilejší hosting Minecraft serverů s prémiovým hardwarem, okamžitým nastavením a nepřekonatelným tarifem zdarma.",
+    "items": {
+      "hardware": {
+        "title": "Prémiový hardware a bezplatný tarif",
+        "description": "Začněte se 4 GB RAM zdarma navždy s technologií automatického startu, nebo přejděte na tarify Výkonný s procesory až Ryzen 9 9950X, pamětí DDR5 a úložištěm NVMe SSD pro bezkonkurenční výkon."
+      },
+      "instant": {
+        "title": "Okamžité nastavení a vše jedním kliknutím",
+        "description": "Servery připraveny za méně než 60 sekund. Instalujte pluginy, modpacky a přepínejte verze jedním kliknutím. Komplexní správce souborů, živá konzole a plný SFTP přístup v ceně."
+      },
+      "security": {
+        "title": "Podniková bezpečnost a podpora 24/7",
+        "description": "Ochrana proti DDoS na podnikové úrovni a garantovaná dostupnost 99,9 %. Ruční zálohy a snapshoty, MySQL databáze a odborná podpora dostupná nepřetržitě na Discordu."
+      }
+    }
+  },
+  "plans": {
+    "heading": "Tarify <hl>hostingu Minecraft serverů</hl>",
+    "subtitle": "Začněte zdarma nebo přejděte na premium. Žádné skryté poplatky, zrušení kdykoli.",
+    "mostPopular": "Nejpopulárnější",
+    "freeForever": "Zdarma navždy",
+    "autoSleep": "Automatický spánek při nečinnosti",
+    "alwaysOnline": "Online 24/7",
+    "forever": "/navždy",
+    "startFree": "Začít zdarma",
+    "getStarted": "Začít",
+    "outOfStock": "Vyprodáno",
+    "viewAllPlans": "Zobrazit všechny tarify",
+    "ddosProtection": "Ochrana proti DDoS",
+    "players": "Ideální pro {{count}} hráčů",
+    "ssdStorage": "NVMe SSD",
+    "nvmeSSD": "NVMe SSD",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Až Ryzen 9 9950X",
+    "ryzen9950x": "Až Ryzen 9 9950X",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Recenze hostingu",
+    "titleHighlight": "Minecraft",
+    "subtitle": "Podívejte se, proč si tisíce lidí vybírají MCServerHost pro své Minecraft servery.",
+    "previousSlide": "Předchozí recenze",
+    "nextSlide": "Další recenze",
+    "goToSlide": "Přejít na snímek {{number}}",
+    "items": [
+      {
+        "text": "Za ty roky jsem vyzkoušel několik bezplatných Minecraft hostingů a většina z nich měla fronty nebo neustálé lagy. MCServerHost je překvapivě stabilní. Bezplatný tarif se 4 GB je víc než dost pro mou malou skupinu přátel (5-6 hráčů). Nastavení trvalo méně než minutu a ten samý večer jsme hráli.",
+        "name": "Daniel Morris",
+        "title": "USA"
+      },
+      {
+        "text": "Používám ho hlavně pro soukromý survival svět s přáteli. Výkon je konzistentní a funkce automatického startu je pohodlná, protože nehrajeme 24/7. Líbí se mi taky, že jsou v ceně zálohy. Zatím jsem neměl žádné větší problémy.",
+        "name": "emily.roberts",
+        "title": "Spojené království"
+      },
+      {
+        "text": "Ovládací panel je jednoduchý a snadno se v něm orientuje, i pro někoho, kdo není super technický. Pluginy jsem nainstaloval jedním kliknutím a neměl jsem problém přepínat verze. Na bezplatný tarif je to upřímně působivé.",
+        "name": "Logan Martinez",
+        "title": "Kanada"
+      },
+      {
+        "text": "Provozuji malý PvP server s asi 10 hráči a TPS se většinou drží na 20. Žádné fronty a žádné reklamy, to je velké plus. Později jsem přešel na tarif s větší pamětí RAM a rozdíl ve výkonu s procesorem Ryzen je znatelný.",
+        "name": "xShadowPvP",
+        "title": "Německo"
+      },
+      {
+        "text": "Podpora na Discordu skutečně reaguje. Otevřel jsem tiket kvůli konfliktu pluginů a dostal jsem řádné vysvětlení místo kopírované odpovědi. Server je stabilní už asi 2 měsíce.",
+        "name": "Ryan Patel",
+        "title": "Indie"
+      },
+      {
+        "text": "Bezplatný tarif používám k testování staveb a datapacků, než je nahraji na větší komunitní server. Správce souborů a přístup ke konzoli usnadňují rychlé úpravy. Je to dostatečně spolehlivé, takže jsem nemusel přecházet jinam.",
+        "name": "CraftedByMia",
+        "title": "Austrálie"
+      },
+      {
+        "text": "Co mě nejvíc překvapilo, je to, že neexistuje žádná fronta pro spuštění serveru. Prostě se spustí. 4 GB RAM a 10 GB úložiště zdarma je štědré ve srovnání s ostatními hostingy, které jsem vyzkoušel. Zatím jsem velmi spokojený.",
+        "name": "Ahmed Khaled",
+        "title": "Egypt"
+      },
+      {
+        "text": "Provozujeme lehce moddovaný server a zvládá to v pohodě. Automatické zálohy přináší klid na duši. Přehled zobrazující využití paměti a počet hráčů v reálném čase je také užitečný pro monitoring.",
+        "name": "ItsMeTobias",
+        "title": "Švédsko"
+      },
+      {
+        "text": "Přešel jsem od jiného populárního hostingu kvůli neustálým lagům. Tady je zážitek mnohem plynulejší. I během akcí s 15+ hráči to drží dobře. Ceny placených tarifů jsou také rozumné, pokud se rozhodnete škálovat.",
+        "name": "Lucas Ferreira",
+        "title": "Brazílie"
+      },
+      {
+        "text": "Začal jsem na bezplatném tarifu \"ZDARMA\" jen na vyzkoušení a moc jsem nečekal. Po několika týdnech jsem stále tady. Snadné nastavení, stabilní provoz a přátelská komunita na Discordu. Je to solidní volba, ať už teprve začínáte nebo hostujete malé SMP.",
+        "name": "NetherNico",
+        "title": "Nizozemsko"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Často kladené otázky",
+    "subtitle": "Vše, co potřebujete vědět o našem hostingu.",
+    "stillHaveQuestions": "Máte stále otázky?",
+    "contactSupport": "Kontaktujte náš tým podpory",
+    "items": [
+      {
+        "question": "Jak rychle mohu mít server v provozu?",
+        "answer": "Váš server bude připraven za méně než 60 sekund! Náš automatizovaný proces nastavení vytvoří váš server okamžitě a přístup k ovládacímu panelu získáte ihned po zakoupení."
+      },
+      {
+        "question": "Mohu později přejít na vyšší nebo nižší tarif?",
+        "answer": "Ano! Na vyšší nebo nižší tarif můžete přejít kdykoli. Přechod na vyšší tarif je okamžitý a zaplatíte pouze poměrný rozdíl. Přechod na nižší tarif se projeví v dalším fakturačním cyklu."
+      },
+      {
+        "question": "Je ochrana proti DDoS zahrnuta?",
+        "answer": "Ano! Všechny servery zahrnují ochranu proti DDoS na podnikové úrovni bez dalších nákladů. Váš server zůstane online i během útoků, což zajišťuje nepřerušenou hru pro vaši komunitu."
+      },
+      {
+        "question": "Mohu instalovat mody a pluginy?",
+        "answer": "Rozhodně! Máte plnou kontrolu nad svým serverem. Instalujte jakékoli mody, pluginy nebo modpacky naším instalátorem na jedno kliknutí. Podporujeme veškerý hlavní serverový software včetně Paper, Spigot, Forge a Fabric."
+      },
+      {
+        "question": "Jaké platební metody přijímáte?",
+        "answer": "Přijímáme karty (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal a kryptoměny. Podle vaší země a měny můžete platit také bankovním inkasem nebo převodem, místní metodou, například iDEAL, nebo službou koupit nyní, zaplatit později. Platební formulář ukazuje způsoby, které máte k dispozici. Platby bezpečně zpracovávají naši poskytovatelé plateb."
+      },
+      {
+        "question": "Poskytujete zálohy?",
+        "answer": "Ano. Placené servery zahrnují ruční zálohy a snapshoty s obnovením jedním kliknutím. Můžete je vytvářet kdykoli a stáhnout si je do počítače. Automatické denní zálohy jsou placený doplněk."
+      },
+      {
+        "question": "Jaký je rozdíl mezi bezplatnými a placenými servery?",
+        "answer": "Bezplatné servery jsou ideální pro testování a malé skupiny s 4 GB RAM a automatickým spánkem při nečinnosti. Placené servery nabízejí více RAM, NVMe úložiště, které roste s tarifem (20 GB až 1,25 TB), dostupnost 24/7, prémiový hardware (až Ryzen 9 9950X + DDR5) a možnost přidat prioritní podporu."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Připraveni",
+    "titleHighlight": "Začít?",
+    "titleSuffix": "",
+    "subtitle": "Přidejte se k tisícům spokojených zákazníků a zažijte nejlepší hosting Minecraftu. Začněte zdarma nebo přejděte na premium!",
+    "createFreeServer": "Vytvořit server zdarma",
+    "joinDiscord": "Přidat se na Discord"
+  },
+  "brands": {
+    "badge": "Naše další značky",
+    "title": "Poznejte",
+    "titleHighlight": "Rodinu",
+    "subtitle": "MCServerHost je součástí širší hostingové rodiny. Poznejte týmy, které rozvíjíme společně s ním.",
+    "visit": "Přejít na {{domain}}",
+    "items": {
+      "minehost": {
+        "tagline": "Hosting herních serverů a cloud",
+        "description": "Stejně jako my je Minehost poskytovatelem hostingu herních serverů. Nabízí širokou škálu her od Minecraftu a Terrarie po Rust a Valheim a k tomu škálovatelná cloudová řešení pro vše ostatní."
+      },
+      "coritan": {
+        "tagline": "Hardware a infrastruktura",
+        "description": "Coritan je poskytovatel hardwaru a infrastruktury, na které MCServerHost běží. Staví a provozuje fyzické servery, síť i backbone chráněný proti DDoS útokům, na němž běží každý server."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Ověřte svůj e-mail",
+    "description": "Na vaši e-mailovou adresu jsme odeslali ověřovací kód.\nZadejte ho níže pro ověření vaší e-mailové adresy.",
+    "verificationCode": "Ověřovací kód",
+    "codePlaceholder": "Zadejte 6místný kód",
+    "cancel": "Zrušit",
+    "verifying": "Ověřování...",
+    "verifyEmail": "Ověřit e-mail",
+    "successTitle": "E-mail ověřen!",
+    "successMessage": "Váš e-mail byl úspěšně ověřen."
+  },
+  "errors": {
+    "loginRequired": "Vyžadováno přihlášení",
+    "accountNotVerified": "Účet není ověřen",
+    "cancel": "Zrušit",
+    "signIn": "Přihlásit se",
+    "verifyEmail": "Ověřit e-mail",
+    "requestLimitTitle": "Dosažen limit požadavků",
+    "requestLimitMessage": "Ověření e-mailu můžete požádat pouze jednou za 30 sekund.",
+    "requestLimitSubMessage": "Počkejte prosím, než to zkusíte znovu.",
+    "verificationFailedTitle": "Ověření selhalo",
+    "verificationFailedMessage": "Neplatný ověřovací kód. Zkuste to prosím znovu."
+  },
+  "billing": {
+    "week": "týden",
+    "month": "měsíc",
+    "quarter": "čtvrtletí",
+    "year": "rok"
+  }
+}

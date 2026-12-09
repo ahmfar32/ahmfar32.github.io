@@ -1,0 +1,124 @@
+{
+  "back": "Back",
+  "title": "Move your account",
+  "description": "Move your MCServerHost account from the old site to this one.",
+  "intro": "This is the account you are moving from the old site.",
+  "checking": "Checking your link…",
+  "who": {
+    "username": "Username",
+    "email": "Email"
+  },
+  "moves": {
+    "title": "What moves",
+    "account": "Your account, with its email, name and password if it has one",
+    "balance": "Your balance, with any crypto turned into credit when you move",
+    "cards": "Your saved cards",
+    "forum": "Your forum profile and your threads on this forum"
+  },
+  "stays": {
+    "title": "What does not move",
+    "servers": "Servers: paid servers stay on the old site. Our team moves free servers that sit idle here, with their files and backups.",
+    "shared": "Access to servers other people shared with you",
+    "mfa": "Two-factor authentication, which you can turn on again here",
+    "invoices": "Invoices and payment history"
+  },
+  "providers": {
+    "title": "Signing in with {{providers}}",
+    "carries": "We bring your {{providers}} sign-in with your account, so you can use it here.",
+    "carriesMerge": "Your {{providers}} sign-in joins the account on this site, unless that account already has one of its own.",
+    "password": "If your old account has a password, you can also sign in with your email address and that password.",
+    "passwordMerge": "You can also sign in with the email address and password of your account on this site.",
+    "later": "Signing in with {{providers}} is not available on this site yet. We will email you when it is."
+  },
+  "merge": {
+    "title": "You already have an account here",
+    "automatic": "An account on this site already uses {{email}}, and both sites confirmed that address. Your old balance, saved cards and forum threads join it. It keeps its own username and password.",
+    "signIn": "An account on this site already uses {{email}}. To join your old account to it, sign in to that account first. We ask so that only its owner can add to it. Nothing on it is replaced: it keeps its username, password and settings, and your old balance, saved cards and forum threads join it.",
+    "signInHow": "Use the sign-in details of that account: its password, or a connected account such as Discord. If you forgot its password, use Forgot password on the sign-in page.",
+    "signedIn": "You are signed in to the account on this site that uses {{email}}. Your old balance, saved cards and forum threads join it. It keeps its username, password and settings.",
+    "otherAccount": "You are signed in to a different account. Your old account joins the account on this site that uses {{email}}, so sign in to that one to continue.",
+    "stillSignedOut": "You are not signed in yet. Sign in to the account on this site that uses {{email}}. If you use your old site username and password, you come back to this page.",
+    "signInButton": "Sign in to that account"
+  },
+  "signedInOther": "You are signed in to a different account on this site. Moving signs you in to your moved account instead.",
+  "handle": {
+    "label": "Username on this site",
+    "taken": "That username is taken here. Choose another one."
+  },
+  "terms": {
+    "agree": "I accept the {{terms}} and the {{privacy}}.",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  },
+  "submit": "Move my account",
+  "errors": {
+    "handleRequired": "Choose a username.",
+    "termsRequired": "Tick the box to accept the terms first.",
+    "signInRequired": "Sign in to the account that uses this email first, then move again.",
+    "handleUnavailable": "That username is taken here.",
+    "suggestion": "We put {{suggestion}} in the field instead. You can change it.",
+    "notEligible": "Your old account cannot move yet. Fix these on the old site first:",
+    "notEligibleThen": "When that is done, press Move my account again.",
+    "emailBlocked": "You cannot use this email address on this site. Contact support and we will help.",
+    "limitReached": "We cannot take in more accounts right now. Contact support and we will move yours.",
+    "oldSiteUnavailable": "We could not reach the old site, so nothing moved. Try again in a few minutes.",
+    "rateUnavailable": "We could not get the crypto prices we need for your balance, so nothing moved. Try again in a few minutes.",
+    "closed": "Moving accounts is not open right now.",
+    "generic": "We could not move your account. Try again in a few minutes."
+  },
+  "blocking": {
+    "server": "Delete your server. Free servers count too.",
+    "serverNamed": "Delete the server {{name}}. Free servers count too.",
+    "subscription": "Cancel your subscription.",
+    "subscriptionNamed": "Cancel the subscription {{name}}.",
+    "negativeBalance": "Top up your balance. It is below zero.",
+    "disabled": "Your old account is disabled. Contact support.",
+    "noPassword": "Set a password for your old account on the old site.",
+    "conflict": "Contact support to move your old account.",
+    "alreadyMoved": "This account has already moved.",
+    "other": "Something on your old account needs attention."
+  },
+  "actions": {
+    "signIn": "Sign in",
+    "switchAccount": "Sign in with that account",
+    "account": "Go to your account",
+    "support": "Contact support",
+    "retry": "Try again",
+    "forgot": "Forgot password"
+  },
+  "none": {
+    "title": "Start from the old site",
+    "body": "To move your account, open the move link on the old site. You can also sign in here with your old username and password, and we bring you back to move it."
+  },
+  "expired": {
+    "title": "This link has expired",
+    "body": "Links to move an account stop working after a while. Open a new one on the old site, or sign in here with your old username and password and we bring you back."
+  },
+  "closed": {
+    "title": "Moving accounts is not open right now",
+    "body": "Keep using the old site for now. If your account already moved, sign in here. If you need help, contact support."
+  },
+  "failed": {
+    "title": "We could not check your link",
+    "body": "Try again in a few minutes. If it keeps failing, contact support."
+  },
+  "blocked": {
+    "title": "We cannot move this account yet",
+    "body": "We cannot accept the email address on your old account as it stands. Contact support and we will help you move it."
+  },
+  "moved": {
+    "title": "Your account is already moved",
+    "body": "Sign in with your password. If you have no password yet, use Forgot password to choose one.",
+    "bodySignedIn": "You are signed in, so you do not need to move it again.",
+    "linksNote": "Choosing a password by email confirms your address, and that can remove sign-in connections that came from the old site."
+  },
+  "done": {
+    "moved": "Your account has moved. Your username here is {{handle}}.",
+    "movedPlain": "Your account has moved.",
+    "merged": "Your old account has joined your account {{handle}}.",
+    "mergedPlain": "Your old account has joined your account here.",
+    "credited": "We added {{amount}} to your balance.",
+    "cards_one": "Your saved card came with it.",
+    "cards_other": "Your {{count}} saved cards came with it."
+  }
+}

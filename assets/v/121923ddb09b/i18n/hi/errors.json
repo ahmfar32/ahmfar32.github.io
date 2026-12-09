@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "कुछ गलत हो गया",
+    "reloadPage": "पेज रीलोड करें"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "पेज नहीं मिला",
+    "description": "जो पेज आप ढूँढ रहे हैं वह मौजूद नहीं है या स्थानांतरित कर दिया गया है।",
+    "goHome": "होम पर जाएँ",
+    "getHelpOnDiscord": "Discord पर सहायता लें",
+    "needAssistance": "सहायता चाहिए? हमारी समुदाय मदद के लिए यहाँ है!",
+    "logoAlt": "MCServerHost Logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "हम जल्द वापस आएँगे",
+    "description": "MCServerHost वर्तमान में आपके अनुभव को बेहतर बनाने के लिए निर्धारित रखरखाव से गुज़र रहा है।",
+    "backIn": "हम वापस आएँगे",
+    "days": "दिन",
+    "hours": "घंटे",
+    "minutes": "मिनट",
+    "seconds": "सेकंड",
+    "utc": "UTC",
+    "yourTimezone": "आपका टाइमज़ोन",
+    "updatesInfo": "अपडेट और जानकारी के लिए:",
+    "joinDiscord": "हमारे Discord सर्वर से जुड़ें",
+    "thankYou": "आपके धैर्य और समझ के लिए धन्यवाद।"
+  },
+  "compat": {
+    "weCouldNotFindThat": "हम वह नहीं ढूँढ सके",
+    "linkMayHaveExpired": "लिंक की अवधि समाप्त हो गई होगी, या यह किसी दूसरे खाते का हो सकता है।",
+    "goToYourAccount": "अपने खाते पर जाएँ",
+    "takingYouThere": "आपको वहाँ ले जाया जा रहा है…"
+  },
+  "load": {
+    "title": "यह लोड नहीं हुआ",
+    "body": "हमारी ओर से कुछ गड़बड़ हो गई।",
+    "tryAgain": "फिर से कोशिश करें"
+  },
+  "route": {
+    "couldNotLoad": "यह पेज लोड नहीं हो सका",
+    "checkConnection": "अपना कनेक्शन जाँचें और फिर से कोशिश करें।",
+    "retry": "फिर से कोशिश करें",
+    "takingYouToStaffSignIn": "आपको टीम साइन-इन पर ले जाया जा रहा है…",
+    "takingYouToLogIn": "आपको लॉग इन पर ले जाया जा रहा है…"
+  },
+  "download": {
+    "incomplete": "डाउनलोड अधूरा ({{expected}} में से {{got}} बाइट)"
+  }
+}

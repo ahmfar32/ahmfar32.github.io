@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Что-то пошло не так",
+    "reloadPage": "Перезагрузить страницу"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Страница не найдена",
+    "description": "Запрашиваемая страница не существует или была перемещена.",
+    "goHome": "На главную",
+    "getHelpOnDiscord": "Помощь в Discord",
+    "needAssistance": "Нужна помощь? Наше сообщество готово помочь!",
+    "logoAlt": "Логотип MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Скоро вернёмся",
+    "description": "MCServerHost проходит плановое обслуживание для улучшения сервиса.",
+    "backIn": "Мы вернёмся через",
+    "days": "Дни",
+    "hours": "Часы",
+    "minutes": "Минуты",
+    "seconds": "Секунды",
+    "utc": "UTC",
+    "yourTimezone": "Ваш часовой пояс",
+    "updatesInfo": "Для получения обновлений и информации:",
+    "joinDiscord": "Присоединяйтесь к нашему Discord",
+    "thankYou": "Спасибо за терпение и понимание."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Мы не смогли это найти",
+    "linkMayHaveExpired": "Ссылка могла устареть или относится к другому аккаунту.",
+    "goToYourAccount": "Перейти в аккаунт",
+    "takingYouThere": "Перенаправляем…"
+  },
+  "load": {
+    "title": "Не удалось загрузить",
+    "body": "Что-то пошло не так с нашей стороны.",
+    "tryAgain": "Попробовать снова"
+  },
+  "route": {
+    "couldNotLoad": "Не удалось загрузить эту страницу",
+    "checkConnection": "Проверьте соединение и попробуйте снова.",
+    "retry": "Повторить",
+    "takingYouToStaffSignIn": "Переходим ко входу для команды…",
+    "takingYouToLogIn": "Переходим ко входу…"
+  },
+  "download": {
+    "incomplete": "Загрузка не завершена ({{got}} из {{expected}} байт)"
+  }
+}

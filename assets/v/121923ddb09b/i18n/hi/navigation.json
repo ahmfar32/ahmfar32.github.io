@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "होम",
+    "createServer": "सर्वर बनाएँ",
+    "serverList": "सर्वर सूची",
+    "community": "समुदाय",
+    "account": "अकाउंट",
+    "wallet": "वॉलेट",
+    "servers": "सर्वर",
+    "staffConsole": "स्टाफ़ कंसोल",
+    "signOut": "साइन आउट",
+    "login": "लॉगिन",
+    "signUp": "साइन अप",
+    "accountSettings": "क्लाइंट एरिया",
+    "viewAllServers": "सभी सर्वर देखें",
+    "viewAllCount": "सभी {{count}} सर्वर देखें",
+    "myServers": "मेरे सर्वर",
+    "openMainMenu": "मुख्य मेनू खोलें",
+    "noAddress": "कोई एड्रेस नहीं",
+    "addressNotSet": "एड्रेस सेट नहीं है",
+    "externalServers": "बाहरी सर्वर",
+    "support": "सहायता",
+    "snapshots": "स्नैपशॉट",
+    "noServersYet": "अभी तक कोई सर्वर नहीं"
+  },
+  "discordBanner": {
+    "message": "सपोर्ट, अपडेट्स और विशेष इवेंट्स के लिए हमारी Discord समुदाय से जुड़ें!",
+    "messageMobile": "आज ही हमारे Discord सर्वर से जुड़ें",
+    "joinNow": "अभी जुड़ें",
+    "joinMobile": "जुड़ें",
+    "dismiss": "बैनर हटाएँ"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "लोड हो रहा है…",
+    "backToHome": "होम पर वापस जाएँ"
+  },
+  "community": {
+    "forums": "फ़ोरम",
+    "members": "सदस्य",
+    "serverList": "सर्वर सूची",
+    "search": "खोजें"
+  },
+  "language": {
+    "label": "भाषा",
+    "en": "अंग्रेज़ी",
+    "nl": "डच",
+    "ru": "रूसी",
+    "es": "स्पेनिश",
+    "fr": "फ़्रेंच",
+    "de": "जर्मन",
+    "pl": "पोलिश",
+    "pt": "पुर्तगाली",
+    "cs": "चेक",
+    "hi": "हिन्दी",
+    "tr": "तुर्की",
+    "it": "इतालवी",
+    "bg": "बुल्गारियाई",
+    "vi": "वियतनामी",
+    "id": "इंडोनेशियाई",
+    "uk": "यूक्रेनी",
+    "ro": "रोमानियाई",
+    "ar": "अरबी",
+    "searchPlaceholder": "भाषाएँ खोजें...",
+    "noResults": "कोई भाषा नहीं मिली",
+    "autoDetected": "आपके ब्राउज़र से स्वचालित रूप से पता लगाया गया"
+  },
+  "languageBanner": {
+    "message": "यह पेज {{language}} में भी उपलब्ध है।",
+    "switch": "{{language}} पर जाएँ",
+    "dismiss": "हटाएँ"
+  },
+  "currency": {
+    "label": "मुद्रा",
+    "menuTitle": "प्रदर्शन मुद्रा",
+    "trigger": "मुद्रा: {{name}} ({{code}})",
+    "note": "कीमतें इस मुद्रा में अनुमान के रूप में दिखती हैं। आप इसी मुद्रा में भुगतान करते हैं। इनवॉइस और क्रेडिट अमेरिकी डॉलर में ही रहते हैं।",
+    "updateFailed": "हम आपकी मुद्रा नहीं बदल सके। फिर से कोशिश करें।"
+  },
+  "footer": {
+    "tagline": "असाधारण प्रदर्शन, विश्वसनीयता और 24/7 सपोर्ट के साथ प्रीमियम Minecraft सर्वर होस्टिंग।",
+    "allRightsReserved": "सर्वाधिकार सुरक्षित।",
+    "tradingName": "MCServerHost, Coritan LLC का व्यापारिक नाम है।",
+    "languages": "भाषाएँ",
+    "sections": {
+      "services": "सेवाएँ",
+      "community": "समुदाय",
+      "resources": "संसाधन",
+      "company": "कंपनी",
+      "legal": "कानूनी"
+    },
+    "links": {
+      "minecraftHosting": "Minecraft सर्वर होस्टिंग",
+      "freeMinecraftHosting": "मुफ़्त Minecraft सर्वर",
+      "dedicatedServers": "डेडिकेटेड सर्वर",
+      "accountArea": "अकाउंट एरिया",
+      "serverDashboard": "सर्वर डैशबोर्ड",
+      "communityForums": "समुदाय फ़ोरम",
+      "minecraftServerList": "Minecraft सर्वर सूची",
+      "memberList": "सदस्य सूची",
+      "guides": "गाइड",
+      "members": "सदस्य",
+      "careers": "करियर",
+      "downloads": "डाउनलोड्स",
+      "serviceStatus": "सिस्टम स्थिति",
+      "termsOfService": "सेवा की शर्तें",
+      "privacyPolicy": "गोपनीयता नीति",
+      "refundPolicy": "रिफंड नीति",
+      "paynowTos": "PayNow शर्तें",
+      "support": "सहायता",
+      "contactUs": "हमसे संपर्क करें"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript बंद है",
+      "body": "आप इस पेज का सरल संस्करण देख रहे हैं। साइन इन करने और ऑर्डर देने के लिए JavaScript चाहिए। इस साइट के लिए इसे चालू करें, फिर पेज रीलोड करें।"
+    },
+    "needed": {
+      "title": "इस पेज को JavaScript चाहिए",
+      "body": "यह आपको साइन इन करता है और आपका अकाउंट ब्राउज़र में लोड करता है। इस साइट के लिए JavaScript चालू करें, फिर पेज रीलोड करें।"
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: Minecraft सर्वर होस्टिंग जो बिना झंझट काम करती है",
+    "home": {
+      "title": "MCServerHost: मुफ़्त Minecraft सर्वर होस्टिंग",
+      "description": "MCServerHost पर मुफ़्त Minecraft सर्वर पाएँ। DDoS सुरक्षा, तुरंत सेटअप, पूरा कंट्रोल पैनल और 2 GB से 64 GB तक के सशुल्क प्लान उपलब्ध हैं।"
+    },
+    "products": {
+      "title": "Minecraft सर्वर होस्टिंग प्लान",
+      "description": "2 GB से 64 GB तक के Minecraft सर्वर होस्टिंग प्लान, Budget या Performance हार्डवेयर पर। हर प्लान पर Paper, Fabric, Forge, Bedrock और प्रॉक्सी।"
+    },
+    "create-free-server": {
+      "title": "मुफ़्त Minecraft सर्वर बनाएँ",
+      "description": "मुफ़्त Minecraft सर्वर बनाएँ: 4 GB RAM और DDoS सुरक्षा के साथ। कार्ड की ज़रूरत नहीं। दुनिया बढ़े तो किसी भी समय सशुल्क प्लान पर जाएँ।"
+    },
+    "status": {
+      "title": "सिस्टम स्थिति",
+      "description": "हर MCServerHost नोड का लाइव लोड, मेमोरी और डिस्क उपयोग लोकेशन के हिसाब से समूह में देखें, और अभी चालू किसी भी घटना की ताज़ा जानकारी पढ़ें।"
+    },
+    "community": {
+      "title": "Minecraft समुदाय",
+      "description": "जुड़ने के लिए Minecraft सर्वर खोजें, खिलाड़ियों की लिखी गाइड पढ़ें और सबके साथ चैट करें। यही चैट हमारे Discord सर्वर पर भी चलती है।"
+    },
+    "community-servers": {
+      "title": "Minecraft सर्वर सूची | समुदाय",
+      "description": "सार्वजनिक Minecraft सर्वर जिनसे आप अभी जुड़ सकते हैं: लाइव खिलाड़ी संख्या, खिलाड़ियों की रेटिंग और कॉपी करने के लिए एक पता।"
+    },
+    "community-guides": {
+      "title": "Minecraft गाइड | समुदाय",
+      "description": "सेटअप गाइड, मॉड और परफ़ॉर्मेंस के सुझाव, और सर्वर चलाने के तरीके। सब कुछ उन खिलाड़ियों ने लिखा है जो खुद Minecraft सर्वर चलाते हैं।"
+    },
+    "community-guides-new": {
+      "title": "गाइड लिखें | गाइड",
+      "description": "समुदाय के लिए गाइड लिखें। ड्राफ़्ट तब तक निजी रहते हैं जब तक टीम उन्हें मंज़ूर न करे।"
+    },
+    "community-guides-mine": {
+      "title": "मेरे लेख | गाइड",
+      "description": "आपके ड्राफ़्ट, आपकी प्रकाशित गाइड, और जो कुछ अभी भी टीम की प्रतीक्षा में है।"
+    },
+    "community-guides-moderation": {
+      "title": "मॉडरेशन | गाइड",
+      "description": "गाइड और टिप्पणियाँ जो मॉडरेटर की समीक्षा की प्रतीक्षा में हैं।"
+    },
+    "minecraft-server-list": {
+      "title": "Minecraft सर्वर सूची | समुदाय",
+      "description": "सार्वजनिक Minecraft सर्वर जिनसे आप अभी जुड़ सकते हैं: लाइव खिलाड़ी संख्या, खिलाड़ियों की रेटिंग और कॉपी करने के लिए एक पता।"
+    },
+    "downloads": {
+      "title": "डाउनलोड: MCSH प्लगइन और टूल",
+      "description": "MCSH प्लगइन और दूसरे टूल डाउनलोड करें, जो MCServerHost पर आपके Minecraft सर्वर को मैनेज करने, मॉनिटर करने और बढ़ाने में मदद करते हैं।"
+    },
+    "careers": {
+      "title": "करियर: सपोर्ट टीम से जुड़ें",
+      "description": "MCServerHost की सपोर्ट टीम से जुड़ें और Minecraft सर्वर मालिकों की मदद करें। हम लचीले घंटे, रिमोट वर्क और मुफ़्त सर्वर होस्टिंग देते हैं।"
+    },
+    "email": {
+      "title": "ईमेल होस्टिंग और SMTP रिले",
+      "description": "आपके अपने डोमेन पर वेबमेल और IMAP वाले मेलबॉक्स, और आपके सर्वर व ऐप्स के लिए डिलीवरी इवेंट वाला SMTP रिले। रिले प्लान हर महीने बिल होते हैं।"
+    },
+    "object-storage": {
+      "title": "S3-संगत ऑब्जेक्ट स्टोरेज",
+      "description": "बैकअप, मीडिया और स्थिर फ़ाइलों के लिए S3-संगत स्टोरेज, बकेट और एक्सेस कुंजियों के साथ। आप जितना स्टोर और अनुरोध करते हैं, उतना ही भुगतान करते हैं।"
+    },
+    "refund-policy": {
+      "title": "रिफ़ंड नीति",
+      "description": "MCServerHost कब भुगतान रिफ़ंड करता है, डाउनग्रेड क्रेडिट कैसे काम करता है, और निलंबित सेवा का क्या होता है।"
+    },
+    "contact": {
+      "title": "संपर्क",
+      "description": "MCServerHost से कैसे संपर्क करें, और इसके पीछे की कंपनी।"
+    },
+    "tos": {
+      "title": "सेवा की शर्तें",
+      "description": "खातों, होस्टिंग, बिलिंग, स्वीकार्य उपयोग और उपलब्धता को कवर करने वाली MCServerHost सेवा की शर्तें।"
+    },
+    "privacy": {
+      "title": "गोपनीयता नीति",
+      "description": "MCServerHost खाता, बिलिंग और सेवा डेटा कैसे एकत्र करता है, उपयोग करता है और सुरक्षित रखता है।"
+    },
+    "login": {
+      "title": "लॉग इन",
+      "description": "MCServerHost में साइन इन करें।"
+    },
+    "signup": {
+      "title": "खाता बनाएँ",
+      "description": "MCServerHost खाता बनाएँ और अपना पहला सर्वर तैनात करें।"
+    },
+    "forgot-password": {
+      "title": "पासवर्ड भूल गए",
+      "description": "अपना MCServerHost पासवर्ड रीसेट करें।"
+    },
+    "reset-password": {
+      "title": "पासवर्ड रीसेट करें",
+      "description": "नया MCServerHost पासवर्ड चुनें।"
+    },
+    "verify-email": {
+      "title": "ईमेल सत्यापित करें",
+      "description": "अपना MCServerHost ईमेल पता पुष्टि करें।"
+    },
+    "servers": {
+      "title": "सर्वर",
+      "description": "आपके MCServerHost सर्वर।"
+    },
+    "account": {
+      "title": "क्लाइंट क्षेत्र",
+      "description": "खाता सेटिंग।"
+    },
+    "account-invoices": {
+      "title": "इनवॉइस | क्लाइंट क्षेत्र",
+      "description": "आपके इनवॉइस।"
+    },
+    "account-auto-pay": {
+      "title": "ऑटो-पे | क्लाइंट क्षेत्र",
+      "description": "आवर्ती भुगतान और शेड्यूल।"
+    },
+    "account-profile": {
+      "title": "प्रोफ़ाइल सेटिंग | क्लाइंट क्षेत्र",
+      "description": "आपकी खाता जानकारी और प्राथमिकताएँ।"
+    },
+    "support": {
+      "title": "सहायता",
+      "description": "MCServerHost सहायता टिकट।"
+    },
+    "support-tickets": {
+      "title": "टिकट | सहायता",
+      "description": "आपके MCServerHost सहायता टिकट।"
+    },
+    "support-new": {
+      "title": "नया टिकट | सहायता",
+      "description": "MCServerHost सहायता टिकट खोलें।"
+    },
+    "support-priority": {
+      "title": "Minecraft सर्वर के लिए प्राथमिकता सपोर्ट",
+      "description": "अपने MCServerHost खाते में प्राथमिकता सपोर्ट जोड़ें। आपके टिकट कतार में सबसे आगे रहते हैं, खाते के हर Minecraft सर्वर के लिए।"
+    },
+    "not-found": {
+      "title": "पेज नहीं मिला",
+      "description": "वह MCServerHost पेज मौजूद नहीं है।"
+    },
+    "query": {
+      "community": "समुदाय",
+      "minecraftServers": "Minecraft सर्वर",
+      "minecraftGuides": "Minecraft गाइड",
+      "serversTitle": "{{label}} Minecraft सर्वर",
+      "guidesTitle": "{{label}} Minecraft गाइड",
+      "serversDescription": "{{brand}} पर सार्वजनिक {{label}} Minecraft सर्वर: लाइव खिलाड़ी संख्या, खिलाड़ियों की रेटिंग और कॉपी करने के लिए एक पता।",
+      "guidesDescription": "Minecraft सर्वर के लिए {{label}} गाइड, जिन्हें सर्वर चलाने वाले लोगों ने लिखा है।",
+      "page": "पेज {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "सहायता सत्र",
+    "titleElevated": "स्टाफ़ सत्र",
+    "titleFull": "पूर्ण-पहुँच सत्र",
+    "body": "{{email}} का खाता, केवल देखने के लिए।",
+    "bodyElevated": "स्टाफ़ के रूप में {{email}} के खाते में। सर्वर बदलाव दर्ज होते हैं।",
+    "bodyFull": "पूर्ण पहुँच के साथ {{email}} के खाते में। हर बदलाव दर्ज होता है।",
+    "thisCustomer": "इस ग्राहक",
+    "endSession": "सत्र समाप्त करें"
+  },
+  "staffBar": {
+    "title": "स्टाफ़",
+    "body": "आप स्टाफ़ कंसोल में साइन इन हैं।",
+    "bodyNamed": "{{name}} के रूप में स्टाफ़ कंसोल में साइन इन।",
+    "back": "स्टाफ़ कंसोल पर वापस जाएँ",
+    "hide": "इस बार छिपाएँ",
+    "pill": "स्टाफ़ कंसोल"
+  }
+}

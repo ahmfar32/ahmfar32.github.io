@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Etwas ist schiefgelaufen",
+    "reloadPage": "Seite neu laden"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "goHome": "Zur Startseite",
+    "getHelpOnDiscord": "Hilfe auf Discord erhalten",
+    "needAssistance": "Brauchst du Hilfe? Unsere Community ist für dich da!",
+    "logoAlt": "MCServerHost Logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Wir sind gleich zurück",
+    "description": "MCServerHost führt derzeit geplante Wartungsarbeiten durch, um dein Erlebnis zu verbessern.",
+    "backIn": "Wir sind zurück in",
+    "days": "Tage",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "utc": "UTC",
+    "yourTimezone": "Deine Zeitzone",
+    "updatesInfo": "Für Updates und Informationen:",
+    "joinDiscord": "Tritt unserem Discord-Server bei",
+    "thankYou": "Vielen Dank für deine Geduld und dein Verständnis."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Das konnten wir nicht finden",
+    "linkMayHaveExpired": "Der Link ist möglicherweise abgelaufen oder gehört zu einem anderen Konto.",
+    "goToYourAccount": "Zu deinem Konto",
+    "takingYouThere": "Du wirst weitergeleitet…"
+  },
+  "load": {
+    "title": "Das konnte nicht geladen werden",
+    "body": "Auf unserer Seite ist etwas schiefgelaufen.",
+    "tryAgain": "Erneut versuchen"
+  },
+  "route": {
+    "couldNotLoad": "Diese Seite konnte nicht geladen werden",
+    "checkConnection": "Prüfe deine Verbindung und versuche es erneut.",
+    "retry": "Erneut versuchen",
+    "takingYouToStaffSignIn": "Du wirst zur Team-Anmeldung weitergeleitet…",
+    "takingYouToLogIn": "Du wirst zur Anmeldung weitergeleitet…"
+  },
+  "download": {
+    "incomplete": "Download unvollständig ({{got}} von {{expected}} Bytes)"
+  }
+}

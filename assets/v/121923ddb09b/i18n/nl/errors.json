@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Er is iets misgegaan",
+    "reloadPage": "Pagina herladen"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Pagina niet gevonden",
+    "description": "De pagina die je zoekt bestaat niet of is verplaatst.",
+    "goHome": "Naar home",
+    "getHelpOnDiscord": "Hulp via Discord",
+    "needAssistance": "Hulp nodig? Onze community helpt je graag!",
+    "logoAlt": "MCServerHost logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "We zijn zo terug",
+    "description": "MCServerHost ondergaat momenteel gepland onderhoud om je ervaring te verbeteren.",
+    "backIn": "We zijn terug over",
+    "days": "Dagen",
+    "hours": "Uren",
+    "minutes": "Minuten",
+    "seconds": "Seconden",
+    "utc": "UTC",
+    "yourTimezone": "Jouw tijdzone",
+    "updatesInfo": "Voor updates en informatie:",
+    "joinDiscord": "Neem deel aan onze Discord-server",
+    "thankYou": "Bedankt voor je geduld en begrip."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Dat konden we niet vinden",
+    "linkMayHaveExpired": "De link is mogelijk verlopen, of hoort bij een ander account.",
+    "goToYourAccount": "Naar je account",
+    "takingYouThere": "Je wordt doorgestuurd…"
+  },
+  "load": {
+    "title": "Dat kon niet worden geladen",
+    "body": "Er ging iets mis aan onze kant.",
+    "tryAgain": "Opnieuw proberen"
+  },
+  "route": {
+    "couldNotLoad": "Deze pagina kon niet worden geladen",
+    "checkConnection": "Controleer je verbinding en probeer het opnieuw.",
+    "retry": "Opnieuw proberen",
+    "takingYouToStaffSignIn": "Je wordt naar de teamaanmelding gebracht…",
+    "takingYouToLogIn": "Je wordt naar de inlogpagina gebracht…"
+  },
+  "download": {
+    "incomplete": "Download onvolledig ({{got}} van {{expected}} bytes)"
+  }
+}

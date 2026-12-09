@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "Beranda",
+    "createServer": "Buat server",
+    "serverList": "Daftar server",
+    "community": "Komunitas",
+    "account": "Akun",
+    "wallet": "Dompet",
+    "servers": "Server",
+    "staffConsole": "Konsol staf",
+    "signOut": "Keluar",
+    "login": "Masuk",
+    "signUp": "Daftar",
+    "accountSettings": "Area klien",
+    "viewAllServers": "Lihat semua server",
+    "viewAllCount": "Lihat semua {{count}} server",
+    "myServers": "Server saya",
+    "openMainMenu": "Buka menu utama",
+    "noAddress": "Tidak ada alamat",
+    "addressNotSet": "Alamat belum diatur",
+    "externalServers": "Server eksternal",
+    "support": "Dukungan",
+    "snapshots": "Snapshot",
+    "noServersYet": "Belum ada server"
+  },
+  "discordBanner": {
+    "message": "Bergabunglah dengan komunitas Discord kami untuk dukungan, pembaruan, dan acara eksklusif!",
+    "messageMobile": "Bergabunglah dengan server Discord kami hari ini",
+    "joinNow": "Bergabung sekarang",
+    "joinMobile": "Bergabung",
+    "dismiss": "Tutup banner"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "Memuat…",
+    "backToHome": "Kembali ke beranda"
+  },
+  "community": {
+    "forums": "Forum",
+    "members": "Anggota",
+    "serverList": "Daftar server",
+    "search": "Cari"
+  },
+  "language": {
+    "label": "Bahasa",
+    "en": "Inggris",
+    "nl": "Belanda",
+    "ru": "Rusia",
+    "es": "Spanyol",
+    "fr": "Prancis",
+    "de": "Jerman",
+    "pl": "Polandia",
+    "pt": "Portugis",
+    "cs": "Ceko",
+    "hi": "Hindi",
+    "tr": "Turki",
+    "it": "Italia",
+    "bg": "Bulgaria",
+    "vi": "Vietnam",
+    "id": "Indonesia",
+    "uk": "Ukraina",
+    "ro": "Rumania",
+    "ar": "Arab",
+    "searchPlaceholder": "Cari bahasa...",
+    "noResults": "Bahasa tidak ditemukan",
+    "autoDetected": "Terdeteksi otomatis dari browser Anda"
+  },
+  "languageBanner": {
+    "message": "Halaman ini juga tersedia dalam bahasa: {{language}}.",
+    "switch": "Beralih ke {{language}}",
+    "dismiss": "Tutup"
+  },
+  "currency": {
+    "label": "Mata uang",
+    "menuTitle": "Mata uang tampilan",
+    "trigger": "Mata uang: {{name}} ({{code}})",
+    "note": "Harga ditampilkan dalam mata uang ini sebagai perkiraan. Anda membayar dalam mata uang ini. Faktur dan kredit tetap dalam dolar AS.",
+    "updateFailed": "Kami tidak dapat mengubah mata uang Anda. Coba lagi."
+  },
+  "footer": {
+    "tagline": "Hosting server Minecraft premium dengan performa luar biasa, keandalan, dan dukungan 24/7.",
+    "allRightsReserved": "Hak cipta dilindungi undang-undang.",
+    "tradingName": "MCServerHost adalah nama dagang Coritan LLC.",
+    "languages": "Bahasa",
+    "sections": {
+      "services": "Layanan",
+      "community": "Komunitas",
+      "resources": "Sumber daya",
+      "company": "Perusahaan",
+      "legal": "Informasi hukum"
+    },
+    "links": {
+      "minecraftHosting": "Hosting server Minecraft",
+      "freeMinecraftHosting": "Hosting server Minecraft gratis",
+      "dedicatedServers": "Server khusus",
+      "accountArea": "Area akun",
+      "serverDashboard": "Dasbor server",
+      "communityForums": "Forum komunitas",
+      "minecraftServerList": "Daftar server Minecraft",
+      "memberList": "Daftar anggota",
+      "guides": "Panduan",
+      "members": "Anggota",
+      "careers": "Karier",
+      "downloads": "Unduhan",
+      "serviceStatus": "Status sistem",
+      "termsOfService": "Ketentuan Layanan",
+      "privacyPolicy": "Kebijakan Privasi",
+      "refundPolicy": "Kebijakan Pengembalian Dana",
+      "paynowTos": "Ketentuan PayNow",
+      "support": "Dukungan",
+      "contactUs": "Hubungi kami"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript sedang mati",
+      "body": "Anda melihat versi sederhana halaman ini. Masuk dan memesan memerlukan JavaScript. Aktifkan JavaScript untuk situs ini, lalu muat ulang halaman."
+    },
+    "needed": {
+      "title": "Halaman ini membutuhkan JavaScript",
+      "body": "Halaman ini memasukkan Anda dan memuat akun Anda di browser. Aktifkan JavaScript untuk situs ini, lalu muat ulang halaman."
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: hosting server Minecraft yang langsung berfungsi",
+    "home": {
+      "title": "Hosting server Minecraft gratis | MCServerHost",
+      "description": "MCServerHost menyediakan server Minecraft gratis dan paket berbayar 2 sampai 64 GB, dengan perlindungan DDoS, penyiapan instan, dan panel kontrol lengkap."
+    },
+    "products": {
+      "title": "Paket hosting server Minecraft",
+      "description": "Sewa server Minecraft 2 sampai 64 GB di perangkat keras Hemat atau Performa. Paper, Fabric, Forge, Bedrock, dan proxy tersedia di setiap paket."
+    },
+    "create-free-server": {
+      "title": "Buat server Minecraft gratis",
+      "description": "Buat server Minecraft gratis dengan RAM 4 GB dan perlindungan DDoS. Tidak perlu kartu. Pindah ke paket berbayar kapan pun dunia Anda makin besar."
+    },
+    "status": {
+      "title": "Status sistem",
+      "description": "Pantau beban, memori, dan penggunaan disk setiap node MCServerHost secara langsung, dikelompokkan per lokasi, dan baca insiden yang sedang terbuka."
+    },
+    "community": {
+      "title": "Komunitas Minecraft",
+      "description": "Temukan server Minecraft untuk dimainkan, baca panduan tulisan pemain, dan mengobrol dengan semua orang. Obrolan yang sama ada di server Discord kami."
+    },
+    "community-servers": {
+      "title": "Daftar server Minecraft | Komunitas",
+      "description": "Server Minecraft publik yang bisa Anda masuki sekarang, dengan jumlah pemain langsung, penilaian dari pemain, dan satu alamat untuk disalin."
+    },
+    "community-guides": {
+      "title": "Panduan Minecraft dari pemain | Komunitas",
+      "description": "Panduan penyiapan, tips mod dan performa, serta cara mengelola server, ditulis oleh orang-orang yang menjalankan server Minecraft sendiri."
+    },
+    "community-guides-new": {
+      "title": "Tulis panduan | Panduan",
+      "description": "Tulis panduan untuk komunitas. Draf tetap privat sampai disetujui tim kami."
+    },
+    "community-guides-mine": {
+      "title": "Artikel saya | Panduan",
+      "description": "Draf Anda, panduan Anda yang sudah terbit, dan apa pun yang masih menunggu tim kami."
+    },
+    "community-guides-moderation": {
+      "title": "Moderasi | Panduan",
+      "description": "Panduan dan komentar yang menunggu ditinjau oleh moderator."
+    },
+    "minecraft-server-list": {
+      "title": "Daftar server Minecraft | Komunitas",
+      "description": "Server Minecraft publik yang bisa Anda masuki sekarang, dengan jumlah pemain langsung, penilaian dari pemain, dan satu alamat untuk disalin."
+    },
+    "downloads": {
+      "title": "Unduhan",
+      "description": "Unduh plugin MCSH dan alat lain yang membantu Anda mengelola, memantau, dan memperluas server Minecraft Anda di MCServerHost."
+    },
+    "careers": {
+      "title": "Karier",
+      "description": "Bergabunglah dengan tim dukungan MCServerHost dan bantu pemilik server Minecraft. Kami menawarkan jam fleksibel, kerja jarak jauh, dan hosting gratis."
+    },
+    "email": {
+      "title": "Hosting email dan relai SMTP",
+      "description": "Kotak surat di domain sendiri dengan webmail dan IMAP, plus relai SMTP dengan peristiwa pengiriman untuk server dan aplikasi. Paket relai ditagih bulanan."
+    },
+    "object-storage": {
+      "title": "Penyimpanan objek kompatibel S3",
+      "description": "Penyimpanan kompatibel S3 untuk cadangan, media, dan berkas statis: bucket, kunci akses, dan penjelajah berkas. Bayar sesuai penyimpanan dan permintaan."
+    },
+    "refund-policy": {
+      "title": "Kebijakan Pengembalian Dana",
+      "description": "Kapan MCServerHost mengembalikan dana pembayaran, cara kerja kredit downgrade, dan apa yang terjadi pada layanan yang ditangguhkan."
+    },
+    "contact": {
+      "title": "Kontak",
+      "description": "Cara menghubungi MCServerHost, dan perusahaan di baliknya."
+    },
+    "tos": {
+      "title": "Ketentuan Layanan",
+      "description": "Ketentuan layanan MCServerHost, mencakup akun, hosting, penagihan, penggunaan yang dapat diterima, dan ketersediaan."
+    },
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "description": "Cara MCServerHost mengumpulkan, menggunakan, dan melindungi data akun, penagihan, dan layanan."
+    },
+    "login": {
+      "title": "Masuk",
+      "description": "Masuk ke MCServerHost."
+    },
+    "signup": {
+      "title": "Buat akun",
+      "description": "Buat akun MCServerHost dan jalankan server pertama Anda."
+    },
+    "forgot-password": {
+      "title": "Lupa kata sandi",
+      "description": "Atur ulang kata sandi MCServerHost Anda."
+    },
+    "reset-password": {
+      "title": "Atur ulang kata sandi",
+      "description": "Pilih kata sandi MCServerHost yang baru."
+    },
+    "verify-email": {
+      "title": "Verifikasi email",
+      "description": "Konfirmasi alamat email MCServerHost Anda."
+    },
+    "servers": {
+      "title": "Server",
+      "description": "Server MCServerHost Anda."
+    },
+    "account": {
+      "title": "Area klien",
+      "description": "Pengaturan akun."
+    },
+    "account-invoices": {
+      "title": "Faktur | Area klien",
+      "description": "Faktur Anda."
+    },
+    "account-auto-pay": {
+      "title": "Pembayaran otomatis | Area klien",
+      "description": "Pembayaran berulang dan jadwalnya."
+    },
+    "account-profile": {
+      "title": "Pengaturan profil | Area klien",
+      "description": "Informasi dan preferensi akun Anda."
+    },
+    "support": {
+      "title": "Dukungan",
+      "description": "Tiket dukungan MCServerHost."
+    },
+    "support-tickets": {
+      "title": "Tiket | Dukungan",
+      "description": "Tiket dukungan MCServerHost Anda."
+    },
+    "support-new": {
+      "title": "Tiket baru | Dukungan",
+      "description": "Buka tiket dukungan MCServerHost."
+    },
+    "support-priority": {
+      "title": "Dukungan prioritas untuk server Minecraft",
+      "description": "Tambahkan dukungan prioritas ke akun MCServerHost Anda. Tiket Anda masuk ke urutan terdepan, untuk setiap server Minecraft di akun tersebut."
+    },
+    "not-found": {
+      "title": "Halaman tidak ditemukan",
+      "description": "Halaman MCServerHost itu tidak ada."
+    },
+    "query": {
+      "community": "Komunitas",
+      "minecraftServers": "Server Minecraft",
+      "minecraftGuides": "Panduan Minecraft",
+      "serversTitle": "Server Minecraft {{label}}",
+      "guidesTitle": "Panduan Minecraft {{label}}",
+      "serversDescription": "Server Minecraft {{label}} publik di {{brand}}, dengan jumlah pemain langsung, penilaian dari pemain, dan satu alamat untuk disalin.",
+      "guidesDescription": "Panduan {{label}} untuk server Minecraft, ditulis oleh orang-orang yang menjalankannya.",
+      "page": "Halaman {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "Sesi dukungan",
+    "titleElevated": "Sesi staf",
+    "titleFull": "Sesi akses penuh",
+    "body": "Melihat akun {{email}}, hanya baca.",
+    "bodyElevated": "Berada di akun {{email}} sebagai staf. Perubahan server dicatat.",
+    "bodyFull": "Berada di akun {{email}} dengan akses penuh. Setiap perubahan dicatat.",
+    "thisCustomer": "pelanggan ini",
+    "endSession": "Akhiri sesi"
+  },
+  "staffBar": {
+    "title": "Staf",
+    "body": "Anda masuk ke konsol staf.",
+    "bodyNamed": "Masuk ke konsol staf sebagai {{name}}.",
+    "back": "Kembali ke konsol staf",
+    "hide": "Sembunyikan untuk kunjungan ini",
+    "pill": "Konsol staf"
+  }
+}

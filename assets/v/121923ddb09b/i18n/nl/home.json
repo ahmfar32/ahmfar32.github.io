@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "Minecraft-servers",
+    "titleLine2": "die gewoon werken.",
+    "description": "Klaar met wachten in de rij? Pak een gratis Minecraft-server met 4 GB RAM en lage ping wereldwijd. Geen kaart, geen addertje, geen kleine lettertjes. Klik op aanmaken en je speelt binnen een minuut.",
+    "createServer": "Server aanmaken",
+    "joinDiscord": "Word lid van Discord",
+    "playersOnline": "Spelers online",
+    "serversOnline": "Servers online",
+    "activeServers": "Actieve servers",
+    "registeredUsers": "Geregistreerde gebruikers"
+  },
+  "features": {
+    "heading": "Waarom kiezen voor <hl>MCServerHost</hl>?",
+    "subtitle": "Ervaar de meest geavanceerde Minecraft-serverhosting met premium hardware, directe installatie en een sterk gratis pakket.",
+    "items": {
+      "hardware": {
+        "title": "Premium hardware & gratis pakket",
+        "description": "Start met 4 GB RAM voor altijd gratis met auto-starttechnologie, of stap over op Performance-pakketten met processors tot Ryzen 9 9950X, DDR5-RAM en NVMe-ssd-opslag voor ongeëvenaarde prestaties."
+      },
+      "instant": {
+        "title": "Directe installatie & alles met één klik",
+        "description": "Servers klaar in minder dan 60 seconden. Installeer plugins, modpacks en wissel van versie met één klik. Uitgebreide bestandsbeheerder, live console en volledige SFTP-toegang inbegrepen."
+      },
+      "security": {
+        "title": "Enterprise-beveiliging & 24/7 support",
+        "description": "DDoS-bescherming van bedrijfsniveau met een uptimegarantie van 99,9%. Handmatige back-ups en momentopnamen, MySQL-databases en deskundige support, 24/7 beschikbaar op Discord."
+      }
+    }
+  },
+  "plans": {
+    "heading": "Minecraft-<hl>serverhostingpakketten</hl>",
+    "subtitle": "Begin gratis of ga premium. Geen verborgen kosten, op elk moment opzegbaar.",
+    "mostPopular": "Meest populair",
+    "freeForever": "Voor altijd gratis",
+    "autoSleep": "Auto-Slaap bij inactiviteit",
+    "alwaysOnline": "24/7 altijd online",
+    "forever": "/voor altijd",
+    "startFree": "Start gratis",
+    "getStarted": "Aan de slag",
+    "outOfStock": "Uitverkocht",
+    "viewAllPlans": "Alle pakketten bekijken",
+    "ddosProtection": "DDoS-bescherming",
+    "players": "Ideaal voor {{count}} spelers",
+    "ssdStorage": "NVMe SSD",
+    "nvmeSSD": "NVMe SSD",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Tot Ryzen 9 9950X",
+    "ryzen9950x": "Tot Ryzen 9 9950X",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Minecraft-hosting",
+    "titleHighlight": "Beoordelingen",
+    "subtitle": "Ontdek waarom duizenden kiezen voor MCServerHost voor hun Minecraft-servers.",
+    "previousSlide": "Vorige beoordelingen",
+    "nextSlide": "Volgende beoordelingen",
+    "goToSlide": "Ga naar slide {{number}}",
+    "items": [
+      {
+        "text": "Ik heb in de loop der jaren een paar gratis Minecraft-hosts geprobeerd en de meeste hadden wachtrijen of constante lag. MCServerHost is verrassend stabiel gebleken. Het gratis 4 GB pakket is meer dan genoeg voor mijn kleine vriendengroep (5-6 spelers). De installatie duurde minder dan een minuut en we speelden dezelfde avond nog.",
+        "name": "Daniel Morris",
+        "title": "Verenigde Staten"
+      },
+      {
+        "text": "Ik gebruik het voornamelijk voor een privé survivalwereld met vrienden. De prestaties zijn consistent en de auto-startfunctie is handig omdat we niet 24/7 spelen. Ik vind het ook fijn dat back-ups inbegrepen zijn. Tot nu toe geen grote problemen gehad.",
+        "name": "emily.roberts",
+        "title": "Verenigd Koninkrijk"
+      },
+      {
+        "text": "Het controlepaneel is eenvoudig en overzichtelijk, zelfs voor iemand die niet super technisch is. Plugins geïnstalleerd met één klik en geen problemen gehad met het wisselen van versies. Voor een gratis pakket is dit eerlijk gezegd indrukwekkend.",
+        "name": "Logan Martinez",
+        "title": "Canada"
+      },
+      {
+        "text": "Draai een kleine PvP server met ongeveer 10 spelers en TPS blijft meestal op 20. Geen wachtrijen en geen advertenties is een groot pluspunt. Ik heb later geüpgraded voor meer RAM en het prestatieverschil met de Ryzen CPU is merkbaar.",
+        "name": "xShadowPvP",
+        "title": "Duitsland"
+      },
+      {
+        "text": "Support op Discord reageert daadwerkelijk. Ik heb een ticket geopend over een plugin conflict en kreeg een goede uitleg in plaats van een kopieer-plak antwoord. Server is nu al ongeveer 2 maanden stabiel.",
+        "name": "Ryan Patel",
+        "title": "India"
+      },
+      {
+        "text": "Ik gebruik het gratis pakket om builds en datapacks te testen voordat ik ze upload naar een grotere community server. De bestandsbeheerder en console-toegang maken het makkelijk om snel dingen aan te passen. Het is betrouwbaar genoeg dat ik niet elders hoef te zoeken.",
+        "name": "CraftedByMia",
+        "title": "Australië"
+      },
+      {
+        "text": "Wat me het meest verraste is dat er geen wachtrij is om de server te starten. Hij start gewoon op. 4 GB RAM en 10GB opslag gratis is royaal vergeleken met andere hosts die ik heb geprobeerd. Tot nu toe zeer tevreden.",
+        "name": "Ahmed Khaled",
+        "title": "Egypte"
+      },
+      {
+        "text": "We draaien een licht gemoddede server en het werkt prima. Automatische back-ups geven gemoedsrust. Het dashboard dat live geheugengebruik en spelersaantallen toont is ook handig voor monitoring.",
+        "name": "ItsMeTobias",
+        "title": "Zweden"
+      },
+      {
+        "text": "Overgestapt van een andere populaire host vanwege constante lag spikes. Hier is de ervaring veel soepeler. Zelfs tijdens evenementen met 15+ spelers houdt het goed stand. Prijzen voor de betaalde pakketten zijn ook redelijk als je besluit op te schalen.",
+        "name": "Lucas Ferreira",
+        "title": "Brazilië"
+      },
+      {
+        "text": "Ik begon met het gratis \"GRATIS\" pakket om het uit te proberen en verwachtte niet veel. Na een paar weken ben ik er nog steeds. Makkelijke setup, stabiele uptime en een vriendelijke community op Discord. Het is een solide optie of je nu net begint of een kleine SMP host.",
+        "name": "NetherNico",
+        "title": "Nederland"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Veelgestelde vragen",
+    "subtitle": "Alles wat je moet weten over onze hosting.",
+    "stillHaveQuestions": "Nog vragen?",
+    "contactSupport": "Neem contact op met ons supportteam",
+    "items": [
+      {
+        "question": "Hoe snel kan ik mijn server starten?",
+        "answer": "Je server is klaar in minder dan 60 seconden! Ons geautomatiseerde installatieproces maakt je server direct aan en je krijgt meteen toegang tot je controlepaneel na aankoop."
+      },
+      {
+        "question": "Kan ik later upgraden of downgraden?",
+        "answer": "Ja! Je kunt je server op elk moment upgraden of downgraden. Upgrades zijn direct en je betaalt alleen het evenredige verschil. Downgrades gaan in bij je volgende factuurcyclus."
+      },
+      {
+        "question": "Is DDoS-bescherming inbegrepen?",
+        "answer": "Ja! Alle servers bevatten DDoS-bescherming van bedrijfsniveau zonder extra kosten. Je server blijft online, zelfs tijdens aanvallen, voor ononderbroken gameplay voor je community."
+      },
+      {
+        "question": "Kan ik mods en plugins installeren?",
+        "answer": "Zeker! Je hebt volledige controle over je server. Installeer elke mod, plugin of modpack met onze installer met één klik. We ondersteunen alle belangrijke serversoftware waaronder Paper, Spigot, Forge en Fabric."
+      },
+      {
+        "question": "Welke betaalmethoden accepteren jullie?",
+        "answer": "We accepteren kaarten (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal en cryptocurrency. Afhankelijk van je land en valuta kun je ook betalen via bankincasso of bankoverschrijving, met een lokale methode zoals iDEAL of met nu kopen, later betalen. Het betaalformulier toont de manieren die voor jou beschikbaar zijn. Betalingen worden veilig verwerkt door onze betalingsproviders."
+      },
+      {
+        "question": "Bieden jullie back-ups aan?",
+        "answer": "Ja. Betaalde servers bevatten handmatige back-ups en momentopnamen met herstel met één klik. Je kunt ze op elk moment maken en downloaden naar je computer. Automatische dagelijkse back-ups zijn een betaalde add-on."
+      },
+      {
+        "question": "Wat is het verschil tussen gratis en betaalde servers?",
+        "answer": "Gratis servers zijn perfect voor testen en kleine groepen met 4 GB RAM en auto-slaap bij inactiviteit. Betaalde servers bieden meer RAM, NVMe-opslag die meegroeit met het pakket (20 GB tot 1,25 TB), 24/7 uptime, premium hardware (tot Ryzen 9 9950X + DDR5) en de optie om prioriteitsondersteuning toe te voegen."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Klaar om te",
+    "titleHighlight": "beginnen?",
+    "titleSuffix": "",
+    "subtitle": "Sluit je aan bij duizenden tevreden klanten en ervaar de beste Minecraft-hosting beschikbaar. Begin gratis of ga premium!",
+    "createFreeServer": "Gratis server aanmaken",
+    "joinDiscord": "Word lid van Discord"
+  },
+  "brands": {
+    "badge": "Onze andere merken",
+    "title": "Maak kennis met de",
+    "titleHighlight": "familie",
+    "subtitle": "MCServerHost is onderdeel van een grotere hostingfamilie. Maak kennis met de teams die we ernaast bouwen en beheren.",
+    "visit": "Bezoek {{domain}}",
+    "items": {
+      "minehost": {
+        "tagline": "Gameserverhosting & cloud",
+        "description": "Net als wij is Minehost een aanbieder van gameserverhosting. Het biedt een brede selectie games, van Minecraft en Terraria tot Rust en Valheim, plus schaalbare cloudoplossingen voor al het andere dat je wilt draaien."
+      },
+      "coritan": {
+        "tagline": "Hardware & infrastructuur",
+        "description": "Coritan is de hardware- en infrastructuuraanbieder achter MCServerHost. Zij bouwen en beheren de bare-metalservers, het netwerk en de DDoS-beveiligde backbone waarop elke server draait."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Verifieer je E-mail",
+    "description": "We hebben een verificatiecode naar je e-mailadres gestuurd.\nVoer deze hieronder in om je e-mailadres te verifiëren.",
+    "verificationCode": "Verificatiecode",
+    "codePlaceholder": "Voer de 6-cijferige code in",
+    "cancel": "Annuleren",
+    "verifying": "Verifiëren...",
+    "verifyEmail": "E-mail verifiëren",
+    "successTitle": "E-mail geverifieerd!",
+    "successMessage": "Je e-mail is succesvol geverifieerd."
+  },
+  "errors": {
+    "loginRequired": "Inloggen vereist",
+    "accountNotVerified": "Account niet geverifieerd",
+    "cancel": "Annuleren",
+    "signIn": "Inloggen",
+    "verifyEmail": "E-mail verifiëren",
+    "requestLimitTitle": "Verzendlimiet bereikt",
+    "requestLimitMessage": "Je kunt slechts eens per 30 seconden een verificatie aanvragen.",
+    "requestLimitSubMessage": "Wacht even voordat je het opnieuw probeert.",
+    "verificationFailedTitle": "Verificatie mislukt",
+    "verificationFailedMessage": "Ongeldige verificatiecode. Probeer het opnieuw."
+  },
+  "billing": {
+    "week": "week",
+    "month": "maand",
+    "quarter": "kwartaal",
+    "year": "jaar"
+  }
+}

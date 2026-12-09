@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "Serwery Minecraft,",
+    "titleLine2": "które po prostu działają.",
+    "description": "Masz dość czekania w kolejce? Zdobądź darmowy serwer Minecraft z 4 GB RAM i niskim pingiem na całym świecie. Bez karty, bez haczyka, bez drobnego druku. Kliknij „Utwórz serwer” i zacznij grać w niecałą minutę.",
+    "createServer": "Utwórz serwer",
+    "joinDiscord": "Dołącz do Discorda",
+    "playersOnline": "Graczy online",
+    "serversOnline": "Serwerów online",
+    "registeredUsers": "Zarejestrowanych użytkowników",
+    "activeServers": "Aktywnych serwerów"
+  },
+  "features": {
+    "heading": "Dlaczego warto wybrać <hl>MCServerHost</hl>?",
+    "subtitle": "Poznaj hosting serwerów Minecraft ze sprzętem premium, natychmiastową konfiguracją i darmowym planem, który naprawdę wystarcza.",
+    "items": {
+      "hardware": {
+        "title": "Sprzęt premium i darmowy plan",
+        "description": "Zacznij z 4 GB RAM za darmo na zawsze, z technologią auto-start, albo przejdź na plany Performance z procesorami do Ryzen 9 9950X, pamięcią DDR5 i dyskami NVMe SSD, które zapewniają wyjątkową wydajność."
+      },
+      "instant": {
+        "title": "Natychmiastowa konfiguracja i instalacja jednym kliknięciem",
+        "description": "Serwery gotowe w mniej niż 60 sekund. Instaluj wtyczki, paczki modów i zmieniaj wersje jednym kliknięciem. W zestawie kompleksowy menedżer plików, konsola na żywo i pełny dostęp SFTP."
+      },
+      "security": {
+        "title": "Bezpieczeństwo klasy enterprise i wsparcie 24/7",
+        "description": "Ochrona DDoS klasy enterprise z gwarancją dostępności 99,9%. Ręczne kopie zapasowe i migawki, bazy danych MySQL i eksperckie wsparcie dostępne całą dobę na Discordzie."
+      }
+    }
+  },
+  "plans": {
+    "heading": "Plany hostingu <hl>serwerów Minecraft</hl>",
+    "subtitle": "Zacznij za darmo lub wybierz premium. Bez ukrytych opłat, anuluj w dowolnym momencie.",
+    "mostPopular": "Najpopularniejszy",
+    "freeForever": "Za darmo na zawsze",
+    "autoSleep": "Auto-uśpienie przy bezczynności",
+    "alwaysOnline": "Online 24/7",
+    "forever": "/na zawsze",
+    "startFree": "Zacznij za darmo",
+    "getStarted": "Rozpocznij",
+    "outOfStock": "Brak w magazynie",
+    "viewAllPlans": "Pokaż wszystkie plany",
+    "ddosProtection": "Ochrona DDoS",
+    "players": "Idealne dla {{count}} graczy",
+    "ssdStorage": "NVMe SSD",
+    "nvmeSSD": "NVMe SSD",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Do Ryzen 9 9950X",
+    "ryzen9950x": "Do Ryzen 9 9950X",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Opinie o hostingu",
+    "titleHighlight": "Minecraft",
+    "subtitle": "Zobacz, dlaczego tysiące osób wybiera MCServerHost dla swoich serwerów Minecraft.",
+    "previousSlide": "Poprzednie opinie",
+    "nextSlide": "Następne opinie",
+    "goToSlide": "Przejdź do slajdu {{number}}",
+    "items": [
+      {
+        "text": "Próbowałem kilku darmowych hostów Minecraft na przestrzeni lat i większość z nich miała kolejki lub ciągłe lagi. MCServerHost jest zaskakująco stabilny. Darmowy plan z 4 GB jest więcej niż wystarczający dla mojej małej grupy znajomych (5–6 graczy). Konfiguracja zajęła mniej niż minutę i graliśmy tego samego wieczoru.",
+        "name": "Daniel Morris",
+        "title": "USA"
+      },
+      {
+        "text": "Używam go głównie do prywatnego świata survival ze znajomymi. Wydajność jest stabilna, a funkcja auto-start jest wygodna, bo nie gramy 24/7. Podoba mi się też, że kopie zapasowe są w zestawie. Jak dotąd nie miałem żadnych poważniejszych problemów.",
+        "name": "emily.roberts",
+        "title": "Wielka Brytania"
+      },
+      {
+        "text": "Panel sterowania jest prosty i łatwy w nawigacji, nawet dla kogoś, kto nie jest super techniczny. Zainstalowałem wtyczki jednym kliknięciem i nie miałem problemów ze zmianą wersji. Jak na darmowy plan, to naprawdę robi wrażenie.",
+        "name": "Logan Martinez",
+        "title": "Kanada"
+      },
+      {
+        "text": "Prowadzę mały serwer PvP z około 10 graczami i TPS utrzymuje się na 20 przez większość czasu. Brak kolejek i reklam to duży plus. Później wykupiłem upgrade na więcej RAM i różnica w wydajności z procesorem Ryzen jest odczuwalna.",
+        "name": "xShadowPvP",
+        "title": "Niemcy"
+      },
+      {
+        "text": "Wsparcie na Discordzie jest naprawdę responsywne. Otworzyłem zgłoszenie o konflikcie wtyczek i dostałem właściwe wyjaśnienie zamiast skopiowanej odpowiedzi. Serwer działa stabilnie już od około 2 miesięcy.",
+        "name": "Ryan Patel",
+        "title": "Indie"
+      },
+      {
+        "text": "Używam darmowego planu do testowania budowli i datapaków przed wgraniem ich na większy serwer społecznościowy. Menedżer plików i dostęp do konsoli ułatwiają szybkie wprowadzanie zmian. Jest na tyle niezawodny, że nie musiałem się przenosić gdzie indziej.",
+        "name": "CraftedByMia",
+        "title": "Australia"
+      },
+      {
+        "text": "Najbardziej zaskoczyło mnie to, że nie ma kolejki do uruchomienia serwera. Po prostu się włącza. 4 GB RAM i 10 GB miejsca za darmo to hojna oferta w porównaniu z innymi hostami, które próbowałem. Jak dotąd bardzo zadowolony.",
+        "name": "Ahmed Khaled",
+        "title": "Egipt"
+      },
+      {
+        "text": "Prowadzimy lekko zmodowany serwer i radzi sobie świetnie. Automatyczne kopie zapasowe dają spokój ducha. Dashboard pokazujący użycie pamięci i liczbę graczy na żywo jest też pomocny do monitorowania.",
+        "name": "ItsMeTobias",
+        "title": "Szwecja"
+      },
+      {
+        "text": "Przeniosłem się z innego popularnego hosta z powodu ciągłych skoków lagów. Tutaj doświadczenie jest znacznie lepsze. Nawet podczas eventów z 15+ graczami, serwer trzyma się dobrze. Ceny planów płatnych są też rozsądne, jeśli zdecydujesz się na rozbudowę.",
+        "name": "Lucas Ferreira",
+        "title": "Brazylia"
+      },
+      {
+        "text": "Zacząłem od darmowego planu \"DARMOWY\" tylko żeby spróbować i nie oczekiwałem wiele. Po kilku tygodniach wciąż tutaj jestem. Łatwa konfiguracja, stabilny uptime i przyjazna społeczność na Discordzie. To solidna opcja, niezależnie czy dopiero zaczynasz, czy hostujesz mały SMP.",
+        "name": "NetherNico",
+        "title": "Holandia"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Najczęściej zadawane pytania",
+    "subtitle": "Wszystko, co musisz wiedzieć o naszym hostingu.",
+    "stillHaveQuestions": "Nadal masz pytania?",
+    "contactSupport": "Skontaktuj się z naszym zespołem wsparcia",
+    "items": [
+      {
+        "question": "Jak szybko mogę uruchomić swój serwer?",
+        "answer": "Twój serwer będzie gotowy w mniej niż 60 sekund! Nasz zautomatyzowany proces konfiguracji tworzy serwer natychmiast, a dostęp do panelu sterowania otrzymasz od razu po zakupie."
+      },
+      {
+        "question": "Czy mogę później zmienić plan na wyższy lub niższy?",
+        "answer": "Tak! Możesz zmienić plan serwera w dowolnym momencie. Zmiana na wyższy plan jest natychmiastowa i płacisz tylko proporcjonalną różnicę. Zmiana na niższy plan wchodzi w życie w następnym cyklu rozliczeniowym."
+      },
+      {
+        "question": "Czy ochrona DDoS jest w zestawie?",
+        "answer": "Tak! Wszystkie serwery mają ochronę DDoS klasy enterprise bez dodatkowych kosztów. Twój serwer pozostaje online nawet podczas ataków, zapewniając nieprzerwaną rozgrywkę dla Twojej społeczności."
+      },
+      {
+        "question": "Czy mogę instalować mody i wtyczki?",
+        "answer": "Oczywiście! Masz pełną kontrolę nad swoim serwerem. Instaluj dowolne mody, wtyczki lub paczki modów za pomocą naszego instalatora jednym kliknięciem. Obsługujemy najpopularniejsze oprogramowanie serwerowe, w tym Paper, Spigot, Forge i Fabric."
+      },
+      {
+        "question": "Jakie metody płatności akceptujecie?",
+        "answer": "Akceptujemy karty (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal i kryptowaluty. W zależności od Twojego kraju i waluty możesz też zapłacić poleceniem zapłaty lub przelewem bankowym, metodą lokalną, taką jak iDEAL, albo w opcji kup teraz, zapłać później. Formularz płatności pokazuje dostępne dla Ciebie sposoby. Płatności bezpiecznie przetwarzają nasi dostawcy usług płatniczych."
+      },
+      {
+        "question": "Czy zapewniacie kopie zapasowe?",
+        "answer": "Tak. Serwery płatne obejmują ręczne kopie zapasowe i migawki z przywracaniem jednym kliknięciem. Możesz je tworzyć w dowolnej chwili i pobierać na komputer. Automatyczne codzienne kopie zapasowe to płatny dodatek."
+      },
+      {
+        "question": "Jaka jest różnica między darmowymi a płatnymi serwerami?",
+        "answer": "Darmowe serwery są idealne do testów i małych grup z 4 GB RAM i auto-uśpieniem przy bezczynności. Serwery płatne oferują więcej RAM, pamięć NVMe rosnącą wraz z planem (od 20 GB do 1,25 TB), dostępność 24/7, sprzęt premium (do Ryzen 9 9950X + DDR5) i możliwość dodania priorytetowego wsparcia."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Gotowy, aby",
+    "titleHighlight": "zacząć?",
+    "titleSuffix": "",
+    "subtitle": "Dołącz do tysięcy zadowolonych klientów i poznaj najlepszy hosting Minecraft. Zacznij za darmo lub wybierz premium!",
+    "createFreeServer": "Utwórz darmowy serwer",
+    "joinDiscord": "Dołącz do Discorda"
+  },
+  "brands": {
+    "badge": "Nasze inne marki",
+    "title": "Poznaj",
+    "titleHighlight": "rodzinę",
+    "subtitle": "MCServerHost jest częścią większej rodziny hostingowej. Poznaj zespoły, które rozwijamy obok niego.",
+    "visit": "Odwiedź {{domain}}",
+    "items": {
+      "minehost": {
+        "tagline": "Hosting serwerów gier i chmura",
+        "description": "Podobnie jak my, Minehost jest dostawcą hostingu serwerów gier. Oferuje szeroki wybór gier, od Minecrafta i Terrarii po Rusta i Valheima, a także skalowalne rozwiązania chmurowe do wszystkiego innego."
+      },
+      "coritan": {
+        "tagline": "Sprzęt i infrastruktura",
+        "description": "Coritan to dostawca sprzętu i infrastruktury napędzającej MCServerHost. Buduje i utrzymuje serwery bare-metal, sieć oraz chroniony przed atakami DDoS szkielet, na którym działa każdy serwer."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Zweryfikuj swój e-mail",
+    "description": "Wysłaliśmy kod weryfikacyjny na Twój adres email.\nWpisz go poniżej, aby zweryfikować swój adres email.",
+    "verificationCode": "Kod weryfikacyjny",
+    "codePlaceholder": "Wpisz 6-cyfrowy kod",
+    "cancel": "Anuluj",
+    "verifying": "Weryfikowanie...",
+    "verifyEmail": "Zweryfikuj e-mail",
+    "successTitle": "E-mail zweryfikowany!",
+    "successMessage": "Twój e-mail został pomyślnie zweryfikowany."
+  },
+  "errors": {
+    "loginRequired": "Wymagane logowanie",
+    "accountNotVerified": "Konto niezweryfikowane",
+    "cancel": "Anuluj",
+    "signIn": "Zaloguj się",
+    "verifyEmail": "Zweryfikuj e-mail",
+    "requestLimitTitle": "Osiągnięto limit żądań",
+    "requestLimitMessage": "Możesz wysłać prośbę o weryfikację e-maila tylko raz na 30 sekund.",
+    "requestLimitSubMessage": "Poczekaj przed ponowną próbą.",
+    "verificationFailedTitle": "Weryfikacja nie powiodła się",
+    "verificationFailedMessage": "Nieprawidłowy kod weryfikacyjny. Spróbuj ponownie."
+  },
+  "billing": {
+    "week": "tydzień",
+    "month": "miesiąc",
+    "quarter": "kwartał",
+    "year": "rok"
+  }
+}

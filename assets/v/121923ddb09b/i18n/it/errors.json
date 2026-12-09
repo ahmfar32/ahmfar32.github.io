@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Qualcosa è andato storto",
+    "reloadPage": "Ricarica la pagina"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Pagina non trovata",
+    "description": "La pagina che stai cercando non esiste o è stata spostata.",
+    "goHome": "Vai alla home",
+    "getHelpOnDiscord": "Ottieni aiuto su Discord",
+    "needAssistance": "Hai bisogno di assistenza? La nostra comunità è qui per aiutarti!",
+    "logoAlt": "Logo MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Torneremo presto",
+    "description": "MCServerHost e attualmente in fase di manutenzione programmata per migliorare la tua esperienza.",
+    "backIn": "Saremo di ritorno tra",
+    "days": "Giorni",
+    "hours": "Ore",
+    "minutes": "Minuti",
+    "seconds": "Secondi",
+    "utc": "UTC",
+    "yourTimezone": "Il tuo fuso orario",
+    "updatesInfo": "Per aggiornamenti e informazioni:",
+    "joinDiscord": "Unisciti al nostro server Discord",
+    "thankYou": "Grazie per la pazienza e la comprensione."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Non siamo riusciti a trovarlo",
+    "linkMayHaveExpired": "Il link potrebbe essere scaduto o appartenere a un altro account.",
+    "goToYourAccount": "Vai al tuo account",
+    "takingYouThere": "Reindirizzamento…"
+  },
+  "load": {
+    "title": "Caricamento non riuscito",
+    "body": "Qualcosa è andato storto da parte nostra.",
+    "tryAgain": "Riprova"
+  },
+  "route": {
+    "couldNotLoad": "Impossibile caricare questa pagina",
+    "checkConnection": "Controlla la connessione e riprova.",
+    "retry": "Riprova",
+    "takingYouToStaffSignIn": "Reindirizzamento all'accesso dello staff…",
+    "takingYouToLogIn": "Reindirizzamento all'accesso…"
+  },
+  "download": {
+    "incomplete": "Download incompleto ({{got}} di {{expected}} byte)"
+  }
+}

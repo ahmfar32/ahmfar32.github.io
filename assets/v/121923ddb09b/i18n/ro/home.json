@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "Servere Minecraft",
+    "titleLine2": "care pur și simplu funcționează.",
+    "description": "Te-ai săturat să stai la coadă? Primește un server Minecraft gratuit cu 4 GB RAM și ping scăzut în toată lumea. Fără card, fără capcane, fără litere mici. Apasă „Creează server” și în mai puțin de un minut joci deja.",
+    "createServer": "Creează server",
+    "joinDiscord": "Intră pe Discord",
+    "playersOnline": "Jucători online",
+    "serversOnline": "Servere online",
+    "activeServers": "Servere active",
+    "registeredUsers": "Utilizatori înregistrați"
+  },
+  "features": {
+    "heading": "De ce să alegi <hl>MCServerHost</hl>?",
+    "subtitle": "Descoperă cel mai avansat hosting pentru servere Minecraft, cu hardware premium, configurare instantanee și un plan gratuit de neegalat.",
+    "items": {
+      "hardware": {
+        "title": "Hardware premium și plan gratuit",
+        "description": "Începe cu 4 GB RAM gratuit pe viață, cu tehnologie de pornire automată, sau treci la planurile Performanță, cu procesoare de până la Ryzen 9 9950X, RAM DDR5 și stocare SSD NVMe, pentru performanță fără egal."
+      },
+      "instant": {
+        "title": "Configurare instantanee și totul dintr-un clic",
+        "description": "Servere gata în mai puțin de 60 de secunde. Instalează pluginuri și modpackuri și schimbă versiunile dintr-un singur clic. Manager de fișiere complet, consolă live și acces SFTP complet, toate incluse."
+      },
+      "security": {
+        "title": "Securitate de nivel enterprise și suport 24/7",
+        "description": "Protecție DDoS de nivel enterprise, cu garanție de 99,9% timp de funcționare. Copii de rezervă manuale și snapshoturi, baze de date MySQL și suport de specialitate disponibil non-stop pe Discord."
+      }
+    }
+  },
+  "plans": {
+    "heading": "<hl>Planuri de hosting</hl> pentru servere Minecraft",
+    "subtitle": "Începe gratuit sau treci la premium. Fără taxe ascunse, anulezi oricând.",
+    "mostPopular": "Cel mai popular",
+    "freeForever": "Gratuit pentru totdeauna",
+    "autoSleep": "Repaus automat în inactivitate",
+    "alwaysOnline": "Mereu online, 24/7",
+    "forever": "/pentru totdeauna",
+    "startFree": "Începe gratuit",
+    "getStarted": "Începe acum",
+    "outOfStock": "Stoc epuizat",
+    "viewAllPlans": "Vezi toate planurile",
+    "ddosProtection": "Protecție DDoS",
+    "players": "Ideal pentru jucători: {{count}}",
+    "ssdStorage": "SSD NVMe",
+    "nvmeSSD": "SSD NVMe",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Până la Ryzen 9 9950X",
+    "ryzen9950x": "Până la Ryzen 9 9950X",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Recenzii despre hosting",
+    "titleHighlight": "Minecraft",
+    "subtitle": "Vezi de ce mii de oameni aleg MCServerHost pentru serverele lor Minecraft.",
+    "previousSlide": "Recenziile anterioare",
+    "nextSlide": "Recenziile următoare",
+    "goToSlide": "Mergi la diapozitivul {{number}}",
+    "items": [
+      {
+        "text": "De-a lungul anilor am încercat mai mulți furnizori de hosting Minecraft gratuit și majoritatea aveau cozi sau lag constant. MCServerHost a fost surprinzător de stabil. Planul gratuit de 4 GB este mai mult decât suficient pentru grupul meu mic de prieteni (5–6 jucători). Configurarea a durat mai puțin de un minut și am jucat chiar în seara aceea.",
+        "name": "Daniel Morris",
+        "title": "Statele Unite"
+      },
+      {
+        "text": "Îl folosesc mai ales pentru o lume survival privată, împreună cu prietenii. Performanța a fost constantă, iar pornirea automată e foarte comodă, pentru că nu jucăm non-stop. Îmi place și faptul că sunt incluse copiile de rezervă. Până acum nu am avut probleme serioase.",
+        "name": "emily.roberts",
+        "title": "Regatul Unit"
+      },
+      {
+        "text": "Panoul de control este simplu și ușor de folosit, chiar și pentru cineva care nu se pricepe prea bine la partea tehnică. Am instalat pluginuri dintr-un clic și am schimbat versiunile fără nicio problemă. Pentru un plan gratuit, sincer, este impresionant.",
+        "name": "Logan Martinez",
+        "title": "Canada"
+      },
+      {
+        "text": "Am un server PvP mic, cu aproximativ 10 jucători, iar TPS-ul rămâne la 20 aproape tot timpul. Faptul că nu există cozi și nici reclame este un mare plus. Ulterior am făcut upgrade pentru mai mult RAM, iar diferența de performanță cu procesorul Ryzen se simte clar.",
+        "name": "xShadowPvP",
+        "title": "Germania"
+      },
+      {
+        "text": "Suportul de pe Discord chiar răspunde repede. Am deschis un tichet despre un conflict între pluginuri și am primit o explicație pe bune, nu un răspuns copiat și lipit. Serverul este stabil de aproximativ 2 luni.",
+        "name": "Ryan Patel",
+        "title": "India"
+      },
+      {
+        "text": "Folosesc planul gratuit ca să testez construcții și datapackuri înainte să le încarc pe un server de comunitate mai mare. Managerul de fișiere și accesul la consolă îmi permit să ajustez lucrurile repede. E destul de fiabil încât nu a fost nevoie să mă mut în altă parte.",
+        "name": "CraftedByMia",
+        "title": "Australia"
+      },
+      {
+        "text": "Cel mai mult m-a surprins că nu există coadă de așteptare ca să pornești serverul. Pur și simplu pornește. 4 GB RAM și 10 GB stocare gratuit este mult față de alți furnizori pe care i-am încercat. Până acum, foarte mulțumit.",
+        "name": "Ahmed Khaled",
+        "title": "Egipt"
+      },
+      {
+        "text": "Avem un server cu puține mod-uri și îl duce fără probleme. Copiile de rezervă automate ne dau liniște. Tabloul de bord care arată în timp real memoria folosită și numărul de jucători ajută și la monitorizare.",
+        "name": "ItsMeTobias",
+        "title": "Suedia"
+      },
+      {
+        "text": "M-am mutat de la un alt furnizor popular din cauza vârfurilor constante de lag. Aici experiența a fost mult mai fluidă. Chiar și la evenimente cu peste 15 jucători, se descurcă bine. Prețurile planurilor plătite sunt și ele rezonabile, dacă hotărăști să crești.",
+        "name": "Lucas Ferreira",
+        "title": "Brazilia"
+      },
+      {
+        "text": "Am început cu planul gratuit „GRATUIT” doar ca să încerc și nu m-am așteptat la prea multe. După câteva săptămâni, sunt încă aici. Configurare ușoară, timp de funcționare stabil și o comunitate prietenoasă pe Discord. Este o variantă solidă, fie că abia începi, fie că ai un SMP mic.",
+        "name": "NetherNico",
+        "title": "Olanda"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "Întrebări frecvente",
+    "title": "Întrebări frecvente",
+    "subtitle": "Tot ce trebuie să știi despre hostingul nostru.",
+    "stillHaveQuestions": "Mai ai întrebări?",
+    "contactSupport": "Contactează echipa noastră de suport",
+    "items": [
+      {
+        "question": "Cât de repede îmi pot porni serverul?",
+        "answer": "Serverul tău va fi gata în mai puțin de 60 de secunde! Procesul nostru automat de configurare îți creează serverul instantaneu, iar accesul la panoul de control îl primești imediat după achiziție."
+      },
+      {
+        "question": "Pot face upgrade sau downgrade la plan mai târziu?",
+        "answer": "Da! Poți face upgrade sau downgrade serverului oricând. Upgrade-urile sunt instantanee și plătești doar diferența calculată proporțional. Downgrade-urile intră în vigoare la următorul ciclu de facturare."
+      },
+      {
+        "question": "Este inclusă protecția DDoS?",
+        "answer": "Da! Toate serverele includ protecție DDoS de nivel enterprise, fără costuri suplimentare. Serverul tău rămâne online chiar și în timpul atacurilor, așa că jocul comunității tale nu se întrerupe."
+      },
+      {
+        "question": "Pot instala mod-uri și pluginuri?",
+        "answer": "Sigur că da! Ai control deplin asupra serverului tău. Instalează orice mod-uri, pluginuri sau modpackuri cu instalatorul nostru dintr-un clic. Oferim suport pentru tot software-ul important de server, inclusiv Paper, Spigot, Forge și Fabric."
+      },
+      {
+        "question": "Ce metode de plată sunt acceptate?",
+        "answer": "Acceptăm carduri (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal și criptomonede. În funcție de țara și moneda ta, poți plăti și prin debit bancar sau transfer bancar, cu o metodă locală precum iDEAL sau cu serviciile „cumpără acum, plătește mai târziu”. Formularul de plată îți arată metodele disponibile pentru tine. Plățile sunt procesate în siguranță de furnizorii noștri de plăți."
+      },
+      {
+        "question": "Sunt disponibile copii de rezervă?",
+        "answer": "Da. Serverele plătite includ copii de rezervă manuale și snapshoturi, cu restaurare dintr-un clic. Le poți crea oricând și le poți descărca pe computer. Copiile de rezervă zilnice automate sunt un supliment plătit."
+      },
+      {
+        "question": "Care este diferența dintre serverele gratuite și cele plătite?",
+        "answer": "Serverele gratuite sunt perfecte pentru testare și grupuri mici, cu 4 GB RAM și repaus automat când nu sunt folosite. Serverele plătite oferă mai multă memorie RAM, stocare NVMe care crește odată cu planul (de la 20 GB la 1,25 TB), funcționare 24/7, hardware premium (până la Ryzen 9 9950X + DDR5) și opțiunea de a adăuga suport prioritar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ești gata să",
+    "titleHighlight": "începi?",
+    "titleSuffix": "",
+    "subtitle": "Alătură-te miilor de clienți mulțumiți și descoperă cel mai bun hosting Minecraft disponibil. Începe gratuit sau treci la premium!",
+    "createFreeServer": "Creează un server gratuit",
+    "joinDiscord": "Intră pe Discord"
+  },
+  "brands": {
+    "badge": "Celelalte branduri ale noastre",
+    "title": "Fă cunoștință cu",
+    "titleHighlight": "familia",
+    "subtitle": "MCServerHost face parte dintr-o familie mai largă de furnizori de hosting. Fă cunoștință cu echipele pe care le construim și le conducem alături de el.",
+    "visit": "Vizitează {{domain}}",
+    "items": {
+      "minehost": {
+        "tagline": "Hosting pentru servere de jocuri și cloud",
+        "description": "La fel ca noi, Minehost este un furnizor de hosting pentru servere de jocuri. Oferă o gamă largă de jocuri, de la Minecraft și Terraria până la Rust și Valheim, plus soluții cloud scalabile pentru orice altceva ai nevoie să rulezi."
+      },
+      "coritan": {
+        "tagline": "Hardware și infrastructură",
+        "description": "Coritan este furnizorul de hardware și infrastructură din spatele MCServerHost: construiește și administrează serverele bare-metal, rețeaua și backbone-ul protejat împotriva DDoS pe care rulează fiecare server."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Verifică-ți emailul",
+    "description": "Ți-am trimis un cod de verificare pe adresa ta de email.\nIntrodu-l mai jos ca să îți verifici adresa de email.",
+    "verificationCode": "Cod de verificare",
+    "codePlaceholder": "Introdu codul din 6 cifre",
+    "cancel": "Anulează",
+    "verifying": "Se verifică...",
+    "verifyEmail": "Verifică emailul",
+    "successTitle": "Email verificat!",
+    "successMessage": "Emailul tău a fost verificat cu succes."
+  },
+  "errors": {
+    "loginRequired": "Autentificare necesară",
+    "accountNotVerified": "Cont neverificat",
+    "cancel": "Anulează",
+    "signIn": "Autentifică-te",
+    "verifyEmail": "Verifică emailul",
+    "requestLimitTitle": "Limita de cereri a fost atinsă",
+    "requestLimitMessage": "Poți cere verificarea emailului o singură dată la 30 de secunde.",
+    "requestLimitSubMessage": "Așteaptă puțin înainte să încerci din nou.",
+    "verificationFailedTitle": "Verificare eșuată",
+    "verificationFailedMessage": "Cod de verificare invalid. Încearcă din nou."
+  },
+  "billing": {
+    "week": "săptămână",
+    "month": "lună",
+    "quarter": "trimestru",
+    "year": "an"
+  }
+}

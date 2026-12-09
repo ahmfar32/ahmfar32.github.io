@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "Server Minecraft",
+    "titleLine2": "yang langsung berfungsi.",
+    "description": "Bosan menunggu antrean? Dapatkan server Minecraft gratis dengan RAM 4 GB dan ping rendah di seluruh dunia. Tanpa kartu, tanpa jebakan, tanpa syarat tersembunyi. Klik “Buat server” dan dalam waktu kurang dari semenit Anda sudah bermain.",
+    "createServer": "Buat server",
+    "joinDiscord": "Bergabung ke Discord",
+    "playersOnline": "Pemain online",
+    "serversOnline": "Server online",
+    "activeServers": "Server aktif",
+    "registeredUsers": "Pengguna terdaftar"
+  },
+  "features": {
+    "heading": "Mengapa memilih <hl>MCServerHost</hl>?",
+    "subtitle": "Rasakan hosting server Minecraft paling canggih dengan perangkat keras premium, penyiapan instan, dan paket gratis yang sulit ditandingi.",
+    "items": {
+      "hardware": {
+        "title": "Perangkat keras premium & paket gratis",
+        "description": "Mulai dengan RAM 4 GB gratis selamanya dengan teknologi mulai otomatis, atau upgrade ke paket Performa dengan prosesor hingga Ryzen 9 9950X, RAM DDR5, dan penyimpanan NVMe SSD untuk performa tanpa tanding."
+      },
+      "instant": {
+        "title": "Penyiapan instan & serba satu klik",
+        "description": "Server siap dalam waktu kurang dari 60 detik. Instal plugin, modpack, dan ganti versi dengan satu klik. Pengelola berkas lengkap, konsol langsung, dan akses SFTP penuh sudah termasuk."
+      },
+      "security": {
+        "title": "Keamanan kelas enterprise & dukungan 24/7",
+        "description": "Perlindungan DDoS kelas enterprise dengan jaminan uptime 99,9%. Cadangan manual dan snapshot, basis data MySQL, dan dukungan ahli yang tersedia sepanjang waktu di Discord."
+      }
+    }
+  },
+  "plans": {
+    "heading": "<hl>Paket hosting</hl> server Minecraft",
+    "subtitle": "Mulai gratis atau pilih premium. Tanpa biaya tersembunyi, berhenti kapan saja.",
+    "mostPopular": "Paling populer",
+    "freeForever": "Gratis selamanya",
+    "autoSleep": "Tidur otomatis saat tidak digunakan",
+    "alwaysOnline": "Selalu online 24/7",
+    "forever": "/selamanya",
+    "startFree": "Mulai gratis",
+    "getStarted": "Mulai sekarang",
+    "outOfStock": "Stok habis",
+    "viewAllPlans": "Lihat semua paket",
+    "ddosProtection": "Perlindungan DDoS",
+    "players": "Ideal untuk {{count}} pemain",
+    "ssdStorage": "NVMe SSD",
+    "nvmeSSD": "NVMe SSD",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Hingga Ryzen 9 9950X",
+    "ryzen9950x": "Hingga Ryzen 9 9950X",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Ulasan hosting",
+    "titleHighlight": "Minecraft",
+    "subtitle": "Lihat alasan ribuan orang memilih MCServerHost untuk server Minecraft mereka.",
+    "previousSlide": "Testimoni sebelumnya",
+    "nextSlide": "Testimoni berikutnya",
+    "goToSlide": "Ke slide {{number}}",
+    "items": [
+      {
+        "text": "Selama bertahun-tahun saya sudah mencoba beberapa hosting Minecraft gratis, dan kebanyakan punya antrean atau lag terus-menerus. MCServerHost ternyata stabil di luar dugaan. Paket gratis 4 GB lebih dari cukup untuk kelompok kecil teman saya (5–6 pemain). Penyiapannya kurang dari semenit dan kami sudah bermain di malam yang sama.",
+        "name": "Daniel Morris",
+        "title": "Amerika Serikat"
+      },
+      {
+        "text": "Saya terutama memakainya untuk dunia survival privat bersama teman. Performanya konsisten, dan fitur mulai otomatis membuatnya praktis karena kami tidak bermain 24/7. Saya juga suka karena cadangan sudah termasuk. Sejauh ini belum ada masalah besar.",
+        "name": "emily.roberts",
+        "title": "Inggris Raya"
+      },
+      {
+        "text": "Panel kontrolnya sederhana dan mudah dipakai, bahkan bagi orang yang tidak terlalu paham teknis. Saya menginstal plugin dengan satu klik dan tidak kesulitan berganti versi. Untuk paket gratis, ini jujur mengesankan.",
+        "name": "Logan Martinez",
+        "title": "Kanada"
+      },
+      {
+        "text": "Saya menjalankan server PvP kecil dengan sekitar 10 pemain, dan TPS tetap di 20 hampir sepanjang waktu. Tanpa antrean dan tanpa iklan adalah nilai tambah besar. Saya upgrade belakangan untuk RAM lebih besar, dan perbedaan performa dengan CPU Ryzen terasa jelas.",
+        "name": "xShadowPvP",
+        "title": "Jerman"
+      },
+      {
+        "text": "Dukungan di Discord benar-benar responsif. Saya membuka tiket soal konflik plugin dan mendapat penjelasan yang layak, bukan balasan salin-tempel. Server sudah stabil sekitar 2 bulan sekarang.",
+        "name": "Ryan Patel",
+        "title": "India"
+      },
+      {
+        "text": "Saya memakai paket gratis untuk menguji bangunan dan datapack sebelum mengunggahnya ke server komunitas yang lebih besar. Pengelola berkas dan akses konsol memudahkan penyesuaian dengan cepat. Cukup andal sampai saya tidak perlu pindah ke tempat lain.",
+        "name": "CraftedByMia",
+        "title": "Australia"
+      },
+      {
+        "text": "Yang paling mengejutkan saya, tidak ada antrean untuk menyalakan server. Langsung menyala begitu saja. RAM 4 GB dan penyimpanan 10 GB gratis terbilang murah hati dibandingkan hosting lain yang pernah saya coba. Sejauh ini sangat puas.",
+        "name": "Ahmed Khaled",
+        "title": "Mesir"
+      },
+      {
+        "text": "Kami menjalankan server dengan sedikit mod dan semuanya lancar. Cadangan otomatis memberi rasa tenang. Dasbor yang menampilkan penggunaan memori dan jumlah pemain secara langsung juga membantu untuk pemantauan.",
+        "name": "ItsMeTobias",
+        "title": "Swedia"
+      },
+      {
+        "text": "Saya pindah dari hosting populer lain karena lonjakan lag yang terus-menerus. Di sini pengalamannya jauh lebih mulus. Bahkan saat acara dengan 15+ pemain, server tetap tangguh. Harga paket berbayarnya juga wajar jika Anda memutuskan untuk berkembang.",
+        "name": "Lucas Ferreira",
+        "title": "Brasil"
+      },
+      {
+        "text": "Saya mulai dengan paket gratis “FREE” hanya untuk mencoba dan tidak berharap banyak. Setelah beberapa minggu, saya masih di sini. Penyiapan mudah, uptime stabil, dan komunitas Discord-nya ramah. Pilihan yang solid, entah Anda baru mulai atau mengelola SMP kecil.",
+        "name": "NetherNico",
+        "title": "Belanda"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "Pertanyaan umum",
+    "title": "Pertanyaan yang sering diajukan",
+    "subtitle": "Semua yang perlu Anda ketahui tentang hosting kami.",
+    "stillHaveQuestions": "Masih punya pertanyaan?",
+    "contactSupport": "Hubungi tim dukungan kami",
+    "items": [
+      {
+        "question": "Seberapa cepat server saya bisa berjalan?",
+        "answer": "Server Anda siap dalam waktu kurang dari 60 detik! Proses penyiapan otomatis kami membuat server Anda secara instan, dan akses ke panel kontrol tersedia segera setelah pembelian."
+      },
+      {
+        "question": "Bisakah saya melakukan upgrade atau downgrade paket nanti?",
+        "answer": "Bisa! Anda dapat melakukan upgrade atau downgrade server kapan saja. Upgrade berlaku instan, dan Anda hanya membayar selisihnya secara proporsional. Downgrade berlaku pada siklus penagihan berikutnya."
+      },
+      {
+        "question": "Apakah perlindungan DDoS sudah termasuk?",
+        "answer": "Ya! Semua server sudah termasuk perlindungan DDoS kelas enterprise tanpa biaya tambahan. Server Anda tetap online bahkan saat terjadi serangan, sehingga permainan komunitas Anda tidak terputus."
+      },
+      {
+        "question": "Bisakah saya menginstal mod dan plugin?",
+        "answer": "Tentu saja! Anda memegang kendali penuh atas server Anda. Instal mod, plugin, atau modpack apa pun dengan penginstal satu klik kami. Kami mendukung semua perangkat lunak server utama, termasuk Paper, Spigot, Forge, dan Fabric."
+      },
+      {
+        "question": "Metode pembayaran apa yang diterima?",
+        "answer": "Kami menerima kartu (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal, dan mata uang kripto. Bergantung pada negara dan mata uang Anda, pembayaran juga bisa dilakukan lewat debit bank atau transfer bank, dengan metode lokal seperti iDEAL, atau dengan beli sekarang bayar nanti. Formulir pembayaran menampilkan cara yang tersedia untuk Anda. Pembayaran diproses dengan aman oleh penyedia pembayaran kami."
+      },
+      {
+        "question": "Apakah tersedia cadangan?",
+        "answer": "Ya. Server berbayar sudah termasuk cadangan manual dan snapshot dengan pemulihan satu klik. Anda dapat membuatnya kapan saja dan mengunduhnya ke komputer Anda. Cadangan harian otomatis adalah add-on berbayar."
+      },
+      {
+        "question": "Apa perbedaan server gratis dan berbayar?",
+        "answer": "Server gratis cocok untuk uji coba dan kelompok kecil, dengan RAM 4 GB dan tidur otomatis saat tidak digunakan. Server berbayar menawarkan RAM lebih besar, penyimpanan NVMe yang bertambah sesuai paket (20 GB sampai 1,25 TB), uptime 24/7, perangkat keras premium (hingga Ryzen 9 9950X + DDR5), dan opsi untuk menambahkan dukungan prioritas."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Siap",
+    "titleHighlight": "memulai?",
+    "titleSuffix": "",
+    "subtitle": "Bergabunglah dengan ribuan pelanggan yang puas dan rasakan hosting Minecraft terbaik. Mulai gratis atau pilih premium!",
+    "createFreeServer": "Buat server gratis",
+    "joinDiscord": "Bergabung ke Discord"
+  },
+  "brands": {
+    "badge": "Merek kami yang lain",
+    "title": "Kenali",
+    "titleHighlight": "keluarga kami",
+    "subtitle": "MCServerHost adalah bagian dari keluarga hosting yang lebih luas. Kenali tim yang kami bangun dan jalankan bersamanya.",
+    "visit": "Kunjungi {{domain}}",
+    "items": {
+      "minehost": {
+        "tagline": "Hosting server game & cloud",
+        "description": "Seperti kami, Minehost adalah penyedia hosting server game. Minehost menawarkan beragam game, dari Minecraft dan Terraria hingga Rust dan Valheim, plus solusi cloud yang dapat diskalakan untuk apa pun yang perlu Anda jalankan."
+      },
+      "coritan": {
+        "tagline": "Perangkat keras & infrastruktur",
+        "description": "Coritan adalah penyedia perangkat keras dan infrastruktur yang menjalankan MCServerHost, membangun dan mengoperasikan server bare-metal, jaringan, dan jaringan inti berperlindungan DDoS tempat setiap server berjalan."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Verifikasi email Anda",
+    "description": "Kami telah mengirim kode verifikasi ke alamat email Anda.\nMasukkan kode tersebut di bawah ini untuk memverifikasi alamat email Anda.",
+    "verificationCode": "Kode verifikasi",
+    "codePlaceholder": "Masukkan kode 6 digit",
+    "cancel": "Batal",
+    "verifying": "Memverifikasi...",
+    "verifyEmail": "Verifikasi email",
+    "successTitle": "Email terverifikasi!",
+    "successMessage": "Email Anda berhasil diverifikasi."
+  },
+  "errors": {
+    "loginRequired": "Perlu masuk",
+    "accountNotVerified": "Akun belum diverifikasi",
+    "cancel": "Batal",
+    "signIn": "Masuk",
+    "verifyEmail": "Verifikasi email",
+    "requestLimitTitle": "Batas permintaan tercapai",
+    "requestLimitMessage": "Anda hanya dapat meminta verifikasi email sekali setiap 30 detik.",
+    "requestLimitSubMessage": "Tunggu sebentar sebelum mencoba lagi.",
+    "verificationFailedTitle": "Verifikasi gagal",
+    "verificationFailedMessage": "Kode verifikasi tidak valid. Coba lagi."
+  },
+  "billing": {
+    "week": "minggu",
+    "month": "bulan",
+    "quarter": "3 bulan",
+    "year": "tahun"
+  }
+}

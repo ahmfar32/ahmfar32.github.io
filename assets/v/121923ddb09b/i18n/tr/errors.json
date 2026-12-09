@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Bir şeyler yanlış gitti",
+    "reloadPage": "Sayfayı Yenile"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Sayfa Bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+    "goHome": "Ana Sayfaya Git",
+    "getHelpOnDiscord": "Discord'da Yardım Al",
+    "needAssistance": "Yardıma mı ihtiyacınız var? Topluluğumuz burada!",
+    "logoAlt": "MCServerHost Logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Hemen Döneceğiz",
+    "description": "MCServerHost, deneyiminizi iyileştirmek için şu anda planlı bakım çalışması yapıyor.",
+    "backIn": "Geri dönüş zamanı",
+    "days": "Gün",
+    "hours": "Saat",
+    "minutes": "Dakika",
+    "seconds": "Saniye",
+    "utc": "UTC",
+    "yourTimezone": "Saat diliminiz",
+    "updatesInfo": "Güncellemeler ve bilgi için:",
+    "joinDiscord": "Discord Sunucumuza Katıl",
+    "thankYou": "Anlayışınız ve sabrınız için teşekkür ederiz."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Bunu bulamadık",
+    "linkMayHaveExpired": "Bağlantının süresi dolmuş veya başka bir hesaba ait olabilir.",
+    "goToYourAccount": "Hesabınıza gidin",
+    "takingYouThere": "Yönlendiriliyorsunuz…"
+  },
+  "load": {
+    "title": "Bu yüklenemedi",
+    "body": "Bizim tarafımızda bir şeyler ters gitti.",
+    "tryAgain": "Tekrar dene"
+  },
+  "route": {
+    "couldNotLoad": "Bu sayfa yüklenemedi",
+    "checkConnection": "Bağlantınızı kontrol edip tekrar deneyin.",
+    "retry": "Tekrar dene",
+    "takingYouToStaffSignIn": "Ekip girişine yönlendiriliyorsunuz…",
+    "takingYouToLogIn": "Giriş sayfasına yönlendiriliyorsunuz…"
+  },
+  "download": {
+    "incomplete": "İndirme tamamlanmadı ({{expected}} bayttan {{got}} bayt)"
+  }
+}

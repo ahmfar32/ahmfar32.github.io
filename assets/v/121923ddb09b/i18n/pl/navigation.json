@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "Strona główna",
+    "createServer": "Utwórz serwer",
+    "serverList": "Lista serwerów",
+    "community": "Społeczność",
+    "account": "Konto",
+    "wallet": "Portfel",
+    "servers": "Serwery",
+    "staffConsole": "Konsola zespołu",
+    "signOut": "Wyloguj się",
+    "login": "Zaloguj się",
+    "signUp": "Zarejestruj się",
+    "accountSettings": "Panel klienta",
+    "viewAllServers": "Pokaż wszystkie serwery",
+    "viewAllCount": "Pokaż wszystkie ({{count}}) serwery",
+    "myServers": "Moje serwery",
+    "openMainMenu": "Otwórz menu główne",
+    "noAddress": "Brak adresu",
+    "addressNotSet": "Adres nie ustawiony",
+    "externalServers": "Serwery zewnętrzne",
+    "support": "Wsparcie",
+    "snapshots": "Snapshoty",
+    "noServersYet": "Brak serwerów"
+  },
+  "discordBanner": {
+    "message": "Dołącz do naszej społeczności Discord, aby uzyskać wsparcie, aktualizacje i ekskluzywne wydarzenia!",
+    "messageMobile": "Dołącz do naszego serwera Discord",
+    "joinNow": "Dołącz teraz",
+    "joinMobile": "Dołącz",
+    "dismiss": "Zamknij baner"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "Ładowanie…",
+    "backToHome": "Wróć na stronę główną"
+  },
+  "community": {
+    "forums": "Forum",
+    "members": "Członkowie",
+    "serverList": "Lista serwerów",
+    "search": "Szukaj"
+  },
+  "language": {
+    "label": "Język",
+    "en": "Angielski",
+    "nl": "Niderlandzki",
+    "ru": "Rosyjski",
+    "es": "Hiszpański",
+    "fr": "Francuski",
+    "de": "Niemiecki",
+    "pl": "Polski",
+    "pt": "Portugalski",
+    "cs": "Czeski",
+    "hi": "Hindi",
+    "tr": "Turecki",
+    "it": "Włoski",
+    "bg": "Bułgarski",
+    "vi": "Wietnamski",
+    "id": "Indonezyjski",
+    "uk": "Ukraiński",
+    "ro": "Rumuński",
+    "ar": "Arabski",
+    "searchPlaceholder": "Szukaj języków...",
+    "noResults": "Nie znaleziono języków",
+    "autoDetected": "Automatycznie wykryty z przeglądarki"
+  },
+  "languageBanner": {
+    "message": "Ta strona jest dostępna także w języku: {{language}}.",
+    "switch": "Przełącz na {{language}}",
+    "dismiss": "Zamknij"
+  },
+  "currency": {
+    "label": "Waluta",
+    "menuTitle": "Waluta wyświetlania",
+    "trigger": "Waluta: {{name}} ({{code}})",
+    "note": "Ceny pokazujemy w tej walucie jako szacunek. Płacisz w tej walucie. Faktury i saldo pozostają w dolarach amerykańskich.",
+    "updateFailed": "Nie udało się zmienić waluty. Spróbuj ponownie."
+  },
+  "footer": {
+    "tagline": "Hosting serwerów Minecraft klasy premium z wyjątkową wydajnością, niezawodnością i wsparciem 24/7.",
+    "allRightsReserved": "Wszelkie prawa zastrzeżone.",
+    "tradingName": "MCServerHost jest nazwą handlową Coritan LLC.",
+    "languages": "Języki",
+    "sections": {
+      "services": "Usługi",
+      "community": "Społeczność",
+      "resources": "Zasoby",
+      "company": "Firma",
+      "legal": "Informacje prawne"
+    },
+    "links": {
+      "minecraftHosting": "Hosting Minecraft",
+      "freeMinecraftHosting": "Darmowy hosting Minecraft",
+      "dedicatedServers": "Serwery dedykowane",
+      "accountArea": "Panel konta",
+      "serverDashboard": "Dashboard serwera",
+      "communityForums": "Forum społeczności",
+      "minecraftServerList": "Lista serwerów Minecraft",
+      "memberList": "Lista członków",
+      "guides": "Poradniki",
+      "members": "Członkowie",
+      "careers": "Kariera",
+      "downloads": "Pobieranie",
+      "serviceStatus": "Status systemu",
+      "termsOfService": "Regulamin",
+      "privacyPolicy": "Polityka prywatności",
+      "refundPolicy": "Zasady zwrotów",
+      "paynowTos": "Regulamin PayNow",
+      "support": "Wsparcie",
+      "contactUs": "Kontakt"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript jest wyłączony",
+      "body": "Widzisz uproszczoną wersję tej strony. Logowanie i zamawianie wymagają JavaScriptu. Włącz go dla tej witryny i odśwież stronę."
+    },
+    "needed": {
+      "title": "Ta strona wymaga JavaScriptu",
+      "body": "Loguje Cię i wczytuje Twoje konto w przeglądarce. Włącz JavaScript dla tej witryny i odśwież stronę."
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: hosting serwerów Minecraft, który po prostu działa",
+    "home": {
+      "title": "Hosting serwerów Minecraft z darmowym planem | MCServerHost",
+      "description": "Zacznij od darmowego serwera Minecraft lub wybierz plan od 2 do 64 GB. Ochrona DDoS, natychmiastowa konfiguracja i pełny panel sterowania."
+    },
+    "products": {
+      "title": "Wynajem serwera Minecraft: plany hostingu",
+      "description": "Wynajem serwera Minecraft: plany od 2 do 64 GB na sprzęcie Budget lub Performance. Paper, Fabric, Forge, Bedrock i proxy w każdym planie."
+    },
+    "create-free-server": {
+      "title": "Załóż darmowy serwer Minecraft",
+      "description": "Załóż darmowy serwer Minecraft z 4 GB RAM i ochroną DDoS. Bez karty. Przejdź na płatny plan, gdy Twój świat się rozrośnie i potrzebuje więcej mocy."
+    },
+    "status": {
+      "title": "Status systemu i obciążenie serwerów",
+      "description": "Sprawdź na żywo obciążenie, pamięć i zajętość dysku każdego węzła MCServerHost według lokalizacji oraz zobacz aktualne incydenty."
+    },
+    "community": {
+      "title": "Społeczność Minecraft: serwery i poradniki",
+      "description": "Znajdź serwer Minecraft, do którego dołączysz, czytaj poradniki pisane przez graczy i rozmawiaj ze wszystkimi. Ten sam czat działa na naszym Discordzie."
+    },
+    "community-servers": {
+      "title": "Lista serwerów Minecraft | Społeczność",
+      "description": "Publiczne serwery Minecraft, do których możesz dołączyć od razu, z liczbą graczy na żywo, ocenami graczy i jednym adresem do skopiowania."
+    },
+    "community-guides": {
+      "title": "Poradniki Minecraft od graczy | Społeczność",
+      "description": "Instrukcje konfiguracji, porady o modach i wydajności oraz poradniki serwerowe, pisane przez ludzi, którzy sami prowadzą serwery Minecraft."
+    },
+    "community-guides-new": {
+      "title": "Napisz poradnik | Poradniki",
+      "description": "Napisz poradnik dla społeczności. Szkice pozostają prywatne, dopóki zespół ich nie zatwierdzi."
+    },
+    "community-guides-mine": {
+      "title": "Moje artykuły | Poradniki",
+      "description": "Twoje szkice, opublikowane poradniki i wszystko, co wciąż czeka na zespół."
+    },
+    "community-guides-moderation": {
+      "title": "Moderacja | Poradniki",
+      "description": "Poradniki i komentarze czekające na przejrzenie przez moderatora."
+    },
+    "minecraft-server-list": {
+      "title": "Lista serwerów Minecraft | Społeczność",
+      "description": "Publiczne serwery Minecraft, do których możesz dołączyć od razu, z liczbą graczy na żywo, ocenami graczy i jednym adresem do skopiowania."
+    },
+    "downloads": {
+      "title": "Pobierz wtyczkę MCSH do Minecrafta",
+      "description": "Pobierz wtyczkę MCSH i inne narzędzia, które pomagają zarządzać serwerem Minecraft na MCServerHost, monitorować go i rozbudowywać."
+    },
+    "careers": {
+      "title": "Praca w zespole wsparcia",
+      "description": "Dołącz do zespołu wsparcia MCServerHost i pomagaj właścicielom serwerów Minecraft. Oferujemy elastyczne godziny, pracę zdalną i darmowy hosting serwera."
+    },
+    "email": {
+      "title": "Hosting poczty i przekaźnik SMTP",
+      "description": "Skrzynki pocztowe we własnej domenie z webmailem i IMAP oraz przekaźnik SMTP ze zdarzeniami dostarczenia dla Twoich serwerów i aplikacji."
+    },
+    "object-storage": {
+      "title": "Magazyn obiektowy zgodny z S3",
+      "description": "Magazyn zgodny z S3 na kopie zapasowe, multimedia i pliki statyczne, z bucketami i kluczami dostępu. Płacisz za to, co przechowujesz i pobierasz."
+    },
+    "refund-policy": {
+      "title": "Polityka zwrotów",
+      "description": "Kiedy MCServerHost zwraca płatność, jak działa kredyt przy obniżeniu planu i co dzieje się z zawieszoną usługą."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "description": "Jak skontaktować się z MCServerHost i kim jest firma za nim stojąca."
+    },
+    "tos": {
+      "title": "Regulamin",
+      "description": "Regulamin MCServerHost obejmujący konta, hosting, rozliczenia, dopuszczalne użycie i dostępność."
+    },
+    "privacy": {
+      "title": "Polityka prywatności",
+      "description": "Jak MCServerHost zbiera, wykorzystuje i chroni dane konta, rozliczeń i usług."
+    },
+    "login": {
+      "title": "Zaloguj się",
+      "description": "Zaloguj się do MCServerHost."
+    },
+    "signup": {
+      "title": "Utwórz konto",
+      "description": "Utwórz konto MCServerHost i uruchom swój pierwszy serwer."
+    },
+    "forgot-password": {
+      "title": "Nie pamiętam hasła",
+      "description": "Zresetuj hasło do MCServerHost."
+    },
+    "reset-password": {
+      "title": "Resetuj hasło",
+      "description": "Wybierz nowe hasło do MCServerHost."
+    },
+    "verify-email": {
+      "title": "Zweryfikuj e-mail",
+      "description": "Potwierdź swój adres e-mail w MCServerHost."
+    },
+    "servers": {
+      "title": "Serwery",
+      "description": "Twoje serwery MCServerHost."
+    },
+    "account": {
+      "title": "Strefa klienta",
+      "description": "Ustawienia konta."
+    },
+    "account-invoices": {
+      "title": "Faktury | Strefa klienta",
+      "description": "Twoje faktury."
+    },
+    "account-auto-pay": {
+      "title": "Płatność automatyczna | Strefa klienta",
+      "description": "Płatności cykliczne i harmonogramy."
+    },
+    "account-profile": {
+      "title": "Ustawienia profilu | Strefa klienta",
+      "description": "Informacje o Twoim koncie i preferencje."
+    },
+    "support": {
+      "title": "Wsparcie",
+      "description": "Zgłoszenia do wsparcia MCServerHost."
+    },
+    "support-tickets": {
+      "title": "Zgłoszenia | Wsparcie",
+      "description": "Twoje zgłoszenia do wsparcia MCServerHost."
+    },
+    "support-new": {
+      "title": "Nowe zgłoszenie | Wsparcie",
+      "description": "Otwórz zgłoszenie do wsparcia MCServerHost."
+    },
+    "support-priority": {
+      "title": "Priorytetowe wsparcie dla serwerów Minecraft",
+      "description": "Dodaj priorytetowe wsparcie do konta MCServerHost. Twoje zgłoszenia trafiają na początek kolejki, dla każdego serwera Minecraft na koncie."
+    },
+    "not-found": {
+      "title": "Nie znaleziono strony",
+      "description": "Ta strona MCServerHost nie istnieje."
+    },
+    "query": {
+      "community": "Społeczność",
+      "minecraftServers": "Serwery Minecraft",
+      "minecraftGuides": "Poradniki Minecraft",
+      "serversTitle": "Serwery Minecraft {{label}}",
+      "guidesTitle": "Poradniki Minecraft {{label}}",
+      "serversDescription": "Publiczne serwery Minecraft {{label}} na {{brand}}, z liczbą graczy na żywo, ocenami graczy i jednym adresem do skopiowania.",
+      "guidesDescription": "Poradniki {{label}} dla serwerów Minecraft, pisane przez ludzi, którzy je prowadzą.",
+      "page": "Strona {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "Sesja wsparcia",
+    "titleElevated": "Sesja zespołu",
+    "titleFull": "Sesja z pełnym dostępem",
+    "body": "Konto {{email}}, tylko do odczytu.",
+    "bodyElevated": "Na koncie {{email}} jako zespół. Zmiany serwerów są rejestrowane.",
+    "bodyFull": "Na koncie {{email}} z pełnym dostępem. Każda zmiana jest rejestrowana.",
+    "thisCustomer": "tego klienta",
+    "endSession": "Zakończ sesję"
+  },
+  "staffBar": {
+    "title": "Zespół",
+    "body": "Jesteś zalogowany do konsoli zespołu.",
+    "bodyNamed": "W konsoli zespołu jako {{name}}.",
+    "back": "Wróć do konsoli zespołu",
+    "hide": "Ukryj na czas tej wizyty",
+    "pill": "Konsola zespołu"
+  }
+}

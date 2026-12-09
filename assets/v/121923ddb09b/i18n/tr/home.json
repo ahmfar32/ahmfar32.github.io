@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "Sorunsuz çalışan",
+    "titleLine2": "Minecraft sunucuları.",
+    "description": "Kuyrukta beklemekten sıkıldınız mı? 4 GB RAM ve dünya genelinde düşük pingle ücretsiz bir Minecraft sunucusu edinin. Kart yok, gizli ücret yok, ince yazı yok. Oluştur'a tıklayın, bir dakikadan kısa sürede oynamaya başlayın.",
+    "createServer": "Sunucu Oluştur",
+    "joinDiscord": "Discord'a Katıl",
+    "playersOnline": "Çevrimiçi oyuncu",
+    "serversOnline": "Çevrimiçi sunucu",
+    "activeServers": "Aktif sunucu",
+    "registeredUsers": "Kayıtlı kullanıcı"
+  },
+  "features": {
+    "heading": "Neden <hl>MCServerHost</hl>?",
+    "subtitle": "Premium donanım, anında kurulum ve eşsiz ücretsiz plan ile en gelişmiş Minecraft sunucu barındırma deneyimini yaşayın.",
+    "items": {
+      "hardware": {
+        "title": "Premium Donanım ve Ücretsiz Plan",
+        "description": "Otomatik başlatma teknolojisiyle sonsuza kadar ücretsiz 4 GB RAM ile başlayın ya da rakipsiz performans için DDR5 RAM, NVMe SSD depolama ve Ryzen 9 9950X'e kadar işlemci sunan planlara yükseltin."
+      },
+      "instant": {
+        "title": "Anında Kurulum ve Her Şey Tek Tıkla",
+        "description": "Sunucular 60 saniyeden kısa sürede hazır. Tek tıkla eklenti ve modpack yükleyin, sürüm değiştirin. Kapsamlı dosya yöneticisi, canlı konsol ve tam SFTP erişimi dahildir."
+      },
+      "security": {
+        "title": "Kurumsal Güvenlik ve 7/24 Destek",
+        "description": "%99,9 çalışma süresi garantisiyle kurumsal düzeyde DDoS koruması. Manuel yedeklemeler ve anlık görüntüler, MySQL veritabanları ve Discord'da 7/24 uzman desteği."
+      }
+    }
+  },
+  "plans": {
+    "heading": "Minecraft Sunucu <hl>Barındırma Planları</hl>",
+    "subtitle": "Ücretsiz başlayın ya da premium'a geçin. Gizli ücret yok, istediğiniz zaman iptal edin.",
+    "mostPopular": "En Popüler",
+    "freeForever": "Sonsuza Kadar Ücretsiz",
+    "autoSleep": "Boştayken Otomatik Uyku Modu",
+    "alwaysOnline": "7/24 Her Zaman Çevrimiçi",
+    "forever": "/sonsuza kadar",
+    "startFree": "Ücretsiz Başla",
+    "getStarted": "Hemen Başla",
+    "outOfStock": "Stokta yok",
+    "viewAllPlans": "Tüm planları görüntüleyin",
+    "ddosProtection": "DDoS Koruması",
+    "players": "{{count}} oyuncu için ideal",
+    "ssdStorage": "NVMe SSD",
+    "nvmeSSD": "NVMe SSD",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Ryzen 9 9950X'e kadar",
+    "ryzen9950x": "Ryzen 9 9950X'e kadar",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Minecraft Sunucu",
+    "titleHighlight": "Yorumları",
+    "subtitle": "Binlerce kişinin Minecraft sunucuları için neden MCServerHost'u tercih ettiğini görün.",
+    "previousSlide": "Önceki yorumlar",
+    "nextSlide": "Sonraki yorumlar",
+    "goToSlide": "{{number}}. slayta git",
+    "items": [
+      {
+        "text": "Yıllar içinde birkaç ücretsiz Minecraft hosting hizmeti denedim ve çoğunda kuyruk ya da sürekli lag vardı. MCServerHost şaşırtıcı derecede kararlı oldu. 4 GB ücretsiz plan, küçük arkadaş grubum (5-6 oyuncu) için fazlasıyla yeterli. Kurulum bir dakikadan kısa sürdü ve aynı akşam oynuyorduk.",
+        "name": "Daniel Morris",
+        "title": "Amerika Birleşik Devletleri"
+      },
+      {
+        "text": "Ağırlıklı olarak arkadaşlarımla özel bir survival dünyası için kullanıyorum. Performans tutarlı ve otomatik başlatma özelliği, 7/24 oynamadığımız için çok işimize yarıyor. Yedeklemelerin dahil olması da iyi. Şimdiye kadar ciddi bir sorunla karşılaşmadım.",
+        "name": "emily.roberts",
+        "title": "Birleşik Krallık"
+      },
+      {
+        "text": "Kontrol paneli sade ve gezinmesi kolay, teknik konularda çok deneyimli biri olmasam da kolayca kullandım. Tek tıkla eklenti yükledim ve sürüm değiştirmekte de sorun yaşamadım. Ücretsiz bir plan için gerçekten etkileyici.",
+        "name": "Logan Martinez",
+        "title": "Kanada"
+      },
+      {
+        "text": "Yaklaşık 10 oyuncuyla küçük bir PvP sunucusu çalıştırıyorum ve TPS çoğunlukla 20'de kalıyor. Kuyruk yok, reklam yok; büyük artı. Daha fazla RAM için sonradan yükselttim ve Ryzen işlemciyle performans farkı gözle görülür.",
+        "name": "xShadowPvP",
+        "title": "Almanya"
+      },
+      {
+        "text": "Discord'daki destek gerçekten hızlı yanıt veriyor. Bir eklenti çakışması hakkında bilet açtım ve kopyala-yapıştır bir cevap yerine düzgün bir açıklama aldım. Sunucu yaklaşık 2 aydır kararlı çalışıyor.",
+        "name": "Ryan Patel",
+        "title": "Hindistan"
+      },
+      {
+        "text": "Ücretsiz planı, büyük bir topluluk sunucusuna yüklemeden önce yapıları ve datapacks'ları test etmek için kullanıyorum. Dosya yöneticisi ve konsol erişimi, şeyleri hızlıca düzenlemeyi kolaylaştırıyor. Başka bir yere geçmeme gerek duymayacak kadar güvenilir.",
+        "name": "CraftedByMia",
+        "title": "Avustralya"
+      },
+      {
+        "text": "Beni en çok şaşırtan şey sunucuyu başlatmak için bekleme kuyruğunun olmaması. Direkt açılıyor. 4 GB RAM ve 10 GB depolama alanını ücretsiz vermesi, denediğim diğer hosting hizmetlerine kıyasla oldukça cömert. Şimdiye kadar çok memnunum.",
+        "name": "Ahmed Khaled",
+        "title": "Mısır"
+      },
+      {
+        "text": "Hafif modlu bir sunucu çalıştırıyoruz ve gayet iyi idare ediyor. Otomatik yedeklemeler gönül rahatlığı sağlıyor. Kontrol panelinin bellek kullanımını ve oyuncu sayısını canlı göstermesi de izleme açısından çok işlevsel.",
+        "name": "ItsMeTobias",
+        "title": "İsveç"
+      },
+      {
+        "text": "Sürekli lag spike'ları nedeniyle başka bir popüler hostingten geçiş yaptım. Buradaki deneyim çok daha akıcı. 15+ oyunculu etkinliklerde bile iyi tutuyor. Ölçeklendirmeye karar verirseniz ücretli planların fiyatlandırması da makul.",
+        "name": "Lucas Ferreira",
+        "title": "Brezilya"
+      },
+      {
+        "text": "Sadece denemek için ücretsiz \"ÜCRETSİZ\" planıyla başladım ve çok fazla bir şey beklemiyordum. Birkaç hafta sonra hâlâ buradayım. Kolay kurulum, kararlı çalışma süresi ve Discord'da güler yüzlü topluluk. İster yeni başlayın ister küçük bir SMP barındırın, sağlam bir seçenek.",
+        "name": "NetherNico",
+        "title": "Hollanda"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "SSS",
+    "title": "Sıkça Sorulan Sorular",
+    "subtitle": "Hosting hizmetimiz hakkında bilmeniz gereken her şey.",
+    "stillHaveQuestions": "Hâlâ sorunuz var mı?",
+    "contactSupport": "Destek ekibimizle iletişime geçin",
+    "items": [
+      {
+        "question": "Sunucumu ne kadar sürede çalıştırabilirim?",
+        "answer": "Sunucunuz 60 saniyeden kısa sürede hazır olur! Otomatik kurulum sürecimiz sunucunuzu anında oluşturur ve satın alma işleminin hemen ardından kontrol panelinize erişim sağlarsınız."
+      },
+      {
+        "question": "Planımı daha sonra yükseltebilir veya düşürebilir miyim?",
+        "answer": "Evet! Sunucunuzu istediğiniz zaman yükseltebilir veya düşürebilirsiniz. Yükseltmeler anında gerçekleşir ve yalnızca orantılı fark ücretini ödersiniz. Düşürmeler bir sonraki fatura döneminde geçerli olur."
+      },
+      {
+        "question": "DDoS koruması dahil mi?",
+        "answer": "Evet! Tüm sunucularda ek ücret olmadan kurumsal düzeyde DDoS koruması bulunur. Saldırılar sırasında bile sunucunuz çevrimiçi kalır, topluluğunuz için kesintisiz oyun deneyimi sağlanır."
+      },
+      {
+        "question": "Mod ve eklenti yükleyebilir miyim?",
+        "answer": "Kesinlikle! Sunucunuz üzerinde tam denetime sahipsiniz. Tek tıklı yükleyicimizle istediğiniz mod, eklenti veya modpack'i yükleyin. Paper, Spigot, Forge ve Fabric dahil tüm büyük sunucu yazılımlarını destekliyoruz."
+      },
+      {
+        "question": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+        "answer": "Kartları (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal ve kripto para birimlerini kabul ediyoruz. Ülkenize ve para biriminize göre banka otomatik ödemesi veya havale, iDEAL gibi yerel bir yöntem ya da şimdi al, sonra öde seçeneğiyle de ödeyebilirsiniz. Ödeme formu size açık olan yolları gösterir. Ödemeler, ödeme sağlayıcılarımız tarafından güvenle işlenir."
+      },
+      {
+        "question": "Yedekleme hizmeti sunuyor musunuz?",
+        "answer": "Evet. Ücretli sunucular tek tıkla geri yükleme özellikli manuel yedeklemeler ve anlık görüntüler içerir. Bunları istediğiniz zaman oluşturup bilgisayarınıza indirebilirsiniz. Otomatik günlük yedeklemeler ücretli bir eklentidir."
+      },
+      {
+        "question": "Ücretsiz ve ücretli sunucular arasındaki fark nedir?",
+        "answer": "Ücretsiz sunucular, 4 GB RAM ve boştayken otomatik uyku moduna sahip olup test ve küçük gruplar için idealdir. Ücretli sunucular daha fazla RAM, planla birlikte büyüyen NVMe depolama (20 GB'tan 1,25 TB'ye), 7/24 çalışma süresi, premium donanım (Ryzen 9 9950X'e kadar + DDR5) ve öncelikli destek ekleme seçeneği sunar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Başlamaya",
+    "titleHighlight": "Hazır mısınız?",
+    "titleSuffix": "",
+    "subtitle": "Binlerce memnun müşteriye katılın ve en iyi Minecraft sunucu deneyimini yaşayın. Ücretsiz başlayın ya da premium'a geçin!",
+    "createFreeServer": "Ücretsiz Sunucu Oluştur",
+    "joinDiscord": "Discord'a Katıl"
+  },
+  "brands": {
+    "badge": "Diğer Markalarımız",
+    "title": "Ailemizle",
+    "titleHighlight": "Tanışın",
+    "subtitle": "MCServerHost, daha geniş bir hosting ailesinin parçasıdır. Onun yanında kurup işlettiğimiz ekiplerle tanışın.",
+    "visit": "{{domain}} adresini ziyaret et",
+    "items": {
+      "minehost": {
+        "tagline": "Oyun sunucusu hosting ve bulut",
+        "description": "Bizim gibi Minehost da bir oyun sunucusu hosting sağlayıcısıdır. Minecraft ve Terraria'dan Rust ve Valheim'a kadar geniş bir oyun yelpazesinin yanı sıra geri kalan her şey için ölçeklenebilir bulut çözümleri sunar."
+      },
+      "coritan": {
+        "tagline": "Donanım ve altyapı",
+        "description": "Coritan, MCServerHost'a güç veren donanım ve altyapı sağlayıcısıdır; her sunucunun üzerinde çalıştığı fiziksel sunucuları, ağı ve DDoS korumalı omurgayı kurar ve işletir."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "E-postanızı Doğrulayın",
+    "description": "E-posta adresinize bir doğrulama kodu gönderdik.\nE-posta adresinizi doğrulamak için lütfen aşağıya girin.",
+    "verificationCode": "Doğrulama Kodu",
+    "codePlaceholder": "6 haneli kodu girin",
+    "cancel": "İptal",
+    "verifying": "Doğrulanıyor...",
+    "verifyEmail": "E-postayı Doğrula",
+    "successTitle": "E-posta Doğrulandı!",
+    "successMessage": "E-posta adresiniz başarıyla doğrulandı."
+  },
+  "errors": {
+    "loginRequired": "Giriş Gerekli",
+    "accountNotVerified": "Hesap Doğrulanmamış",
+    "cancel": "İptal",
+    "signIn": "Giriş Yap",
+    "verifyEmail": "E-postayı Doğrula",
+    "requestLimitTitle": "İstek Sınırına Ulaşıldı",
+    "requestLimitMessage": "E-posta doğrulama isteği her 30 saniyede bir gönderilebilir.",
+    "requestLimitSubMessage": "Lütfen tekrar denemeden önce bekleyin.",
+    "verificationFailedTitle": "Doğrulama Başarısız",
+    "verificationFailedMessage": "Geçersiz doğrulama kodu. Lütfen tekrar deneyin."
+  },
+  "billing": {
+    "week": "hafta",
+    "month": "ay",
+    "quarter": "çeyrek",
+    "year": "yıl"
+  }
+}

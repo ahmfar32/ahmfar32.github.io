@@ -1,0 +1,204 @@
+{
+  "hero": {
+    "titleLine1": "mightycraft servers",
+    "titleLine2": "that just work.",
+    "description": "Done waiting in queue? Get a free Minecraft server with 4GB RAM and low ping worldwide. No card, no catch, no fine print. Click create and you're playing in under a minute.",
+    "createServer": "Create Server",
+    "joinDiscord": "Join Discord",
+    "playersOnline": "Players Online",
+    "serversOnline": "Servers Online",
+    "activeServers": "Active Servers",
+    "registeredUsers": "Registered Users"
+  },
+  "features": {
+    "heading": "Why Choose <hl>MCServerHost</hl>?",
+    "subtitle": "Experience the most advanced Minecraft server hosting with premium hardware, instant setup, and unbeatable free tier.",
+    "items": {
+      "hardware": {
+        "title": "Premium Hardware & Free Tier",
+        "description": "Start with 4 GB RAM free forever with auto-start technology, or upgrade to Performance plans with processors up to Ryzen 9 9950X, DDR5 RAM and NVMe SSD storage for unmatched performance."
+      },
+      "instant": {
+        "title": "Instant Setup & One-Click Everything",
+        "description": "Servers ready in under 60 seconds. Install plugins, modpacks, and switch versions with one click. Comprehensive file manager, live console, and full SFTP access included."
+      },
+      "security": {
+        "title": "Enterprise Security & 24/7 Support",
+        "description": "Enterprise-grade DDoS protection with 99.9% uptime guarantee. Manual backups and snapshots, MySQL databases, and expert support available around the clock on Discord."
+      }
+    }
+  },
+  "plans": {
+    "heading": "Minecraft Server <hl>Hosting Plans</hl>",
+    "subtitle": "Start free or go premium. No hidden fees, cancel anytime.",
+    "mostPopular": "Most Popular",
+    "freeForever": "Free Forever",
+    "autoSleep": "Auto-Sleep When Idle",
+    "alwaysOnline": "24/7 Always Online",
+    "forever": "/forever",
+    "startFree": "Start Free",
+    "getStarted": "Get Started",
+    "outOfStock": "Out of stock",
+    "viewAllPlans": "View all plans",
+    "ddosProtection": "DDoS Protection",
+    "players": "Ideal for {{count}} Players",
+    "ssdStorage": "NVMe SSD",
+    "nvmeSSD": "NVMe SSD",
+    "ddr4": "DDR5",
+    "ddr5": "DDR5",
+    "intelMultiCore": "Up to Ryzen 9 9950X",
+    "ryzen9950x": "Up to Ryzen 9 9950X",
+    "ram": "RAM"
+  },
+  "testimonials": {
+    "title": "Minecraft Hosting",
+    "titleHighlight": "Reviews",
+    "subtitle": "See why thousands choose MCServerHost for their Minecraft servers.",
+    "previousSlide": "Previous testimonials",
+    "nextSlide": "Next testimonials",
+    "goToSlide": "Go to slide {{number}}",
+    "items": [
+      {
+        "text": "I've tried a few free Minecraft hosts over the years and most of them had queues or constant lag. MCServerHost has been surprisingly stable. The 4GB free plan is more than enough for my small friend group (5–6 players). Setup took less than a minute and we were playing the same evening.",
+        "name": "Daniel Morris",
+        "title": "United States"
+      },
+      {
+        "text": "I mainly use it for a private survival world with friends. Performance has been consistent and the auto-start feature makes it convenient since we don't play 24/7. I also like that backups are included. Haven't had any major issues so far.",
+        "name": "emily.roberts",
+        "title": "United Kingdom"
+      },
+      {
+        "text": "The control panel is simple and easy to navigate, even for someone who isn't super technical. Installed plugins with one click and had no trouble switching versions. For a free tier, this is honestly impressive.",
+        "name": "Logan Martinez",
+        "title": "Canada"
+      },
+      {
+        "text": "Running a small PvP server with around 10 players and TPS stays at 20 most of the time. No queues and no ads is a big plus. I upgraded later for more RAM and the performance difference with the Ryzen CPU is noticeable.",
+        "name": "xShadowPvP",
+        "title": "Germany"
+      },
+      {
+        "text": "Support on Discord is actually responsive. I opened a ticket about a plugin conflict and got a proper explanation instead of a copy-paste reply. Server has been stable for about 2 months now.",
+        "name": "Ryan Patel",
+        "title": "India"
+      },
+      {
+        "text": "I use the free plan to test builds and datapacks before uploading them to a larger community server. The file manager and console access make it easy to tweak things quickly. It's reliable enough that I haven't needed to move elsewhere.",
+        "name": "CraftedByMia",
+        "title": "Australia"
+      },
+      {
+        "text": "What surprised me most is that there's no waiting line to start the server. It just boots up. 4GB RAM and 10GB storage for free is generous compared to other hosts I've tried. So far, very satisfied.",
+        "name": "Ahmed Khaled",
+        "title": "Egypt"
+      },
+      {
+        "text": "We're running a lightly modded server and it handles it fine. Automatic backups give some peace of mind. The dashboard showing memory usage and player count live is also helpful for monitoring.",
+        "name": "ItsMeTobias",
+        "title": "Sweden"
+      },
+      {
+        "text": "Moved from another popular host because of constant lag spikes. Here the experience has been much smoother. Even during events with 15+ players, it holds up well. Pricing on the paid plans is also reasonable if you decide to scale.",
+        "name": "Lucas Ferreira",
+        "title": "Brazil"
+      },
+      {
+        "text": "I started on the free \"FREE\" plan just to try it out and didn't expect much. After a few weeks, I'm still here. Easy setup, stable uptime, and friendly community on Discord. It's a solid option whether you're just starting or hosting a small SMP.",
+        "name": "NetherNico",
+        "title": "Netherlands"
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about our hosting.",
+    "stillHaveQuestions": "Still have questions?",
+    "contactSupport": "Contact our support team",
+    "items": [
+      {
+        "question": "How quickly can I get my server running?",
+        "answer": "Your server will be ready in under 60 seconds! Our automated setup process creates your server instantly, and you'll receive access to your control panel immediately after purchase."
+      },
+      {
+        "question": "Can I upgrade or downgrade my plan later?",
+        "answer": "Yes! You can upgrade or downgrade your server at any time. Upgrades are instant, and you'll only pay the prorated difference. Downgrades take effect at your next billing cycle."
+      },
+      {
+        "question": "Is DDoS protection included?",
+        "answer": "Yes! All servers include enterprise-grade DDoS protection at no extra cost. Your server stays online even during attacks, ensuring uninterrupted gameplay for your community."
+      },
+      {
+        "question": "Can I install mods and plugins?",
+        "answer": "Absolutely! You have full control over your server. Install any mods, plugins, or modpacks with our one-click installer. We support all major server software including Paper, Spigot, Forge, and Fabric."
+      },
+      {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept cards (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal and cryptocurrency. Depending on your country and currency, you can also pay by bank debit or bank transfer, with a local method such as iDEAL, or with buy now pay later. The payment form shows the ways open to you. Payments are processed securely by our payment providers."
+      },
+      {
+        "question": "Do you provide backups?",
+        "answer": "Yes. Paid servers include manual backups and snapshots with one-click restoration. You can create them anytime and download them to your computer. Automatic daily backups are a paid add-on."
+      },
+      {
+        "question": "What's the difference between free and paid servers?",
+        "answer": "Free servers are perfect for testing and small groups with 4 GB RAM and auto-sleep when idle. Paid servers offer more RAM, NVMe storage that grows with the plan (20 GB to 1.25 TB), 24/7 uptime, premium hardware (up to Ryzen 9 9950X + DDR5), and the option to add Priority Support."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to",
+    "titleHighlight": "Start?",
+    "titleSuffix": "",
+    "subtitle": "Join thousands of satisfied customers and experience the best Minecraft hosting available. Start free or go premium!",
+    "createFreeServer": "Create Free Server",
+    "joinDiscord": "Join Discord"
+  },
+  "brands": {
+    "badge": "Our Other Brands",
+    "title": "Meet the",
+    "titleHighlight": "Family",
+    "subtitle": "MCServerHost is part of a wider hosting family. Meet the teams we build and run alongside it.",
+    "visit": "Visit {{domain}}",
+    "items": {
+      "minehost": {
+        "tagline": "Game server hosting & cloud",
+        "description": "Like us, Minehost is a game server hosting provider. It offers a broad variety of games from Minecraft and Terraria to Rust and Valheim, plus scalable cloud solutions for anything else you need to run."
+      },
+      "coritan": {
+        "tagline": "Hardware & infrastructure",
+        "description": "Coritan is the hardware and infrastructure provider powering MCServerHost, building and operating the bare-metal servers, networking and DDoS-protected backbone that every server runs on."
+      }
+    }
+  },
+  "verifyEmail": {
+    "title": "Verify Your Email",
+    "description": "We've sent a verification code to your email address.\nPlease enter it below to verify your email address.",
+    "verificationCode": "Verification Code",
+    "codePlaceholder": "Enter the 6-digit code",
+    "cancel": "Cancel",
+    "verifying": "Verifying...",
+    "verifyEmail": "Verify Email",
+    "successTitle": "Email Verified!",
+    "successMessage": "Your email has been successfully verified."
+  },
+  "errors": {
+    "loginRequired": "Login Required",
+    "accountNotVerified": "Account Not Verified",
+    "cancel": "Cancel",
+    "signIn": "Sign In",
+    "verifyEmail": "Verify Email",
+    "requestLimitTitle": "Request Limit Reached",
+    "requestLimitMessage": "You can only request to verify your email once every 30 seconds.",
+    "requestLimitSubMessage": "Please wait before trying again.",
+    "verificationFailedTitle": "Verification Failed",
+    "verificationFailedMessage": "Invalid verification code. Please try again."
+  },
+  "billing": {
+    "week": "week",
+    "month": "month",
+    "quarter": "quarter",
+    "year": "year"
+  }
+}

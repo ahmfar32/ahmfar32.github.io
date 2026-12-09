@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Đã xảy ra lỗi",
+    "reloadPage": "Tải lại trang"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Không tìm thấy trang",
+    "description": "Trang bạn đang tìm không tồn tại hoặc đã được chuyển đi.",
+    "goHome": "Về trang chủ",
+    "getHelpOnDiscord": "Nhận trợ giúp trên Discord",
+    "needAssistance": "Cần hỗ trợ? Cộng đồng của chúng tôi luôn sẵn sàng giúp bạn!",
+    "logoAlt": "Logo MCServerHost",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Chúng tôi sẽ sớm quay lại",
+    "description": "MCServerHost đang được bảo trì theo lịch để cải thiện trải nghiệm của bạn.",
+    "backIn": "Chúng tôi sẽ quay lại sau",
+    "days": "Ngày",
+    "hours": "Giờ",
+    "minutes": "Phút",
+    "seconds": "Giây",
+    "utc": "UTC",
+    "yourTimezone": "Múi giờ của bạn",
+    "updatesInfo": "Để xem cập nhật và thông tin:",
+    "joinDiscord": "Tham gia máy chủ Discord của chúng tôi",
+    "thankYou": "Cảm ơn bạn đã kiên nhẫn và thông cảm."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Chúng tôi không tìm thấy mục này",
+    "linkMayHaveExpired": "Liên kết có thể đã hết hạn, hoặc thuộc về một tài khoản khác.",
+    "goToYourAccount": "Đến tài khoản của bạn",
+    "takingYouThere": "Đang đưa bạn đến đó…"
+  },
+  "load": {
+    "title": "Không tải được nội dung này",
+    "body": "Đã xảy ra lỗi ở phía chúng tôi.",
+    "tryAgain": "Thử lại"
+  },
+  "route": {
+    "couldNotLoad": "Không thể tải trang này",
+    "checkConnection": "Hãy kiểm tra kết nối và thử lại.",
+    "retry": "Thử lại",
+    "takingYouToStaffSignIn": "Đang đưa bạn đến trang đăng nhập dành cho đội ngũ…",
+    "takingYouToLogIn": "Đang đưa bạn đến trang đăng nhập…"
+  },
+  "download": {
+    "incomplete": "Tải xuống chưa hoàn tất ({{got}} trên {{expected}} byte)"
+  }
+}

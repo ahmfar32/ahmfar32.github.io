@@ -1,0 +1,51 @@
+{
+  "boundary": {
+    "somethingWentWrong": "Něco se pokazilo",
+    "reloadPage": "Obnovit stránku"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Stránka nenalezena",
+    "description": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.",
+    "goHome": "Na úvodní stránku",
+    "getHelpOnDiscord": "Získat pomoc na Discordu",
+    "needAssistance": "Potřebujete pomoc? Naše komunita je tu pro vás!",
+    "logoAlt": "MCServerHost Logo",
+    "discordAlt": "Discord"
+  },
+  "maintenance": {
+    "title": "Brzy se vrátíme",
+    "description": "MCServerHost v současné době prochází plánovanou údržbou za účelem vylepšení vašeho zážitku.",
+    "backIn": "Vrátíme se za",
+    "days": "Dny",
+    "hours": "Hodiny",
+    "minutes": "Minuty",
+    "seconds": "Sekundy",
+    "utc": "UTC",
+    "yourTimezone": "Vaše časové pásmo",
+    "updatesInfo": "Pro aktualizace a informace:",
+    "joinDiscord": "Přidejte se na náš Discord server",
+    "thankYou": "Děkujeme za vaši trpělivost a pochopení."
+  },
+  "compat": {
+    "weCouldNotFindThat": "Tohle jsme nenašli",
+    "linkMayHaveExpired": "Odkaz možná vypršel nebo patří k jinému účtu.",
+    "goToYourAccount": "Přejít na účet",
+    "takingYouThere": "Přesměrování…"
+  },
+  "load": {
+    "title": "Toto se nenačetlo",
+    "body": "Něco se pokazilo na naší straně.",
+    "tryAgain": "Zkusit znovu"
+  },
+  "route": {
+    "couldNotLoad": "Tuto stránku se nepodařilo načíst",
+    "checkConnection": "Zkontrolujte připojení a zkuste to znovu.",
+    "retry": "Zkusit znovu",
+    "takingYouToStaffSignIn": "Přesměrování na přihlášení týmu…",
+    "takingYouToLogIn": "Přesměrování na přihlášení…"
+  },
+  "download": {
+    "incomplete": "Stahování neúplné ({{got}} z {{expected}} bajtů)"
+  }
+}

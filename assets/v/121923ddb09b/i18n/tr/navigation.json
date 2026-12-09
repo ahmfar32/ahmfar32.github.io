@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "Ana Sayfa",
+    "createServer": "Sunucu Oluştur",
+    "serverList": "Sunucu Listesi",
+    "community": "Topluluk",
+    "account": "Hesap",
+    "wallet": "Cüzdan",
+    "servers": "Sunucular",
+    "staffConsole": "Personel konsolu",
+    "signOut": "Çıkış Yap",
+    "login": "Giriş Yap",
+    "signUp": "Kayıt Ol",
+    "accountSettings": "Müşteri Paneli",
+    "viewAllServers": "Tüm Sunucuları Görüntüle",
+    "viewAllCount": "{{count}} sunucunun tamamını görüntüle",
+    "myServers": "Sunucularım",
+    "openMainMenu": "Ana menüyü aç",
+    "noAddress": "Adres yok",
+    "addressNotSet": "Adres ayarlanmamış",
+    "externalServers": "Harici sunucular",
+    "support": "Destek",
+    "snapshots": "Anlık görüntüler",
+    "noServersYet": "Henüz sunucu yok"
+  },
+  "discordBanner": {
+    "message": "Destek, güncellemeler ve özel etkinlikler için Discord topluluğumuza katılın!",
+    "messageMobile": "Discord sunucumuza bugün katılın",
+    "joinNow": "Hemen Katılın",
+    "joinMobile": "Katılın",
+    "dismiss": "Başlığı kapat"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "Yükleniyor…",
+    "backToHome": "Ana sayfaya dön"
+  },
+  "community": {
+    "forums": "Forumlar",
+    "members": "Üyeler",
+    "serverList": "Sunucu Listesi",
+    "search": "Ara"
+  },
+  "language": {
+    "label": "Dil",
+    "en": "İngilizce",
+    "nl": "Hollandaca",
+    "ru": "Rusça",
+    "es": "İspanyolca",
+    "fr": "Fransızca",
+    "de": "Almanca",
+    "pl": "Lehçe",
+    "pt": "Portekizce",
+    "cs": "Çekçe",
+    "hi": "Hintçe",
+    "tr": "Türkçe",
+    "it": "İtalyanca",
+    "bg": "Bulgarca",
+    "vi": "Vietnamca",
+    "id": "Endonezce",
+    "uk": "Ukraynaca",
+    "ro": "Romence",
+    "ar": "Arapça",
+    "searchPlaceholder": "Dil ara...",
+    "noResults": "Dil bulunamadı",
+    "autoDetected": "Tarayıcınızdan otomatik olarak algılandı"
+  },
+  "languageBanner": {
+    "message": "Bu sayfa şu dilde de mevcut: {{language}}.",
+    "switch": "{{language}} olarak göster",
+    "dismiss": "Kapat"
+  },
+  "currency": {
+    "label": "Para birimi",
+    "menuTitle": "Görüntülenen para birimi",
+    "trigger": "Para birimi: {{name}} ({{code}})",
+    "note": "Fiyatlar bu para biriminde tahmini olarak gösterilir. Ödemenizi bu para biriminde yaparsınız. Faturalar ve bakiye ABD doları olarak kalır.",
+    "updateFailed": "Para biriminizi değiştiremedik. Lütfen tekrar deneyin."
+  },
+  "footer": {
+    "tagline": "Üstün performans, güvenilirlik ve 7/24 destek sunan premium Minecraft sunucu barındırma hizmeti.",
+    "allRightsReserved": "Tüm hakları saklıdır.",
+    "tradingName": "MCServerHost, Coritan LLC'nin ticari adıdır.",
+    "languages": "Diller",
+    "sections": {
+      "services": "Hizmetler",
+      "community": "Topluluk",
+      "resources": "Kaynaklar",
+      "company": "Şirket",
+      "legal": "Yasal"
+    },
+    "links": {
+      "minecraftHosting": "Minecraft Sunucu Kiralama",
+      "freeMinecraftHosting": "Ücretsiz Minecraft Sunucusu",
+      "dedicatedServers": "Dedicated Sunucular",
+      "accountArea": "Hesap Paneli",
+      "serverDashboard": "Sunucu Paneli",
+      "communityForums": "Topluluk Forumları",
+      "minecraftServerList": "Minecraft Sunucu Listesi",
+      "memberList": "Üye Listesi",
+      "guides": "Rehberler",
+      "members": "Üyeler",
+      "careers": "Kariyer",
+      "downloads": "İndirmeler",
+      "serviceStatus": "Sistem Durumu",
+      "termsOfService": "Kullanım Koşulları",
+      "privacyPolicy": "Gizlilik Politikası",
+      "refundPolicy": "İade Politikası",
+      "paynowTos": "PayNow Koşulları",
+      "support": "Destek",
+      "contactUs": "Bize Ulaşın"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript kapalı",
+      "body": "Bu sayfanın basit sürümünü görüyorsunuz. Giriş yapmak ve sipariş vermek için JavaScript gerekir. Bu site için açın, sonra sayfayı yenileyin."
+    },
+    "needed": {
+      "title": "Bu sayfa için JavaScript gerekir",
+      "body": "Sizi giriş yaptırır ve hesabınızı tarayıcıda yükler. Bu site için JavaScript'i açın, sonra sayfayı yenileyin."
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: Sorunsuz çalışan Minecraft sunucu kiralama",
+    "home": {
+      "title": "MCServerHost: Minecraft Sunucu Kiralama ve Ücretsiz Sunucu",
+      "description": "MCServerHost ile ücretsiz bir Minecraft sunucusu kurun. DDoS koruması, anında kurulum, tam kontrol paneli ve 2 GB'tan 64 GB'a ücretli planlar."
+    },
+    "products": {
+      "title": "Minecraft Sunucu Kiralama Planları",
+      "description": "2 GB'tan 64 GB'a Minecraft sunucu kiralama planları. Budget veya Performance donanımı seçin. Her planda Paper, Fabric, Forge, Bedrock ve proxy var."
+    },
+    "create-free-server": {
+      "title": "Ücretsiz Minecraft Sunucusu Oluştur",
+      "description": "Ücretsiz Minecraft sunucusu açın: 4 GB RAM ve DDoS koruması dahil. Kart gerekmez. Dünyanız büyüyünce istediğiniz zaman ücretli plana geçin."
+    },
+    "status": {
+      "title": "Sistem Durumu",
+      "description": "Her MCServerHost düğümünün canlı yük, bellek ve disk kullanımını konuma göre gruplanmış olarak görün ve devam eden kesintileri takip edin."
+    },
+    "community": {
+      "title": "Minecraft Topluluğu",
+      "description": "Katılacak bir Minecraft sunucusu bulun, oyuncuların yazdığı rehberleri okuyun ve herkesle sohbet edin. Aynı sohbet Discord sunucumuzda da çalışır."
+    },
+    "community-servers": {
+      "title": "Minecraft Sunucu Listesi | Topluluk",
+      "description": "Hemen katılabileceğiniz herkese açık Minecraft sunucuları: canlı oyuncu sayıları, oyuncu puanları ve kopyalamak için tek bir adres."
+    },
+    "community-guides": {
+      "title": "Minecraft Rehberleri | Topluluk",
+      "description": "Kurulum adımları, mod ve performans ipuçları ile sunucu rehberleri. Hepsini kendi Minecraft sunucusunu işleten oyuncular yazdı."
+    },
+    "community-guides-new": {
+      "title": "Rehber yaz | Rehberler",
+      "description": "Topluluk için bir rehber yazın. Taslaklar ekip onaylayana kadar özel kalır."
+    },
+    "community-guides-mine": {
+      "title": "Makalelerim | Rehberler",
+      "description": "Taslaklarınız, yayınlanan rehberleriniz ve hâlâ ekibi bekleyen her şey."
+    },
+    "community-guides-moderation": {
+      "title": "Moderasyon | Rehberler",
+      "description": "Bir moderatörün incelemesini bekleyen rehberler ve yorumlar."
+    },
+    "minecraft-server-list": {
+      "title": "Minecraft Sunucu Listesi | Topluluk",
+      "description": "Hemen katılabileceğiniz herkese açık Minecraft sunucuları: canlı oyuncu sayıları, oyuncu puanları ve kopyalamak için tek bir adres."
+    },
+    "downloads": {
+      "title": "İndirmeler: MCSH Eklentisi ve Araçlar",
+      "description": "MCServerHost üzerindeki Minecraft sunucunuzu yönetmenize, izlemenize ve genişletmenize yardımcı olan MCSH eklentisini ve diğer araçları indirin."
+    },
+    "careers": {
+      "title": "Kariyer: Destek Ekibine Katılın",
+      "description": "MCServerHost destek ekibine katılın ve Minecraft sunucu sahiplerine yardım edin. Esnek saatler, uzaktan çalışma ve ücretsiz sunucu barındırma sunuyoruz."
+    },
+    "email": {
+      "title": "E-posta barındırma ve SMTP relay",
+      "description": "Kendi alan adınızda web postası ve IMAP destekli posta kutuları, sunucularınız ve uygulamalarınız için teslim olaylı bir SMTP relay."
+    },
+    "object-storage": {
+      "title": "S3 uyumlu nesne depolama",
+      "description": "Yedekler, medya ve statik dosyalar için S3 uyumlu depolama, bucket ve erişim anahtarlarıyla. Depoladığınız ve istediğiniz kadar ödersiniz."
+    },
+    "refund-policy": {
+      "title": "İade Politikası",
+      "description": "MCServerHost'un bir ödemeyi ne zaman iade ettiği, düşürme kredisinin nasıl çalıştığı ve askıya alınan bir hizmete ne olduğu."
+    },
+    "contact": {
+      "title": "İletişim",
+      "description": "MCServerHost'a nasıl ulaşılır ve arkasındaki şirket."
+    },
+    "tos": {
+      "title": "Hizmet Şartları",
+      "description": "Hesaplar, barındırma, faturalandırma, kabul edilebilir kullanım ve erişilebilirliği kapsayan MCServerHost hizmet şartları."
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "description": "MCServerHost'un hesap, faturalandırma ve hizmet verilerini nasıl topladığı, kullandığı ve koruduğu."
+    },
+    "login": {
+      "title": "Giriş yap",
+      "description": "MCServerHost'a giriş yapın."
+    },
+    "signup": {
+      "title": "Hesap oluştur",
+      "description": "Bir MCServerHost hesabı oluşturun ve ilk sunucunuzu kurun."
+    },
+    "forgot-password": {
+      "title": "Şifremi unuttum",
+      "description": "MCServerHost şifrenizi sıfırlayın."
+    },
+    "reset-password": {
+      "title": "Şifreyi sıfırla",
+      "description": "Yeni bir MCServerHost şifresi seçin."
+    },
+    "verify-email": {
+      "title": "E-postayı doğrula",
+      "description": "MCServerHost e-posta adresinizi onaylayın."
+    },
+    "servers": {
+      "title": "Sunucular",
+      "description": "MCServerHost sunucularınız."
+    },
+    "account": {
+      "title": "Müşteri Alanı",
+      "description": "Hesap ayarları."
+    },
+    "account-invoices": {
+      "title": "Faturalar | Müşteri Alanı",
+      "description": "Faturalarınız."
+    },
+    "account-auto-pay": {
+      "title": "Otomatik Ödeme | Müşteri Alanı",
+      "description": "Yinelenen ödemeler ve planlar."
+    },
+    "account-profile": {
+      "title": "Profil Ayarları | Müşteri Alanı",
+      "description": "Hesap bilgileriniz ve tercihleriniz."
+    },
+    "support": {
+      "title": "Destek",
+      "description": "MCServerHost destek biletleri."
+    },
+    "support-tickets": {
+      "title": "Biletler | Destek",
+      "description": "MCServerHost destek biletleriniz."
+    },
+    "support-new": {
+      "title": "Yeni bilet | Destek",
+      "description": "Bir MCServerHost destek bileti açın."
+    },
+    "support-priority": {
+      "title": "Minecraft sunucuları için öncelikli destek",
+      "description": "MCServerHost hesabınıza öncelikli destek ekleyin. Biletleriniz sıranın önüne geçer, hesaptaki her Minecraft sunucusu için."
+    },
+    "not-found": {
+      "title": "Sayfa bulunamadı",
+      "description": "Böyle bir MCServerHost sayfası yok."
+    },
+    "query": {
+      "community": "Topluluk",
+      "minecraftServers": "Minecraft Sunucuları",
+      "minecraftGuides": "Minecraft Rehberleri",
+      "serversTitle": "{{label}} Minecraft Sunucuları",
+      "guidesTitle": "{{label}} Minecraft Rehberleri",
+      "serversDescription": "{{brand}} üzerindeki herkese açık {{label}} Minecraft sunucuları: canlı oyuncu sayıları, oyuncu puanları ve kopyalamak için tek bir adres.",
+      "guidesDescription": "Minecraft sunucuları için {{label}} rehberleri. Hepsini sunucuyu işleten kişiler yazdı.",
+      "page": "Sayfa {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "Destek oturumu",
+    "titleElevated": "Personel oturumu",
+    "titleFull": "Tam erişim oturumu",
+    "body": "{{email}} hesabı, salt okunur.",
+    "bodyElevated": "{{email}} hesabında personel olarak. Sunucu değişiklikleri kaydedilir.",
+    "bodyFull": "{{email}} hesabında tam erişimle. Her değişiklik kaydedilir.",
+    "thisCustomer": "bu müşterinin",
+    "endSession": "Oturumu bitir"
+  },
+  "staffBar": {
+    "title": "Personel",
+    "body": "Personel konsolunda oturum açtınız.",
+    "bodyNamed": "Personel konsolunda {{name}} olarak oturum açık.",
+    "back": "Personel konsoluna dön",
+    "hide": "Bu ziyaret için gizle",
+    "pill": "Personel konsolu"
+  }
+}

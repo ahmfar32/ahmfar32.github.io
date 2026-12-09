@@ -1,0 +1,291 @@
+{
+  "navbar": {
+    "home": "Acasă",
+    "createServer": "Creează server",
+    "serverList": "Listă de servere",
+    "community": "Comunitate",
+    "account": "Cont",
+    "wallet": "Portofel",
+    "servers": "Servere",
+    "staffConsole": "Consola echipei",
+    "signOut": "Deconectează-te",
+    "login": "Autentifică-te",
+    "signUp": "Înregistrează-te",
+    "accountSettings": "Zona clienților",
+    "viewAllServers": "Vezi toate serverele",
+    "viewAllCount": "Vezi toate serverele ({{count}})",
+    "myServers": "Serverele mele",
+    "openMainMenu": "Deschide meniul principal",
+    "noAddress": "Fără adresă",
+    "addressNotSet": "Adresă nesetată",
+    "externalServers": "Servere externe",
+    "support": "Suport",
+    "snapshots": "Snapshoturi",
+    "noServersYet": "Încă nu ai servere"
+  },
+  "discordBanner": {
+    "message": "Intră în comunitatea noastră de Discord pentru suport, noutăți și evenimente exclusive!",
+    "messageMobile": "Intră astăzi pe serverul nostru de Discord",
+    "joinNow": "Intră acum",
+    "joinMobile": "Intră",
+    "dismiss": "Ascunde bannerul"
+  },
+  "logoAlt": "MCServerHost",
+  "router": {
+    "loading": "Se încarcă…",
+    "backToHome": "Înapoi acasă"
+  },
+  "community": {
+    "forums": "Forumuri",
+    "members": "Membri",
+    "serverList": "Listă de servere",
+    "search": "Caută"
+  },
+  "language": {
+    "label": "Limbă",
+    "en": "Engleză",
+    "nl": "Olandeză",
+    "ru": "Rusă",
+    "es": "Spaniolă",
+    "fr": "Franceză",
+    "de": "Germană",
+    "pl": "Poloneză",
+    "pt": "Portugheză",
+    "cs": "Cehă",
+    "hi": "Hindi",
+    "tr": "Turcă",
+    "it": "Italiană",
+    "bg": "Bulgară",
+    "vi": "Vietnameză",
+    "id": "Indoneziană",
+    "uk": "Ucraineană",
+    "ro": "Română",
+    "ar": "Arabă",
+    "searchPlaceholder": "Caută limbi...",
+    "noResults": "Nu am găsit nicio limbă",
+    "autoDetected": "Detectată automat din browserul tău"
+  },
+  "languageBanner": {
+    "message": "Această pagină este disponibilă și în limba: {{language}}.",
+    "switch": "Treci la {{language}}",
+    "dismiss": "Ascunde"
+  },
+  "currency": {
+    "label": "Monedă",
+    "menuTitle": "Moneda afișată",
+    "trigger": "Monedă: {{name}} ({{code}})",
+    "note": "Prețurile apar în această monedă, ca estimare. Plătești în ea. Facturile și creditul rămân în dolari americani.",
+    "updateFailed": "Nu am putut schimba moneda. Încearcă din nou."
+  },
+  "footer": {
+    "tagline": "Hosting premium pentru servere Minecraft, cu performanță excepțională, fiabilitate și suport 24/7.",
+    "allRightsReserved": "Toate drepturile rezervate.",
+    "tradingName": "MCServerHost este un nume comercial al Coritan LLC.",
+    "languages": "Limbi",
+    "sections": {
+      "services": "Servicii",
+      "community": "Comunitate",
+      "resources": "Resurse",
+      "company": "Companie",
+      "legal": "Informații legale"
+    },
+    "links": {
+      "minecraftHosting": "Hosting Minecraft",
+      "freeMinecraftHosting": "Hosting Minecraft gratuit",
+      "dedicatedServers": "Servere dedicate",
+      "accountArea": "Zona contului",
+      "serverDashboard": "Tabloul de bord al serverului",
+      "communityForums": "Forumurile comunității",
+      "minecraftServerList": "Listă de servere Minecraft",
+      "memberList": "Lista membrilor",
+      "guides": "Ghiduri",
+      "members": "Membri",
+      "careers": "Cariere",
+      "downloads": "Descărcări",
+      "serviceStatus": "Starea sistemului",
+      "termsOfService": "Termenii și condițiile",
+      "privacyPolicy": "Politica de confidențialitate",
+      "refundPolicy": "Politica de rambursare",
+      "paynowTos": "Termenii PayNow",
+      "support": "Suport",
+      "contactUs": "Contactează-ne"
+    }
+  },
+  "noJs": {
+    "reading": {
+      "title": "JavaScript este dezactivat",
+      "body": "Vezi versiunea simplă a acestei pagini. Autentificarea și comenzile au nevoie de JavaScript. Activează-l pentru acest site, apoi reîncarcă pagina."
+    },
+    "needed": {
+      "title": "Această pagină are nevoie de JavaScript",
+      "body": "Te autentifică și încarcă contul tău în browser. Activează JavaScript pentru acest site, apoi reîncarcă pagina."
+    }
+  },
+  "seo": {
+    "ogImageAlt": "MCServerHost: hosting pentru servere Minecraft care pur și simplu funcționează",
+    "home": {
+      "title": "MCServerHost: hosting server Minecraft gratuit",
+      "description": "MCServerHost îți dă un server Minecraft gratuit și planuri plătite de la 2 la 64 GB, cu protecție DDoS, pornire instantanee și panou de control complet."
+    },
+    "products": {
+      "title": "Hosting server Minecraft: planuri",
+      "description": "Planuri de server Minecraft de la 2 GB la 64 GB, pe hardware Economic sau Performanță. Paper, Fabric, Forge, Bedrock și proxy-uri în fiecare plan."
+    },
+    "create-free-server": {
+      "title": "Creează un server Minecraft gratuit",
+      "description": "Pornește un server Minecraft gratuit cu 4 GB RAM și protecție DDoS. Nu ai nevoie de card. Treci la un plan plătit oricând crește lumea ta."
+    },
+    "status": {
+      "title": "Starea sistemului și încărcarea serverelor",
+      "description": "Vezi în timp real încărcarea, memoria și folosirea discului pentru fiecare nod MCServerHost, grupate pe locații, și citește orice incident deschis."
+    },
+    "community": {
+      "title": "Comunitate Minecraft: servere și ghiduri",
+      "description": "Găsește un server Minecraft la care să te alături, citește ghiduri scrise de jucători și vorbește cu toată lumea. Același chat rulează și pe Discord."
+    },
+    "community-servers": {
+      "title": "Listă de servere Minecraft | Comunitate",
+      "description": "Servere Minecraft publice la care te poți alătura chiar acum, cu număr de jucători în timp real, evaluări de la jucători și o adresă de copiat."
+    },
+    "community-guides": {
+      "title": "Ghiduri Minecraft de la jucători | Comunitate",
+      "description": "Ghiduri de configurare, sfaturi despre mod-uri și performanță și tutoriale pentru servere, scrise de oameni care administrează servere Minecraft."
+    },
+    "community-guides-new": {
+      "title": "Scrie un ghid | Ghiduri",
+      "description": "Scrie un ghid pentru comunitate. Ciornele rămân private până le aprobă echipa noastră."
+    },
+    "community-guides-mine": {
+      "title": "Articolele mele | Ghiduri",
+      "description": "Ciornele tale, ghidurile publicate și tot ce mai așteaptă aprobarea echipei noastre."
+    },
+    "community-guides-moderation": {
+      "title": "Moderare | Ghiduri",
+      "description": "Ghiduri și comentarii care așteaptă să fie verificate de un moderator."
+    },
+    "minecraft-server-list": {
+      "title": "Listă de servere Minecraft | Comunitate",
+      "description": "Servere Minecraft publice la care te poți alătura chiar acum, cu număr de jucători în timp real, evaluări de la jucători și o adresă de copiat."
+    },
+    "downloads": {
+      "title": "Descărcări: plugin MCSH pentru Minecraft",
+      "description": "Descarcă pluginul MCSH și alte instrumente care te ajută să-ți gestionezi, să-ți monitorizezi și să-ți extinzi serverul Minecraft de pe MCServerHost."
+    },
+    "careers": {
+      "title": "Cariere în echipa de suport",
+      "description": "Alătură-te echipei de suport MCServerHost și ajută proprietarii de servere Minecraft. Program flexibil, muncă la distanță și hosting gratuit pentru server."
+    },
+    "email": {
+      "title": "Hosting de email și releu SMTP",
+      "description": "Căsuțe de email pe domeniul tău, cu webmail și IMAP, plus releu SMTP cu evenimente de livrare pentru servere și aplicații. Releul se plătește lunar."
+    },
+    "object-storage": {
+      "title": "Stocare de obiecte compatibilă S3",
+      "description": "Stocare compatibilă S3 pentru copii de rezervă, media și fișiere statice, cu bucketuri, chei de acces și browser de fișiere. Plătești ce stochezi și ceri."
+    },
+    "refund-policy": {
+      "title": "Politica de rambursare",
+      "description": "Când rambursează MCServerHost o plată, cum funcționează creditul la downgrade și ce se întâmplă cu un serviciu suspendat."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Cum poți lua legătura cu MCServerHost și cine este compania din spatele lui."
+    },
+    "tos": {
+      "title": "Termenii și condițiile",
+      "description": "Termenii și condițiile MCServerHost, care acoperă conturile, hostingul, facturarea, utilizarea acceptabilă și disponibilitatea."
+    },
+    "privacy": {
+      "title": "Politica de confidențialitate",
+      "description": "Cum colectează, folosește și protejează MCServerHost datele contului, ale facturării și ale serviciilor."
+    },
+    "login": {
+      "title": "Autentificare",
+      "description": "Autentifică-te în MCServerHost."
+    },
+    "signup": {
+      "title": "Creează un cont",
+      "description": "Creează un cont MCServerHost și pornește primul tău server."
+    },
+    "forgot-password": {
+      "title": "Parolă uitată",
+      "description": "Resetează-ți parola MCServerHost."
+    },
+    "reset-password": {
+      "title": "Resetează parola",
+      "description": "Alege o parolă nouă pentru MCServerHost."
+    },
+    "verify-email": {
+      "title": "Verifică emailul",
+      "description": "Confirmă adresa ta de email MCServerHost."
+    },
+    "servers": {
+      "title": "Servere",
+      "description": "Serverele tale MCServerHost."
+    },
+    "account": {
+      "title": "Zona clienților",
+      "description": "Setările contului."
+    },
+    "account-invoices": {
+      "title": "Facturi | Zona clienților",
+      "description": "Facturile tale."
+    },
+    "account-auto-pay": {
+      "title": "Plată automată | Zona clienților",
+      "description": "Plăți recurente și programări."
+    },
+    "account-profile": {
+      "title": "Setări de profil | Zona clienților",
+      "description": "Informațiile și preferințele contului tău."
+    },
+    "support": {
+      "title": "Suport",
+      "description": "Tichetele de suport MCServerHost."
+    },
+    "support-tickets": {
+      "title": "Tichete | Suport",
+      "description": "Tichetele tale de suport MCServerHost."
+    },
+    "support-new": {
+      "title": "Tichet nou | Suport",
+      "description": "Deschide un tichet de suport MCServerHost."
+    },
+    "support-priority": {
+      "title": "Suport prioritar pentru servere Minecraft",
+      "description": "Adaugă suport prioritar contului tău MCServerHost. Tichetele tale ajung în fața cozii, pentru fiecare server Minecraft din cont."
+    },
+    "not-found": {
+      "title": "Pagina nu a fost găsită",
+      "description": "Această pagină MCServerHost nu există."
+    },
+    "query": {
+      "community": "Comunitate",
+      "minecraftServers": "Servere Minecraft",
+      "minecraftGuides": "Ghiduri Minecraft",
+      "serversTitle": "Servere Minecraft {{label}}",
+      "guidesTitle": "Ghiduri Minecraft {{label}}",
+      "serversDescription": "Servere Minecraft {{label}} publice pe {{brand}}, cu număr de jucători în timp real, evaluări de la jucători și o adresă de copiat.",
+      "guidesDescription": "Ghiduri {{label}} pentru servere Minecraft, scrise de oamenii care le administrează.",
+      "page": "Pagina {{page}}"
+    }
+  },
+  "supportSession": {
+    "title": "Sesiune de suport",
+    "titleElevated": "Sesiune a echipei",
+    "titleFull": "Sesiune cu acces complet",
+    "body": "Vizualizezi contul {{email}}, doar în citire.",
+    "bodyElevated": "Ești în contul {{email}} ca membru al echipei. Modificările serverului sunt înregistrate în jurnal.",
+    "bodyFull": "Ești în contul {{email}} cu acces complet. Fiecare modificare este înregistrată în jurnal.",
+    "thisCustomer": "acestui client",
+    "endSession": "Încheie sesiunea"
+  },
+  "staffBar": {
+    "title": "Echipa",
+    "body": "Te-ai autentificat în consola echipei.",
+    "bodyNamed": "Te-ai autentificat în consola echipei ca {{name}}.",
+    "back": "Înapoi la consola echipei",
+    "hide": "Ascunde pentru această vizită",
+    "pill": "Consola echipei"
+  }
+}
