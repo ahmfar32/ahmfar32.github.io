@@ -281,7 +281,7 @@
       "proxyProtocol": "Proxy protocol",
       "proxyProtocolHelp": "Bật nếu máy chủ của bạn hỗ trợ PROXY protocol",
       "includeInList": "Đưa vào danh sách máy chủ",
-      "includeInListHelp": "Hiển thị máy chủ của bạn trong danh sách máy chủ của MCServerHost",
+      "includeInListHelp": "Hiển thị máy chủ của bạn trong danh sách máy chủ của Mightycraft",
       "category": "Danh mục",
       "planTitle": "Máy chủ bên ngoài",
       "planSubtitle": "Proxy tên miền phụ riêng",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Có gói miễn phí không?",
-        "answer": "Có. Gói miễn phí có 4 GB RAM, 10 GB dung lượng lưu trữ và chống DDoS, và không cần thẻ. Khi có người chơi trực tuyến, cứ 15 phút một tin nhắn ngắn trong khung chat cho biết máy chủ được lưu trữ bởi MCServerHost. Gói trả phí không có tin nhắn này. Máy chủ sẽ ngủ sau vài phút kể từ khi người chơi cuối cùng rời đi và thức dậy khi có người vào. Mỗi tài khoản có thể có một máy chủ miễn phí."
+        "answer": "Có. Gói miễn phí có 4 GB RAM, 10 GB dung lượng lưu trữ và chống DDoS, và không cần thẻ. Khi có người chơi trực tuyến, cứ 15 phút một tin nhắn ngắn trong khung chat cho biết máy chủ được lưu trữ bởi Mightycraft. Gói trả phí không có tin nhắn này. Máy chủ sẽ ngủ sau vài phút kể từ khi người chơi cuối cùng rời đi và thức dậy khi có người vào. Mỗi tài khoản có thể có một máy chủ miễn phí."
       },
       {
         "question": "Tôi có thể đổi gói sau này không?",

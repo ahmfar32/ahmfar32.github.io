@@ -143,7 +143,7 @@
     "continueToPayment": "Tiếp tục thanh toán",
     "solanaAddress": "Địa chỉ nạp tiền Solana",
     "solanaOnly": "Chỉ dùng mạng Solana.",
-    "acceptedTokens": "Chấp nhận USDC, USDT, SOL, MCSH. Tối thiểu: 5 USDC/USDT, 0.05 SOL, 100 MCSH.",
+    "acceptedTokens": "Chấp nhận USDC, USDT, SOL, Mightycraft. Tối thiểu: 5 USDC/USDT, 0.05 SOL, 100 Mightycraft.",
     "swapDescription": "Hoán đổi giữa USD, USDC, USDT và SOL.",
     "swapFee": "Phí {{amount}}",
     "perSwap": "mỗi lần hoán đổi.",

@@ -1,5 +1,5 @@
 /**
- * Mapping from Coritan org-portal payloads onto the live MCServerHost
+ * Mapping from Coritan org-portal payloads onto the live Mightycraft
  * account page. The live site talks cents and `unpaid`; we talk dollars
  * and `unpaid` / `overdue`. Free servers and shared (subuser) rows are
  * not subscriptions, so they belong on `/servers`.

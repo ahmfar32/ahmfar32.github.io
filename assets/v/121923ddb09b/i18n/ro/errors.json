@@ -10,12 +10,12 @@
     "goHome": "Înapoi acasă",
     "getHelpOnDiscord": "Cere ajutor pe Discord",
     "needAssistance": "Ai nevoie de ajutor? Comunitatea noastră te poate ajuta!",
-    "logoAlt": "Logo MCServerHost",
+    "logoAlt": "Logo Mightycraft",
     "discordAlt": "Discord"
   },
   "maintenance": {
     "title": "Revenim imediat",
-    "description": "MCServerHost este în prezent în mentenanță programată, ca să-ți îmbunătățim experiența.",
+    "description": "Mightycraft este în prezent în mentenanță programată, ca să-ți îmbunătățim experiența.",
     "backIn": "Revenim în",
     "days": "Zile",
     "hours": "Ore",

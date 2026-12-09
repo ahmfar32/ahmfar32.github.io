@@ -143,7 +143,7 @@
     "continueToPayment": "Ödemeye Devam Et",
     "solanaAddress": "Solana Para Yatırma Adresi",
     "solanaOnly": "Yalnızca Solana ağı.",
-    "acceptedTokens": "USDC, USDT, SOL, MCSH kabul edilir. Min: 5 USDC/USDT, 0,05 SOL, 100 MCSH.",
+    "acceptedTokens": "USDC, USDT, SOL, Mightycraft kabul edilir. Min: 5 USDC/USDT, 0,05 SOL, 100 Mightycraft.",
     "swapDescription": "USD, USDC, USDT ve SOL arasında dönüşüm yapın.",
     "swapFee": "{{amount}} ücret",
     "perSwap": "dönüşüm başına.",

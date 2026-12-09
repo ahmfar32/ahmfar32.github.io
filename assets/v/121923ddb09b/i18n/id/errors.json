@@ -10,12 +10,12 @@
     "goHome": "Ke beranda",
     "getHelpOnDiscord": "Dapatkan bantuan di Discord",
     "needAssistance": "Butuh bantuan? Komunitas kami siap membantu!",
-    "logoAlt": "Logo MCServerHost",
+    "logoAlt": "Logo Mightycraft",
     "discordAlt": "Discord"
   },
   "maintenance": {
     "title": "Kami segera kembali",
-    "description": "MCServerHost sedang menjalani pemeliharaan terjadwal untuk meningkatkan pengalaman Anda.",
+    "description": "Mightycraft sedang menjalani pemeliharaan terjadwal untuk meningkatkan pengalaman Anda.",
     "backIn": "Kami akan kembali dalam",
     "days": "Hari",
     "hours": "Jam",

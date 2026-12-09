@@ -1,5 +1,5 @@
 /**
- * Transfer activity for the MCServerHost file manager.
+ * Transfer activity for the Mightycraft file manager.
  *
  * Same journal, logout and abort rules as Minehost's dock. They are written
  * here rather than imported, because the two panels do not share a module

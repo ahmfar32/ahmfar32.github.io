@@ -1,5 +1,5 @@
 /**
- * Object Storage for the MCServerHost client area: the product at
+ * Object Storage for the Mightycraft client area: the product at
  * /object-storage, the customer's services at /account/object-storage, and
  * each service's panel at /account/object-storage/:id/:tab.
  *

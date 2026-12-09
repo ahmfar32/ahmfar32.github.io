@@ -281,7 +281,7 @@
       "proxyProtocol": "PROXY protokolü",
       "proxyProtocolHelp": "Sunucunuz PROXY protokolünü destekliyorsa etkinleştirin",
       "includeInList": "Sunucu listesine ekle",
-      "includeInListHelp": "Sunucunuzu MCServerHost sunucu listesinde gösterin",
+      "includeInListHelp": "Sunucunuzu Mightycraft sunucu listesinde gösterin",
       "category": "Kategori",
       "planTitle": "Harici sunucu",
       "planSubtitle": "Özel alt alan adlı proxy",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Ücretsiz plan var mı?",
-        "answer": "Evet. Ücretsiz planda 4 GB RAM, 10 GB depolama ve DDoS koruması vardır ve kart istemez. Oyuncular çevrimiçiyken her 15 dakikada bir kısa bir sohbet mesajı sunucunun MCServerHost tarafından barındırıldığını söyler. Ücretli bir planda bu mesaj yoktur. Sunucu, son oyuncu çıktıktan birkaç dakika sonra uykuya geçer ve biri katılınca uyanır. Her hesap bir ücretsiz sunucuya sahip olabilir."
+        "answer": "Evet. Ücretsiz planda 4 GB RAM, 10 GB depolama ve DDoS koruması vardır ve kart istemez. Oyuncular çevrimiçiyken her 15 dakikada bir kısa bir sohbet mesajı sunucunun Mightycraft tarafından barındırıldığını söyler. Ücretli bir planda bu mesaj yoktur. Sunucu, son oyuncu çıktıktan birkaç dakika sonra uykuya geçer ve biri katılınca uyanır. Her hesap bir ücretsiz sunucuya sahip olabilir."
       },
       {
         "question": "Planımı sonradan değiştirebilir miyim?",

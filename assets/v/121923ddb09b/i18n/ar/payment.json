@@ -143,7 +143,7 @@
     "continueToPayment": "المتابعة إلى الدفع",
     "solanaAddress": "عنوان إيداع Solana",
     "solanaOnly": "شبكة Solana فقط.",
-    "acceptedTokens": "العملات المقبولة: USDC، USDT، SOL، MCSH. الحد الأدنى: 5 USDC/USDT، 0.05 SOL، 100 MCSH.",
+    "acceptedTokens": "العملات المقبولة: USDC، USDT، SOL، Mightycraft. الحد الأدنى: 5 USDC/USDT، 0.05 SOL، 100 Mightycraft.",
     "swapDescription": "المبادلة بين USD وUSDC وUSDT وSOL.",
     "swapFee": "رسوم {{amount}}",
     "perSwap": "لكل مبادلة.",

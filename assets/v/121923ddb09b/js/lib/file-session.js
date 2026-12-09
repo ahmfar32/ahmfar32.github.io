@@ -1,5 +1,5 @@
 /**
- * File-manager session helpers for MCServerHost.
+ * File-manager session helpers for Mightycraft.
  *
  * Covers the races the listing/editor used to lose: a slower list overwriting
  * a newer folder, a pull surviving an API reboot, another tab saving the same

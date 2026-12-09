@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} port",
       "ports_other": "+{{count}} ports",
       "perk": {
-        "ad_free": "sans publicité MCServerHost",
+        "ad_free": "sans publicité Mightycraft",
         "queue_priority": "la première place dans la file de démarrage",
         "schedules": "les planifications",
         "snapshot_download": "le téléchargement d'instantanés",

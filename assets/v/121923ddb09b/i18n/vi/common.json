@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} cổng",
       "ports_other": "+{{count}} cổng",
       "perk": {
-        "ad_free": "không có quảng cáo MCServerHost",
+        "ad_free": "không có quảng cáo Mightycraft",
         "queue_priority": "đứng đầu hàng đợi khởi động",
         "schedules": "lịch",
         "snapshot_download": "tải bản chụp nhanh",

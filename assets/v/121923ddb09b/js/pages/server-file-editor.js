@@ -1,5 +1,5 @@
 /**
- * Full-screen file editor: live MCServerHost's overlay, not an inline card.
+ * Full-screen file editor: live Mightycraft's overlay, not an inline card.
  *
  * OneDark highlight under a transparent textarea, a line gutter that tracks
  * the scroll, a file-tree sidebar open on desktop (Ctrl+B toggles; a drawer

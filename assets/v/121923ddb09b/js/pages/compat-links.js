@@ -3,7 +3,7 @@
  *
  * `app/services/org_portal_urls.py` composes customer links from a brand's
  * `custom_domain` using one fixed set of paths, `/billing/invoices/{id}` and
- * `/services/{id}` among them. MCServerHost's URLs are its own, so those land
+ * `/services/{id}` among them. Mightycraft's URLs are its own, so those land
  * nowhere. Rather than change the shared builder for one brand, these two
  * routes accept the platform's shape and redirect to the local one.
  *

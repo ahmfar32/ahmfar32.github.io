@@ -56,7 +56,7 @@ DE:'fra',
 
 const CORE_SERVICES=[
 {name:'Main Website',key:'website',label:'systemStatus.mainWebsite'},
-{name:'MCServerHost API',key:'api'},
+{name:'Mightycraft API',key:'api'},
 {name:'Stripe API',key:'stripe'},
 {name:'PayPal API',key:'paypal'},
 {name:'Solana API',key:'solana'},

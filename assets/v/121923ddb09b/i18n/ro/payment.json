@@ -143,7 +143,7 @@
     "continueToPayment": "Continuă spre plată",
     "solanaAddress": "Adresă de depunere Solana",
     "solanaOnly": "Doar rețeaua Solana.",
-    "acceptedTokens": "Se acceptă USDC, USDT, SOL, MCSH. Min: 5 USDC/USDT, 0.05 SOL, 100 MCSH.",
+    "acceptedTokens": "Se acceptă USDC, USDT, SOL, Mightycraft. Min: 5 USDC/USDT, 0.05 SOL, 100 Mightycraft.",
     "swapDescription": "Schimbă între USD, USDC, USDT și SOL.",
     "swapFee": "Comision {{amount}}",
     "perSwap": "per schimb.",

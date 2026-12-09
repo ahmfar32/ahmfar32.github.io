@@ -1,6 +1,6 @@
 {
-  "name": "MCServerHost",
-  "short_name": "MCServerHost",
+  "name": "Mightycraft",
+  "short_name": "Mightycraft",
   "description": "A free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel.",
   "id": "/",
   "start_url": "/",

@@ -171,5 +171,5 @@ return Boolean(branding?.public_server_list?.enabled);
 
 
 export function brandName(branding){
-return branding?.company_name||branding?.org_name||'MCServerHost';
+return branding?.company_name||branding?.org_name||'Mightycraft';
 }

@@ -1,7 +1,7 @@
 /**
- * Profile helpers for the MCServerHost account settings page.
+ * Profile helpers for the Mightycraft account settings page.
  *
- * Live MCSH users have `name_first` / `name_last`, a `username`, a `uuid` and
+ * Live Mightycraft users have `name_first` / `name_last`, a `username`, a `uuid` and
  * `root_admin`. Coritan org customers have `first_name` / `last_name`, an
  * optional `chat_handle`, `has_password` and `email_verified`, and no admin
  * flag. These functions are the only place that translation happens.

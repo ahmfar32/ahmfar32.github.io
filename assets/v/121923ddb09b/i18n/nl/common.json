@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} poort",
       "ports_other": "+{{count}} poorten",
       "perk": {
-        "ad_free": "geen MCServerHost-advertentie",
+        "ad_free": "geen Mightycraft-advertentie",
         "queue_priority": "als eerste in de startwachtrij",
         "schedules": "schema's",
         "snapshot_download": "momentopnamen downloaden",

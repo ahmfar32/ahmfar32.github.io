@@ -477,7 +477,7 @@ export function StaffLayout({ children }) {
         <a class="mcsh-staff-brand" href="/staff" onMouseEnter=${() => prefetchRoute('/staff')} onClick=${go('/staff')}>
           <img src="/assets/images/logo-128.png" alt="" width="28" height="28" />
           <span class="mcsh-staff-mark">Staff</span>
-          <span class="mcsh-staff-brand__name">MCServerHost</span>
+          <span class="mcsh-staff-brand__name">Mightycraft</span>
         </a>
         <div class="mcsh-staff-bar__search">
           <${Button}
@@ -514,7 +514,7 @@ export function StaffLayout({ children }) {
       </div>
 
       ${drawerOpen && html`
-        <${Drawer} title="MCServerHost" subtitle="Staff console" size="sm" side="left" class="mcsh-staff-drawer--nav" closeLabel="Close menu" onClose=${() => setDrawerOpen(false)}>
+        <${Drawer} title="Mightycraft" subtitle="Staff console" size="sm" side="left" class="mcsh-staff-drawer--nav" closeLabel="Close menu" onClose=${() => setDrawerOpen(false)}>
           <${DrawerNav} ...${nav} onLeave=${() => { leavingDrawer.current = true; }} />
         <//>
       `}

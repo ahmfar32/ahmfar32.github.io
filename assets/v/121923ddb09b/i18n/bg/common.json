@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} порт",
       "ports_other": "+{{count}} порта",
       "perk": {
-        "ad_free": "без реклама на MCServerHost",
+        "ad_free": "без реклама на Mightycraft",
         "queue_priority": "първо място в опашката за стартиране",
         "schedules": "графици",
         "snapshot_download": "изтегляне на моментни снимки",

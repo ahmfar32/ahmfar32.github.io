@@ -283,7 +283,7 @@
       "proxyProtocol": "Protokol PROXY",
       "proxyProtocolHelp": "Zapněte, pokud váš server podporuje protokol PROXY",
       "includeInList": "Zařadit do seznamu serverů",
-      "includeInListHelp": "Zobrazte svůj server v seznamu serverů MCServerHost",
+      "includeInListHelp": "Zobrazte svůj server v seznamu serverů Mightycraft",
       "category": "Kategorie",
       "planTitle": "Externí server",
       "planSubtitle": "Proxy s vlastní subdoménou",
@@ -432,7 +432,7 @@
       },
       {
         "question": "Je k dispozici tarif zdarma?",
-        "answer": "Ano. Tarif zdarma má 4 GB RAM, 10 GB úložiště a ochranu proti DDoS a nepotřebuje kartu. Dokud jsou hráči online, krátká zpráva v chatu každých 15 minut říká, že server hostuje MCServerHost. Placený tarif tuto zprávu nemá. Server usne několik minut po odchodu posledního hráče a probudí se, když se někdo připojí. Každý účet může mít jeden server zdarma."
+        "answer": "Ano. Tarif zdarma má 4 GB RAM, 10 GB úložiště a ochranu proti DDoS a nepotřebuje kartu. Dokud jsou hráči online, krátká zpráva v chatu každých 15 minut říká, že server hostuje Mightycraft. Placený tarif tuto zprávu nemá. Server usne několik minut po odchodu posledního hráče a probudí se, když se někdo připojí. Každý účet může mít jeden server zdarma."
       },
       {
         "question": "Mohu tarif později změnit?",

@@ -609,7 +609,7 @@
     "sftpConnectionDetails": "Detail koneksi",
     "sftpConnectionDetailsDesc": "Gunakan detail di bawah ini untuk menghubungkan klien SFTP Anda ke server.",
     "sftpPassword": "Kata sandi",
-    "sftpPasswordValue": "Sama dengan kata sandi masuk MCServerHost Anda",
+    "sftpPasswordValue": "Sama dengan kata sandi masuk Mightycraft Anda",
     "sftpHowToConnect": "Cara menghubungkan",
     "sftpStep1": "Buka klien SFTP Anda (FileZilla atau WinSCP)",
     "sftpStep2": "Masukkan Host, Port, Nama pengguna, dan Kata sandi dari detail koneksi di atas",
@@ -1074,7 +1074,7 @@
         },
         {
           "question": "Apakah server gratis dikenai biaya?",
-          "answer": "Tidak. Tidak ada batas waktu dan tidak perlu kartu kredit. Selama ada pemain online, setiap 15 menit sebuah pesan singkat di chat menyebutkan bahwa server di-hosting oleh MCServerHost. Paket berbayar menghapus pesan itu."
+          "answer": "Tidak. Tidak ada batas waktu dan tidak perlu kartu kredit. Selama ada pemain online, setiap 15 menit sebuah pesan singkat di chat menyebutkan bahwa server di-hosting oleh Mightycraft. Paket berbayar menghapus pesan itu."
         },
         {
           "question": "Berapa server gratis yang dapat saya buat?",
@@ -1976,7 +1976,7 @@
       "databasesExtra_other": "{{count}} basis data tambahan"
     },
     "perk": {
-      "ad_free": "Tanpa iklan MCServerHost",
+      "ad_free": "Tanpa iklan Mightycraft",
       "queue_priority": "Prioritas antrean",
       "schedules": "Jadwal",
       "snapshot_download": "Unduh snapshot",

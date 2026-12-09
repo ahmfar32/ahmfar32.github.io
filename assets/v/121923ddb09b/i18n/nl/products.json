@@ -281,7 +281,7 @@
       "proxyProtocol": "PROXY-protocol",
       "proxyProtocolHelp": "Schakel in als je server het PROXY-protocol ondersteunt",
       "includeInList": "Opnemen in de serverlijst",
-      "includeInListHelp": "Toon je server in de MCServerHost-serverlijst",
+      "includeInListHelp": "Toon je server in de Mightycraft-serverlijst",
       "category": "Categorie",
       "planTitle": "Externe server",
       "planSubtitle": "Proxy met eigen subdomein",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Is er een gratis pakket?",
-        "answer": "Ja. Het gratis pakket heeft 4 GB RAM, 10 GB opslag en DDoS-bescherming, en je hebt geen kaart nodig. Zolang er spelers online zijn, zegt een kort chatbericht elke 15 minuten dat de server wordt gehost door MCServerHost. Een betaald pakket heeft dat bericht niet. De server gaat een paar minuten nadat de laatste speler weggaat slapen en wordt wakker zodra iemand meedoet. Elk account kan één gratis server hebben."
+        "answer": "Ja. Het gratis pakket heeft 4 GB RAM, 10 GB opslag en DDoS-bescherming, en je hebt geen kaart nodig. Zolang er spelers online zijn, zegt een kort chatbericht elke 15 minuten dat de server wordt gehost door Mightycraft. Een betaald pakket heeft dat bericht niet. De server gaat een paar minuten nadat de laatste speler weggaat slapen en wordt wakker zodra iemand meedoet. Elk account kan één gratis server hebben."
       },
       {
         "question": "Kan ik later van pakket veranderen?",

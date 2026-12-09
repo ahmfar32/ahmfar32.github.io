@@ -436,7 +436,7 @@ export function WalletDrawer() {
 
   // A saved method is charged only after the customer agrees to the amount and the card. One click
   // used to charge it at once, with $25 filled in and, for a dollar customer, no amount on the
-  // button, and "I pressed it by mistake" tickets followed (MCServerHost 1899, 2147, 2156, 2175).
+  // button, and "I pressed it by mistake" tickets followed (Mightycraft 1899, 2147, 2156, 2175).
   const askToCharge = async (method) => {
     if (!amountValid) return;
     const amountText = money(Number(amount), payCode);

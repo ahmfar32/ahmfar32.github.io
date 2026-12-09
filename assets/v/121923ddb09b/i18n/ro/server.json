@@ -615,7 +615,7 @@
     "sftpConnectionDetails": "Detalii de conectare",
     "sftpConnectionDetailsDesc": "Folosește detaliile de mai jos ca să conectezi clientul SFTP la serverul tău.",
     "sftpPassword": "Parolă",
-    "sftpPasswordValue": "Aceeași cu parola ta de autentificare MCServerHost",
+    "sftpPasswordValue": "Aceeași cu parola ta de autentificare Mightycraft",
     "sftpHowToConnect": "Cum te conectezi",
     "sftpStep1": "Deschide clientul SFTP (FileZilla sau WinSCP)",
     "sftpStep2": "Introdu Host-ul, Portul, Numele de utilizator și Parola din detaliile de conectare de mai sus",
@@ -1084,7 +1084,7 @@
         },
         {
           "question": "Serverul gratuit costă ceva?",
-          "answer": "Nu. Nu are limită de timp și nu cere card de credit. Cât timp sunt jucători online, la fiecare 15 minute un mesaj scurt în chat spune că serverul este găzduit de MCServerHost. Un plan plătit îl elimină."
+          "answer": "Nu. Nu are limită de timp și nu cere card de credit. Cât timp sunt jucători online, la fiecare 15 minute un mesaj scurt în chat spune că serverul este găzduit de Mightycraft. Un plan plătit îl elimină."
         },
         {
           "question": "Câte servere gratuite pot crea?",
@@ -1995,7 +1995,7 @@
       "databasesExtra_few": "{{count}} baze de date suplimentare"
     },
     "perk": {
-      "ad_free": "Fără reclama MCServerHost",
+      "ad_free": "Fără reclama Mightycraft",
       "queue_priority": "Prioritate la coadă",
       "schedules": "Programe",
       "snapshot_download": "Descărcare snapshot",

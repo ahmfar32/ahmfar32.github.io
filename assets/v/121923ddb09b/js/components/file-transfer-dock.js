@@ -1,5 +1,5 @@
 /**
- * Sticky transfer activity panel for the MCServerHost file manager.
+ * Sticky transfer activity panel for the Mightycraft file manager.
  */
 import { h } from '../vendor/preact.mjs';
 import { createPortal } from '../vendor/compat.mjs';

@@ -29,7 +29,7 @@ export const TOS_SECTIONS = [
         "value": "Florida, United States"
       }
     ],
-    "description": "MCServerHost is a trading name of Coritan LLC. These terms apply to all users of MCServerHost services, including but not limited to individuals, organizations, and businesses. By creating an account or using our services, you acknowledge that you have read, understood, and agree to these terms."
+    "description": "Mightycraft is a trading name of Coritan LLC. These terms apply to all users of Mightycraft services, including but not limited to individuals, organizations, and businesses. By creating an account or using our services, you acknowledge that you have read, understood, and agree to these terms."
   },
   {
     "id": 2,
@@ -189,7 +189,7 @@ export const PRIVACY_SECTIONS = [
     "id": 1,
     "icon": "building",
     "title": "Who We Are",
-    "description": "MCServerHost is a trading name of Coritan LLC, which is responsible for the personal data described in this policy. European law calls this role the \"data controller\". This policy covers the MCServerHost website, the control panel and our hosting services. For the content you run on your own server, you are the controller and we act on your instructions; see section 6 (Data on Your Server).",
+    "description": "Mightycraft is a trading name of Coritan LLC, which is responsible for the personal data described in this policy. European law calls this role the \"data controller\". This policy covers the Mightycraft website, the control panel and our hosting services. For the content you run on your own server, you are the controller and we act on your instructions; see section 6 (Data on Your Server).",
     "content": [
       {
         "label": "Company Name",
@@ -350,7 +350,7 @@ export const PRIVACY_SECTIONS = [
       },
       {
         "term": "Discord, GitHub, Google and Microsoft",
-        "text": "Only if you choose to sign in with one of them. The provider tells us who you are (an account identifier and email address) and learns that you signed in to MCServerHost. You can unlink a provider from your account at any time."
+        "text": "Only if you choose to sign in with one of them. The provider tells us who you are (an account identifier and email address) and learns that you signed in to Mightycraft. You can unlink a provider from your account at any time."
       },
       {
         "term": "Discord (Community Chat)",
@@ -554,7 +554,7 @@ export const PRIVACY_SECTIONS = [
       "Singapore"
     ],
     "paragraphs": [
-      "If you use MCServerHost from the European Economic Area, the United Kingdom or Switzerland, your account and billing data is transferred to the United States, whose data protection laws differ from those of your country. We rely on the safeguards the law provides for this: the transfer is necessary to provide the service you asked for, and where a provider in section 5 (Who We Share Your Data With) is certified under the EU-US Data Privacy Framework we rely on that certification, and otherwise on the European Commission's Standard Contractual Clauses. You can ask us for details of these safeguards."
+      "If you use Mightycraft from the European Economic Area, the United Kingdom or Switzerland, your account and billing data is transferred to the United States, whose data protection laws differ from those of your country. We rely on the safeguards the law provides for this: the transfer is necessary to provide the service you asked for, and where a provider in section 5 (Who We Share Your Data With) is certified under the EU-US Data Privacy Framework we rely on that certification, and otherwise on the European Commission's Standard Contractual Clauses. You can ask us for details of these safeguards."
     ]
   },
   {
@@ -562,7 +562,7 @@ export const PRIVACY_SECTIONS = [
     "icon": "users",
     "title": "Children",
     "content": [
-      "You must be at least 13 years old to hold an MCServerHost account, and we do not knowingly collect personal data from anyone younger. If you are under the age at which you can agree to online services where you live (16 in some European countries), you need a parent's or guardian's permission to use MCServerHost.",
+      "You must be at least 13 years old to hold an Mightycraft account, and we do not knowingly collect personal data from anyone younger. If you are under the age at which you can agree to online services where you live (16 in some European countries), you need a parent's or guardian's permission to use Mightycraft.",
       "If you believe a child has given us personal data without that permission, contact us and we will delete it."
     ]
   },
@@ -571,7 +571,7 @@ export const PRIVACY_SECTIONS = [
     "icon": "arrow-right-left",
     "title": "Moving From Our Old Website",
     "marker": "neutral",
-    "description": "MCServerHost used to run on an older website. Your account can move from there to here in two ways. You can move it yourself, and then nothing moves until you choose to. We can also move an account for you when it owns no server on the old website. In both cases the old website sends us:",
+    "description": "Mightycraft used to run on an older website. Your account can move from there to here in two ways. You can move it yourself, and then nothing moves until you choose to. We can also move an account for you when it owns no server on the old website. In both cases the old website sends us:",
     "items": [
       "Your username, email address, and first and last name",
       "Your password, as the salted hash the old website stored. If you already have an account here with the same email address, that account keeps its own password",

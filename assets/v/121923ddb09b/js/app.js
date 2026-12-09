@@ -394,7 +394,7 @@ root.innerHTML=`
         <div class="mcsh-header__wrap">
           <div class="mcsh-header__row">
             <div class="mcsh-header__left">
-              <a class="mcsh-brand" href="/">MCServerHost</a>
+              <a class="mcsh-brand" href="/">Mightycraft</a>
               <div class="mcsh-nav">
                 <a href="/">Home</a>
                 <a href="/products">Create Server</a>
@@ -436,7 +436,7 @@ root.replaceChildren();
 render(html`<${App} />`,root);
 document.documentElement.classList.add('mcsh-app-ready');
 }catch(err){
-console.error('MCServerHost app failed to mount',err);
+console.error('Mightycraft app failed to mount',err);
 document.documentElement.classList.remove('mcsh-app-ready');
 document.documentElement.classList.add('mcsh-boot-show');
 if(fallbackHtml&&fallbackHtml.trim()){
@@ -509,7 +509,7 @@ const styled=stylesheetReady();
 
 const sessionStyled=isLoggedIn()||isStaffLoggedIn()?ensureStylesheet('app'):null;
 const chromeLoad=initI18nChrome().catch((err)=>{
-console.error('MCServerHost chrome translations failed to load',err);
+console.error('Mightycraft chrome translations failed to load',err);
 });
 const chromeReady=staffRoute?null:chromeLoad;
 const noticesReady=staffRoute?null:Promise.race([
@@ -520,13 +520,13 @@ const meReady=isLoggedIn()&&!staffRoute
 ?Promise.race([warm(ME.key,ME.load),new Promise((resolve)=>{setTimeout(resolve,ME_WAIT_MS);})])
 :null;
 const landingReady=warmCurrentRoute().catch((err)=>{
-console.error('MCServerHost route warm failed',err);
+console.error('Mightycraft route warm failed',err);
 });
 await Promise.all([styled,sessionStyled,chromeReady,noticesReady,meReady]);
 mountApp();
 const loadRest=()=>{
 initI18nRest().catch((err)=>{
-console.error('MCServerHost translations failed to load',err);
+console.error('Mightycraft translations failed to load',err);
 });
 };
 if(staffRoute){

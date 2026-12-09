@@ -1,5 +1,5 @@
 /**
- * Moving an account from the old MCServerHost site.
+ * Moving an account from the old Mightycraft site.
  *
  * The old site links here with a ticket in the fragment (`#ticket=…`), and a
  * sign-in the old site recognised arrives with the ticket already in

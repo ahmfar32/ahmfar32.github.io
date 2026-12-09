@@ -22,7 +22,7 @@ return[page,section,BRAND].filter(Boolean).join(' | ');
 
 
 function localizedTitle(page){
-return/(MCServerHost|Mightycraft)/i.test(page)?page:buildTitle(page);
+return/(Mightycraft|Mightycraft)/i.test(page)?page:buildTitle(page);
 }
 
 
@@ -102,7 +102,7 @@ description:
 },
 '/status':{
 title:buildTitle('System Status'),
-description:'Check live load, memory and disk use for every MCServerHost node, grouped by location, and read any incident that is open.',
+description:'Check live load, memory and disk use for every Mightycraft node, grouped by location, and read any incident that is open.',
 },
 '/community':{
 title:buildTitle('Minecraft Community'),
@@ -141,11 +141,11 @@ description:
 },
 '/downloads':{
 title:buildTitle('Downloads'),
-description:'Download the MCSH plugin and other tools that help you manage, monitor and extend your Minecraft server on MCServerHost.',
+description:'Download the Mightycraft plugin and other tools that help you manage, monitor and extend your Minecraft server on Mightycraft.',
 },
 '/careers':{
 title:buildTitle('Careers'),
-description:'Join the MCServerHost support team and help Minecraft server owners. We offer flexible hours, remote work and free server hosting.',
+description:'Join the Mightycraft support team and help Minecraft server owners. We offer flexible hours, remote work and free server hosting.',
 },
 '/email':{
 title:buildTitle('Email Hosting and SMTP Relay'),
@@ -160,48 +160,48 @@ description:
 '/refund-policy':{
 title:buildTitle('Refund Policy'),
 description:
-'When MCServerHost refunds a payment, how downgrade credit works, and what happens to a suspended service.',
+'When Mightycraft refunds a payment, how downgrade credit works, and what happens to a suspended service.',
 },
 '/contact':{
 title:buildTitle('Contact'),
-description:'How to reach MCServerHost, and the company behind it.',
+description:'How to reach Mightycraft, and the company behind it.',
 },
 '/support/priority':{
 title:buildTitle('Priority Support for Minecraft Servers'),
 description:
-'Add Priority Support to your MCServerHost account. Your tickets go to the front of the queue, for every Minecraft server on the account.',
+'Add Priority Support to your Mightycraft account. Your tickets go to the front of the queue, for every Minecraft server on the account.',
 },
 '/tos':{
 title:buildTitle('Terms of Service'),
 description:
-'The MCServerHost terms of service, covering accounts, hosting, billing, acceptable use and availability.',
+'The Mightycraft terms of service, covering accounts, hosting, billing, acceptable use and availability.',
 },
 '/privacy':{
 title:buildTitle('Privacy Policy'),
-description:'How MCServerHost collects, uses and protects account, billing and service data.',
+description:'How Mightycraft collects, uses and protects account, billing and service data.',
 },
-'/login':{title:buildTitle('Log in'),description:'Sign in to MCServerHost.',robots:NOINDEX},
+'/login':{title:buildTitle('Log in'),description:'Sign in to Mightycraft.',robots:NOINDEX},
 '/signup':{
 title:buildTitle('Create account'),
-description:'Create an MCServerHost account and deploy your first server.',
+description:'Create an Mightycraft account and deploy your first server.',
 robots:NOINDEX,
 },
 '/forgot-password':{
 title:buildTitle('Forgot password'),
-description:'Reset your MCServerHost password.',
+description:'Reset your Mightycraft password.',
 robots:NOINDEX,
 },
 '/reset-password':{
 title:buildTitle('Reset password'),
-description:'Choose a new MCServerHost password.',
+description:'Choose a new Mightycraft password.',
 robots:NOINDEX,
 },
 '/verify-email':{
 title:buildTitle('Verify email'),
-description:'Confirm your MCServerHost email address.',
+description:'Confirm your Mightycraft email address.',
 robots:NOINDEX,
 },
-'/servers':{title:buildTitle('Servers'),description:'Your MCServerHost servers.',robots:NOINDEX},
+'/servers':{title:buildTitle('Servers'),description:'Your Mightycraft servers.',robots:NOINDEX},
 '/account':{title:buildTitle('Client Area'),description:'Account settings.',robots:NOINDEX},
 '/account/invoices':{
 title:buildTitle('Invoices','Client Area'),
@@ -218,15 +218,15 @@ title:buildTitle('Profile Settings','Client Area'),
 description:'Your account information and preferences.',
 robots:NOINDEX,
 },
-'/support':{title:buildTitle('Support'),description:'MCServerHost support tickets.',robots:NOINDEX},
-'/support/tickets':{title:buildTitle('Tickets','Support'),description:'Your MCServerHost support tickets.',robots:NOINDEX},
-'/support/new':{title:buildTitle('New ticket','Support'),description:'Open a MCServerHost support ticket.',robots:NOINDEX},
+'/support':{title:buildTitle('Support'),description:'Mightycraft support tickets.',robots:NOINDEX},
+'/support/tickets':{title:buildTitle('Tickets','Support'),description:'Your Mightycraft support tickets.',robots:NOINDEX},
+'/support/new':{title:buildTitle('New ticket','Support'),description:'Open a Mightycraft support ticket.',robots:NOINDEX},
 };
 
 export const NOT_FOUND_META={
 metaKey:'not-found',
 title:buildTitle('Page not found'),
-description:'That MCServerHost page does not exist.',
+description:'That Mightycraft page does not exist.',
 robots:NOINDEX,
 };
 
@@ -296,7 +296,7 @@ document.head.appendChild(el);
 el.setAttribute('href',url);
 }
 
-const OG_IMAGE_ALT='MCServerHost: Minecraft server hosting that just works';
+const OG_IMAGE_ALT='Mightycraft: Minecraft server hosting that just works';
 const DEFAULT_IMAGE_PATH='/assets/images/og-home.jpg';
 const LANGUAGE_IMAGE_PATTERN=/^\/assets\/images\/og\/og-home-[a-z]{2}\.jpg$/;
 

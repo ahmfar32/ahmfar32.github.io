@@ -10,12 +10,12 @@
     "goHome": "Ana Sayfaya Git",
     "getHelpOnDiscord": "Discord'da Yardım Al",
     "needAssistance": "Yardıma mı ihtiyacınız var? Topluluğumuz burada!",
-    "logoAlt": "MCServerHost Logo",
+    "logoAlt": "Mightycraft Logo",
     "discordAlt": "Discord"
   },
   "maintenance": {
     "title": "Hemen Döneceğiz",
-    "description": "MCServerHost, deneyiminizi iyileştirmek için şu anda planlı bakım çalışması yapıyor.",
+    "description": "Mightycraft, deneyiminizi iyileştirmek için şu anda planlı bakım çalışması yapıyor.",
     "backIn": "Geri dönüş zamanı",
     "days": "Gün",
     "hours": "Saat",

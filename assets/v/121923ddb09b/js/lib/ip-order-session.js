@@ -1,5 +1,5 @@
 /**
- * Cross-tab IP order / attach coordination for MCServerHost.
+ * Cross-tab IP order / attach coordination for Mightycraft.
  *
  * Brand-scoped keys so a shared origin with Minehost cannot replay the other
  * storefront's idempotency key.

@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} port",
       "ports_other": "+{{count}} port",
       "perk": {
-        "ad_free": "MCServerHost reklamı yok",
+        "ad_free": "Mightycraft reklamı yok",
         "queue_priority": "başlatma sırasında ilk sıra",
         "schedules": "zamanlamalar",
         "snapshot_download": "anlık görüntü indirme",

@@ -10,12 +10,12 @@
     "goHome": "Go Home",
     "getHelpOnDiscord": "Get Help on Discord",
     "needAssistance": "Need assistance? Our community is here to help!",
-    "logoAlt": "MCServerHost Logo",
+    "logoAlt": "Mightycraft Logo",
     "discordAlt": "Discord"
   },
   "maintenance": {
     "title": "We'll Be Right Back",
-    "description": "MCServerHost is currently undergoing scheduled maintenance to improve your experience.",
+    "description": "Mightycraft is currently undergoing scheduled maintenance to improve your experience.",
     "backIn": "We'll be back in",
     "days": "Days",
     "hours": "Hours",

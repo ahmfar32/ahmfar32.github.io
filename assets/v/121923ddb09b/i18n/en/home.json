@@ -11,7 +11,7 @@
     "registeredUsers": "Registered Users"
   },
   "features": {
-    "heading": "Why Choose <hl>MCServerHost</hl>?",
+    "heading": "Why Choose <hl>Mightycraft</hl>?",
     "subtitle": "Experience the most advanced Minecraft server hosting with premium hardware, instant setup, and unbeatable free tier.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Minecraft Hosting",
     "titleHighlight": "Reviews",
-    "subtitle": "See why thousands choose MCServerHost for their Minecraft servers.",
+    "subtitle": "See why thousands choose Mightycraft for their Minecraft servers.",
     "previousSlide": "Previous testimonials",
     "nextSlide": "Next testimonials",
     "goToSlide": "Go to slide {{number}}",
     "items": [
       {
-        "text": "I've tried a few free Minecraft hosts over the years and most of them had queues or constant lag. MCServerHost has been surprisingly stable. The 4GB free plan is more than enough for my small friend group (5–6 players). Setup took less than a minute and we were playing the same evening.",
+        "text": "I've tried a few free Minecraft hosts over the years and most of them had queues or constant lag. Mightycraft has been surprisingly stable. The 4GB free plan is more than enough for my small friend group (5–6 players). Setup took less than a minute and we were playing the same evening.",
         "name": "Daniel Morris",
         "title": "United States"
       },
@@ -159,7 +159,7 @@
     "badge": "Our Other Brands",
     "title": "Meet the",
     "titleHighlight": "Family",
-    "subtitle": "MCServerHost is part of a wider hosting family. Meet the teams we build and run alongside it.",
+    "subtitle": "Mightycraft is part of a wider hosting family. Meet the teams we build and run alongside it.",
     "visit": "Visit {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Hardware & infrastructure",
-        "description": "Coritan is the hardware and infrastructure provider powering MCServerHost, building and operating the bare-metal servers, networking and DDoS-protected backbone that every server runs on."
+        "description": "Coritan is the hardware and infrastructure provider powering Mightycraft, building and operating the bare-metal servers, networking and DDoS-protected backbone that every server runs on."
       }
     }
   },

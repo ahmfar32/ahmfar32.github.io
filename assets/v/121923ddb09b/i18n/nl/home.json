@@ -11,7 +11,7 @@
     "registeredUsers": "Geregistreerde gebruikers"
   },
   "features": {
-    "heading": "Waarom kiezen voor <hl>MCServerHost</hl>?",
+    "heading": "Waarom kiezen voor <hl>Mightycraft</hl>?",
     "subtitle": "Ervaar de meest geavanceerde Minecraft-serverhosting met premium hardware, directe installatie en een sterk gratis pakket.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Minecraft-hosting",
     "titleHighlight": "Beoordelingen",
-    "subtitle": "Ontdek waarom duizenden kiezen voor MCServerHost voor hun Minecraft-servers.",
+    "subtitle": "Ontdek waarom duizenden kiezen voor Mightycraft voor hun Minecraft-servers.",
     "previousSlide": "Vorige beoordelingen",
     "nextSlide": "Volgende beoordelingen",
     "goToSlide": "Ga naar slide {{number}}",
     "items": [
       {
-        "text": "Ik heb in de loop der jaren een paar gratis Minecraft-hosts geprobeerd en de meeste hadden wachtrijen of constante lag. MCServerHost is verrassend stabiel gebleken. Het gratis 4 GB pakket is meer dan genoeg voor mijn kleine vriendengroep (5-6 spelers). De installatie duurde minder dan een minuut en we speelden dezelfde avond nog.",
+        "text": "Ik heb in de loop der jaren een paar gratis Minecraft-hosts geprobeerd en de meeste hadden wachtrijen of constante lag. Mightycraft is verrassend stabiel gebleken. Het gratis 4 GB pakket is meer dan genoeg voor mijn kleine vriendengroep (5-6 spelers). De installatie duurde minder dan een minuut en we speelden dezelfde avond nog.",
         "name": "Daniel Morris",
         "title": "Verenigde Staten"
       },
@@ -159,7 +159,7 @@
     "badge": "Onze andere merken",
     "title": "Maak kennis met de",
     "titleHighlight": "familie",
-    "subtitle": "MCServerHost is onderdeel van een grotere hostingfamilie. Maak kennis met de teams die we ernaast bouwen en beheren.",
+    "subtitle": "Mightycraft is onderdeel van een grotere hostingfamilie. Maak kennis met de teams die we ernaast bouwen en beheren.",
     "visit": "Bezoek {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Hardware & infrastructuur",
-        "description": "Coritan is de hardware- en infrastructuuraanbieder achter MCServerHost. Zij bouwen en beheren de bare-metalservers, het netwerk en de DDoS-beveiligde backbone waarop elke server draait."
+        "description": "Coritan is de hardware- en infrastructuuraanbieder achter Mightycraft. Zij bouwen en beheren de bare-metalservers, het netwerk en de DDoS-beveiligde backbone waarop elke server draait."
       }
     }
   },

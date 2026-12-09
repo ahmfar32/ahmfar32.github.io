@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} port",
       "ports_other": "+{{count}} port",
       "perk": {
-        "ad_free": "tanpa iklan MCServerHost",
+        "ad_free": "tanpa iklan Mightycraft",
         "queue_priority": "urutan pertama di antrean mulai",
         "schedules": "jadwal",
         "snapshot_download": "unduhan snapshot",

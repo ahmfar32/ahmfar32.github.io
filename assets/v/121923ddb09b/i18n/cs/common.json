@@ -402,7 +402,7 @@
       "ports_few": "+{{count}} porty",
       "ports_many": "+{{count}} portu",
       "perk": {
-        "ad_free": "bez reklamy MCServerHost",
+        "ad_free": "bez reklamy Mightycraft",
         "queue_priority": "první místo ve frontě na spuštění",
         "schedules": "plánované úlohy",
         "snapshot_download": "stahování snapshotů",

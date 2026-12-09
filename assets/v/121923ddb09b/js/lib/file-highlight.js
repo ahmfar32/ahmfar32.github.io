@@ -1,5 +1,5 @@
 /**
- * OneDark token colours and per-language highlighters from live MCServerHost.
+ * OneDark token colours and per-language highlighters from live Mightycraft.
  * The overlay <pre> paints this HTML; the textarea on top stays transparent.
  */
 const un={keyword:"#c678dd",string:"#98c379",number:"#d19a66",comment:"#5c6370",property:"#e06c75",value:"#98c379",operator:"#56b6c2",punctuation:"#abb2bf",boolean:"#d19a66",null:"#d19a66",tag:"#e06c75",attribute:"#d19a66",function:"#61afef",type:"#e5c07b",annotation:"#c678dd",variable:"#e06c75",command:"#61afef",selector:"#56b6c2",namespace:"#e5c07b"};function us(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}function _e(t,s){return s?`<span style="color:${un[s]}">${us(t)}</span>`:us(t)}function Le(t,s,a){let n="",l=0;const o=new RegExp(s.source,"g");let c;for(;(c=o.exec(t))!==null;){c.index>l&&(n+=us(t.slice(l,c.index)));for(let u=1;u<c.length;u++)if(c[u]!==void 0){n+=_e(c[u],a[u-1]);break}if(l=o.lastIndex,c[0].length===0&&(o.lastIndex++,o.lastIndex>t.length))break}return l<t.length&&(n+=us(t.slice(l))),n}function hn(t){return t.split(`

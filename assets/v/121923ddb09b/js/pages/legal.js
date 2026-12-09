@@ -409,7 +409,7 @@ return html`
       eyebrow="Legal Information"
       eyebrowIcon="wallet"
       title="Refund Policy"
-      subtitle="Our refund and cancellation policies for MCServerHost services"
+      subtitle="Our refund and cancellation policies for Mightycraft services"
       updated="Last updated: November 2026"
       sections=${REFUND_SECTIONS}
       cta=${html`
@@ -459,7 +459,7 @@ const RESPONSE_TIME=
 'We typically respond within 24 hours. Discord support is often faster during business hours.';
 
 const CONTACT_TIPS=[
-'Your MCServerHost username or the email associated with your account',
+'Your Mightycraft username or the email associated with your account',
 'The server ID or name (if applicable)',
 'A clear description of the issue, including any error messages',
 'Steps to reproduce the problem (for technical issues)',
@@ -550,7 +550,7 @@ return html`
               382 NE 191st St #423171<br />
               Miami, FL 33179, US
             </address>
-            <p class="mcsh-legal__note">MCServerHost is a trading name of Coritan LLC.</p>
+            <p class="mcsh-legal__note">Mightycraft is a trading name of Coritan LLC.</p>
           </section>
         </div>
       </div>

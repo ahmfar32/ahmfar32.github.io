@@ -1,5 +1,5 @@
 /**
- * Path and listing helpers for the MCServerHost file manager.
+ * Path and listing helpers for the Mightycraft file manager.
  *
  * Written here rather than imported from the admin or Minehost managers.
  * Those UIs are a different product, and sharing them is how the last Files

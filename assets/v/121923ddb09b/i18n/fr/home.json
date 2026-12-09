@@ -11,7 +11,7 @@
     "registeredUsers": "Utilisateurs inscrits"
   },
   "features": {
-    "heading": "Pourquoi choisir <hl>MCServerHost</hl> ?",
+    "heading": "Pourquoi choisir <hl>Mightycraft</hl> ?",
     "subtitle": "L'hébergement de serveurs Minecraft le plus avancé avec du matériel haut de gamme, une mise en route instantanée et une offre gratuite imbattable.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Avis sur l'hébergement",
     "titleHighlight": "Minecraft",
-    "subtitle": "Découvrez pourquoi des milliers de joueurs choisissent MCServerHost pour leurs serveurs Minecraft.",
+    "subtitle": "Découvrez pourquoi des milliers de joueurs choisissent Mightycraft pour leurs serveurs Minecraft.",
     "previousSlide": "Avis précédents",
     "nextSlide": "Avis suivants",
     "goToSlide": "Aller à la diapositive {{number}}",
     "items": [
       {
-        "text": "J'ai testé plusieurs hébergeurs Minecraft gratuits au fil des ans et la plupart avaient des files d'attente ou du lag constant. MCServerHost s'est révélé étonnamment stable. L'offre gratuite de 4 Go est largement suffisant pour mon petit groupe d'amis (5-6 joueurs). La mise en place a pris moins d'une minute et on jouait le soir même.",
+        "text": "J'ai testé plusieurs hébergeurs Minecraft gratuits au fil des ans et la plupart avaient des files d'attente ou du lag constant. Mightycraft s'est révélé étonnamment stable. L'offre gratuite de 4 Go est largement suffisant pour mon petit groupe d'amis (5-6 joueurs). La mise en place a pris moins d'une minute et on jouait le soir même.",
         "name": "Daniel Morris",
         "title": "États-Unis"
       },
@@ -159,7 +159,7 @@
     "badge": "Nos autres marques",
     "title": "Découvrez la",
     "titleHighlight": "Famille",
-    "subtitle": "MCServerHost fait partie d'une famille d'hébergement plus large. Découvrez les équipes que nous développons à ses côtés.",
+    "subtitle": "Mightycraft fait partie d'une famille d'hébergement plus large. Découvrez les équipes que nous développons à ses côtés.",
     "visit": "Visiter {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Matériel et infrastructure",
-        "description": "Coritan est le fournisseur de matériel et d'infrastructure qui alimente MCServerHost : il conçoit et exploite les serveurs dédiés, le réseau et le backbone protégé contre les attaques DDoS sur lesquels tourne chaque serveur."
+        "description": "Coritan est le fournisseur de matériel et d'infrastructure qui alimente Mightycraft : il conçoit et exploite les serveurs dédiés, le réseau et le backbone protégé contre les attaques DDoS sur lesquels tourne chaque serveur."
       }
     }
   },

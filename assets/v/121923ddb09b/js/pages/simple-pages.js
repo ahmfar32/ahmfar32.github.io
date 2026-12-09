@@ -111,7 +111,7 @@ return html`
 
 const DOWNLOADS=[
 {
-name:'MCSH Plugin',
+name:'Mightycraft Plugin',
 descriptionKey:'downloads.pluginDescription',
 filename:'mcsh.jar',
 sizeKey:'downloads.fileSize',

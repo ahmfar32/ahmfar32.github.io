@@ -1,5 +1,5 @@
 /**
- * Email for the MCServerHost client area: plans at /email, services at
+ * Email for the Mightycraft client area: plans at /email, services at
  * /account/mail, and the per-service panel at /account/mail/:id/:tab.
  */
 import { h } from '../vendor/preact.mjs';

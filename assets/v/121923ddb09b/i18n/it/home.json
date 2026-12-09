@@ -11,7 +11,7 @@
     "registeredUsers": "Utenti registrati"
   },
   "features": {
-    "heading": "Perché scegliere <hl>MCServerHost</hl>?",
+    "heading": "Perché scegliere <hl>Mightycraft</hl>?",
     "subtitle": "Scopri l'hosting per server Minecraft più avanzato con hardware premium, configurazione istantanea e un piano gratuito imbattibile.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Hosting Minecraft",
     "titleHighlight": "Recensioni",
-    "subtitle": "Scopri perché migliaia di utenti scelgono MCServerHost per i loro server Minecraft.",
+    "subtitle": "Scopri perché migliaia di utenti scelgono Mightycraft per i loro server Minecraft.",
     "previousSlide": "Testimonianze precedenti",
     "nextSlide": "Testimonianze successive",
     "goToSlide": "Vai alla slide {{number}}",
     "items": [
       {
-        "text": "Ho provato diversi hosting Minecraft gratuiti nel corso degli anni e la maggior parte aveva code o lag costante. MCServerHost è stato sorprendentemente stabile. Il piano gratuito da 4 GB è più che sufficiente per il mio piccolo gruppo di amici (5-6 giocatori). La configurazione ha richiesto meno di un minuto e stavamo già giocando la stessa sera.",
+        "text": "Ho provato diversi hosting Minecraft gratuiti nel corso degli anni e la maggior parte aveva code o lag costante. Mightycraft è stato sorprendentemente stabile. Il piano gratuito da 4 GB è più che sufficiente per il mio piccolo gruppo di amici (5-6 giocatori). La configurazione ha richiesto meno di un minuto e stavamo già giocando la stessa sera.",
         "name": "Daniel Morris",
         "title": "Stati Uniti"
       },
@@ -159,7 +159,7 @@
     "badge": "I nostri altri brand",
     "title": "Conosci la",
     "titleHighlight": "Famiglia",
-    "subtitle": "MCServerHost fa parte di una famiglia di hosting più ampia. Scopri i team che sviluppiamo e gestiamo insieme a lui.",
+    "subtitle": "Mightycraft fa parte di una famiglia di hosting più ampia. Scopri i team che sviluppiamo e gestiamo insieme a lui.",
     "visit": "Visita {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Hardware e infrastruttura",
-        "description": "Coritan è il fornitore di hardware e infrastruttura che alimenta MCServerHost: costruisce e gestisce i server bare metal, la rete e la dorsale protetta dagli attacchi DDoS su cui gira ogni server."
+        "description": "Coritan è il fornitore di hardware e infrastruttura che alimenta Mightycraft: costruisce e gestisce i server bare metal, la rete e la dorsale protetta dagli attacchi DDoS su cui gira ogni server."
       }
     }
   },

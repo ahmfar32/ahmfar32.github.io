@@ -11,7 +11,7 @@
     "registeredUsers": "Người dùng đã đăng ký"
   },
   "features": {
-    "heading": "Vì sao chọn <hl>MCServerHost</hl>?",
+    "heading": "Vì sao chọn <hl>Mightycraft</hl>?",
     "subtitle": "Trải nghiệm dịch vụ máy chủ Minecraft tiên tiến nhất với phần cứng cao cấp, thiết lập tức thì và bậc miễn phí không đối thủ.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Đánh giá hosting",
     "titleHighlight": "Minecraft",
-    "subtitle": "Xem vì sao hàng nghìn người chọn MCServerHost cho máy chủ Minecraft của họ.",
+    "subtitle": "Xem vì sao hàng nghìn người chọn Mightycraft cho máy chủ Minecraft của họ.",
     "previousSlide": "Đánh giá trước",
     "nextSlide": "Đánh giá tiếp theo",
     "goToSlide": "Đến slide {{number}}",
     "items": [
       {
-        "text": "Mấy năm qua mình đã thử vài dịch vụ Minecraft miễn phí, và hầu hết đều phải xếp hàng hoặc giật lag liên tục. MCServerHost ổn định hơn mình tưởng. Gói miễn phí 4 GB là quá đủ cho nhóm bạn nhỏ của mình (5–6 người chơi). Thiết lập chưa đến một phút và tối hôm đó cả nhóm đã chơi được.",
+        "text": "Mấy năm qua mình đã thử vài dịch vụ Minecraft miễn phí, và hầu hết đều phải xếp hàng hoặc giật lag liên tục. Mightycraft ổn định hơn mình tưởng. Gói miễn phí 4 GB là quá đủ cho nhóm bạn nhỏ của mình (5–6 người chơi). Thiết lập chưa đến một phút và tối hôm đó cả nhóm đã chơi được.",
         "name": "Daniel Morris",
         "title": "Hoa Kỳ"
       },
@@ -159,7 +159,7 @@
     "badge": "Các thương hiệu khác của chúng tôi",
     "title": "Làm quen với",
     "titleHighlight": "đại gia đình",
-    "subtitle": "MCServerHost nằm trong một đại gia đình hosting rộng lớn hơn. Hãy làm quen với các nhóm mà chúng tôi xây dựng và vận hành cùng MCServerHost.",
+    "subtitle": "Mightycraft nằm trong một đại gia đình hosting rộng lớn hơn. Hãy làm quen với các nhóm mà chúng tôi xây dựng và vận hành cùng Mightycraft.",
     "visit": "Truy cập {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Phần cứng và hạ tầng",
-        "description": "Coritan là nhà cung cấp phần cứng và hạ tầng đứng sau MCServerHost. Coritan xây dựng và vận hành các máy chủ vật lý, hệ thống mạng và đường trục chống DDoS mà mọi máy chủ đều chạy trên đó."
+        "description": "Coritan là nhà cung cấp phần cứng và hạ tầng đứng sau Mightycraft. Coritan xây dựng và vận hành các máy chủ vật lý, hệ thống mạng và đường trục chống DDoS mà mọi máy chủ đều chạy trên đó."
       }
     }
   },

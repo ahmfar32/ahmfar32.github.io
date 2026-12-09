@@ -1,5 +1,5 @@
 /**
- * ANSI + Paper-log colouring for the MCSH console, ported from the live viewer.
+ * ANSI + Paper-log colouring for the Mightycraft console, ported from the live viewer.
  *
  * Wings sends SGR codes in the log stream. The live page keeps them and paints
  * spans; stripping first is why our console used to render as grey soup.
@@ -61,7 +61,7 @@ const LEVELS = [
 const LEVEL_LINE = /(\[[\d:]+\s+\w+\]):(\s*\[[\w.]+\]\s*)(.*)|(\[[\d:]+\s+\w+\]):(\s*)(.*)/;
 const URLS = /https?:\/\/[^\s<>"{}|\\^`[\]]+/g;
 
-export const DAEMON_PREFIX = '\x1b[1m\x1b[33mcontainer@MCServerHost \x1b[0m';
+export const DAEMON_PREFIX = '\x1b[1m\x1b[33mcontainer@Mightycraft \x1b[0m';
 export const ERROR_PREFIX = '\x1b[1m\x1b[41m\x1b[37m ERROR \x1b[0m ';
 
 export function stripAnsi(text) {
@@ -85,8 +85,8 @@ export function preprocess(raw) {
   t = t.replace(/\n\[m\s*$/g, '');
   t = t.replace(/\[m\s*\n/g, '\n');
   t = t.replace(/\[m$/gm, '');
-  t = t.replace(/\[Pterodactyl Daemon\]/gi, '[MCServerHost]');
-  t = t.replace(/Pterodactyl/gi, 'MCServerHost');
+  t = t.replace(/\[Pterodactyl Daemon\]/gi, '[Mightycraft]');
+  t = t.replace(/Pterodactyl/gi, 'Mightycraft');
   return t;
 }
 

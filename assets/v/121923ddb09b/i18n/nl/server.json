@@ -609,7 +609,7 @@
     "sftpConnectionDetails": "Verbindingsgegevens",
     "sftpConnectionDetailsDesc": "Gebruik de gegevens hieronder om je SFTP-programma met je server te verbinden.",
     "sftpPassword": "Wachtwoord",
-    "sftpPasswordValue": "Hetzelfde als je MCServerHost-inlogwachtwoord",
+    "sftpPasswordValue": "Hetzelfde als je Mightycraft-inlogwachtwoord",
     "sftpHowToConnect": "Zo maak je verbinding",
     "sftpStep1": "Open je SFTP-programma (FileZilla of WinSCP)",
     "sftpStep2": "Vul host, poort, gebruikersnaam en wachtwoord uit de verbindingsgegevens hierboven in",
@@ -1074,7 +1074,7 @@
         },
         {
           "question": "Kost de gratis server iets?",
-          "answer": "Nee. Hij heeft geen tijdslimiet en vraagt geen creditcard. Zolang er spelers online zijn, zegt een kort chatbericht elke 15 minuten dat de server wordt gehost door MCServerHost. Een betaald pakket haalt dat bericht weg."
+          "answer": "Nee. Hij heeft geen tijdslimiet en vraagt geen creditcard. Zolang er spelers online zijn, zegt een kort chatbericht elke 15 minuten dat de server wordt gehost door Mightycraft. Een betaald pakket haalt dat bericht weg."
         },
         {
           "question": "Hoeveel gratis servers kan ik maken?",
@@ -1976,7 +1976,7 @@
       "databasesExtra_other": "{{count}} extra databases"
     },
     "perk": {
-      "ad_free": "Geen MCServerHost-advertentie",
+      "ad_free": "Geen Mightycraft-advertentie",
       "queue_priority": "Voorrang in de wachtrij",
       "schedules": "Schema's",
       "snapshot_download": "Momentopname downloaden",

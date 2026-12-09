@@ -281,7 +281,7 @@
       "proxyProtocol": "PROXY-Protokoll",
       "proxyProtocolHelp": "Aktivieren, wenn dein Server das PROXY-Protokoll unterstützt",
       "includeInList": "In die Serverliste aufnehmen",
-      "includeInListHelp": "Zeige deinen Server in der MCServerHost-Serverliste",
+      "includeInListHelp": "Zeige deinen Server in der Mightycraft-Serverliste",
       "category": "Kategorie",
       "planTitle": "Externer Server",
       "planSubtitle": "Proxy mit eigener Subdomain",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Gibt es einen kostenlosen Tarif?",
-        "answer": "Ja. Der kostenlose Tarif hat 4 GB RAM, 10 GB Speicherplatz und DDoS-Schutz, und du brauchst keine Karte. Solange Spieler online sind, sagt eine kurze Chatnachricht alle 15 Minuten, dass der Server von MCServerHost gehostet wird. Ein kostenpflichtiger Tarif hat keine Nachricht. Der Server schläft ein paar Minuten, nachdem der letzte Spieler gegangen ist, und wacht auf, sobald jemand beitritt. Jedes Konto kann einen kostenlosen Server haben."
+        "answer": "Ja. Der kostenlose Tarif hat 4 GB RAM, 10 GB Speicherplatz und DDoS-Schutz, und du brauchst keine Karte. Solange Spieler online sind, sagt eine kurze Chatnachricht alle 15 Minuten, dass der Server von Mightycraft gehostet wird. Ein kostenpflichtiger Tarif hat keine Nachricht. Der Server schläft ein paar Minuten, nachdem der letzte Spieler gegangen ist, und wacht auf, sobald jemand beitritt. Jedes Konto kann einen kostenlosen Server haben."
       },
       {
         "question": "Kann ich meinen Tarif später ändern?",

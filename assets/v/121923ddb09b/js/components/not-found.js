@@ -22,7 +22,7 @@ export function NotFound() {
     <div class="mcsh-notfound">
       <div class="mcsh-notfound__inner">
         <div class="mcsh-notfound__logo">
-          <img src="/assets/images/logo.png" alt=${t('notFound.logoAlt', { defaultValue: 'MCServerHost Logo' })} />
+          <img src="/assets/images/logo.png" alt=${t('notFound.logoAlt', { defaultValue: 'Mightycraft Logo' })} />
         </div>
         <h1 class="mcsh-notfound__code">${t('notFound.code', { defaultValue: '404' })}</h1>
         <h2 class="mcsh-notfound__title">${t('notFound.title', { defaultValue: 'Page Not Found' })}</h2>

@@ -143,7 +143,7 @@
     "continueToPayment": "Pokračovat k platbě",
     "solanaAddress": "Solana adresa pro vklad",
     "solanaOnly": "Pouze síť Solana.",
-    "acceptedTokens": "USDC, USDT, SOL, MCSH přijímány. Min: 5 USDC/USDT, 0,05 SOL, 100 MCSH.",
+    "acceptedTokens": "USDC, USDT, SOL, Mightycraft přijímány. Min: 5 USDC/USDT, 0,05 SOL, 100 Mightycraft.",
     "swapDescription": "Směňujte mezi USD, USDC, USDT a SOL.",
     "swapFee": "Poplatek {{amount}}",
     "perSwap": "za směnu.",

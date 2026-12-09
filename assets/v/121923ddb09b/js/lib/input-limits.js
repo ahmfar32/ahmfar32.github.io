@@ -1,5 +1,5 @@
 /**
- * Generous max lengths for MCServerHost inputs.
+ * Generous max lengths for Mightycraft inputs.
  *
  * Must stay in sync with app/core/input_limits.py JS_MIRROR and
  * minehost_frontend/assets/js/lib/input-limits.js.

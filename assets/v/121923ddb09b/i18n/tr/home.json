@@ -11,7 +11,7 @@
     "registeredUsers": "Kayıtlı kullanıcı"
   },
   "features": {
-    "heading": "Neden <hl>MCServerHost</hl>?",
+    "heading": "Neden <hl>Mightycraft</hl>?",
     "subtitle": "Premium donanım, anında kurulum ve eşsiz ücretsiz plan ile en gelişmiş Minecraft sunucu barındırma deneyimini yaşayın.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Minecraft Sunucu",
     "titleHighlight": "Yorumları",
-    "subtitle": "Binlerce kişinin Minecraft sunucuları için neden MCServerHost'u tercih ettiğini görün.",
+    "subtitle": "Binlerce kişinin Minecraft sunucuları için neden Mightycraft'u tercih ettiğini görün.",
     "previousSlide": "Önceki yorumlar",
     "nextSlide": "Sonraki yorumlar",
     "goToSlide": "{{number}}. slayta git",
     "items": [
       {
-        "text": "Yıllar içinde birkaç ücretsiz Minecraft hosting hizmeti denedim ve çoğunda kuyruk ya da sürekli lag vardı. MCServerHost şaşırtıcı derecede kararlı oldu. 4 GB ücretsiz plan, küçük arkadaş grubum (5-6 oyuncu) için fazlasıyla yeterli. Kurulum bir dakikadan kısa sürdü ve aynı akşam oynuyorduk.",
+        "text": "Yıllar içinde birkaç ücretsiz Minecraft hosting hizmeti denedim ve çoğunda kuyruk ya da sürekli lag vardı. Mightycraft şaşırtıcı derecede kararlı oldu. 4 GB ücretsiz plan, küçük arkadaş grubum (5-6 oyuncu) için fazlasıyla yeterli. Kurulum bir dakikadan kısa sürdü ve aynı akşam oynuyorduk.",
         "name": "Daniel Morris",
         "title": "Amerika Birleşik Devletleri"
       },
@@ -159,7 +159,7 @@
     "badge": "Diğer Markalarımız",
     "title": "Ailemizle",
     "titleHighlight": "Tanışın",
-    "subtitle": "MCServerHost, daha geniş bir hosting ailesinin parçasıdır. Onun yanında kurup işlettiğimiz ekiplerle tanışın.",
+    "subtitle": "Mightycraft, daha geniş bir hosting ailesinin parçasıdır. Onun yanında kurup işlettiğimiz ekiplerle tanışın.",
     "visit": "{{domain}} adresini ziyaret et",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Donanım ve altyapı",
-        "description": "Coritan, MCServerHost'a güç veren donanım ve altyapı sağlayıcısıdır; her sunucunun üzerinde çalıştığı fiziksel sunucuları, ağı ve DDoS korumalı omurgayı kurar ve işletir."
+        "description": "Coritan, Mightycraft'a güç veren donanım ve altyapı sağlayıcısıdır; her sunucunun üzerinde çalıştığı fiziksel sunucuları, ağı ve DDoS korumalı omurgayı kurar ve işletir."
       }
     }
   },

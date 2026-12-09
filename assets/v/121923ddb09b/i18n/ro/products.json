@@ -282,7 +282,7 @@
       "proxyProtocol": "Protocol PROXY",
       "proxyProtocolHelp": "Activează dacă serverul tău acceptă protocolul PROXY",
       "includeInList": "Include în lista de servere",
-      "includeInListHelp": "Arată serverul tău în lista de servere MCServerHost",
+      "includeInListHelp": "Arată serverul tău în lista de servere Mightycraft",
       "category": "Categorie",
       "planTitle": "Server extern",
       "planSubtitle": "Proxy cu subdomeniu personalizat",
@@ -431,7 +431,7 @@
       },
       {
         "question": "Există un plan gratuit?",
-        "answer": "Da. Planul gratuit are 4 GB de RAM, 10 GB de stocare și protecție DDoS și nu cere card. Cât timp sunt jucători online, la fiecare 15 minute un mesaj scurt în chat spune că serverul este găzduit de MCServerHost. Un plan plătit nu are acest mesaj. Serverul intră în repaus la câteva minute după ce iese ultimul jucător și se trezește când intră cineva. Fiecare cont poate avea un singur server gratuit."
+        "answer": "Da. Planul gratuit are 4 GB de RAM, 10 GB de stocare și protecție DDoS și nu cere card. Cât timp sunt jucători online, la fiecare 15 minute un mesaj scurt în chat spune că serverul este găzduit de Mightycraft. Un plan plătit nu are acest mesaj. Serverul intră în repaus la câteva minute după ce iese ultimul jucător și se trezește când intră cineva. Fiecare cont poate avea un singur server gratuit."
       },
       {
         "question": "Îmi pot schimba planul mai târziu?",

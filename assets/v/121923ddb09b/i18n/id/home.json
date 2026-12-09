@@ -11,7 +11,7 @@
     "registeredUsers": "Pengguna terdaftar"
   },
   "features": {
-    "heading": "Mengapa memilih <hl>MCServerHost</hl>?",
+    "heading": "Mengapa memilih <hl>Mightycraft</hl>?",
     "subtitle": "Rasakan hosting server Minecraft paling canggih dengan perangkat keras premium, penyiapan instan, dan paket gratis yang sulit ditandingi.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Ulasan hosting",
     "titleHighlight": "Minecraft",
-    "subtitle": "Lihat alasan ribuan orang memilih MCServerHost untuk server Minecraft mereka.",
+    "subtitle": "Lihat alasan ribuan orang memilih Mightycraft untuk server Minecraft mereka.",
     "previousSlide": "Testimoni sebelumnya",
     "nextSlide": "Testimoni berikutnya",
     "goToSlide": "Ke slide {{number}}",
     "items": [
       {
-        "text": "Selama bertahun-tahun saya sudah mencoba beberapa hosting Minecraft gratis, dan kebanyakan punya antrean atau lag terus-menerus. MCServerHost ternyata stabil di luar dugaan. Paket gratis 4 GB lebih dari cukup untuk kelompok kecil teman saya (5–6 pemain). Penyiapannya kurang dari semenit dan kami sudah bermain di malam yang sama.",
+        "text": "Selama bertahun-tahun saya sudah mencoba beberapa hosting Minecraft gratis, dan kebanyakan punya antrean atau lag terus-menerus. Mightycraft ternyata stabil di luar dugaan. Paket gratis 4 GB lebih dari cukup untuk kelompok kecil teman saya (5–6 pemain). Penyiapannya kurang dari semenit dan kami sudah bermain di malam yang sama.",
         "name": "Daniel Morris",
         "title": "Amerika Serikat"
       },
@@ -159,7 +159,7 @@
     "badge": "Merek kami yang lain",
     "title": "Kenali",
     "titleHighlight": "keluarga kami",
-    "subtitle": "MCServerHost adalah bagian dari keluarga hosting yang lebih luas. Kenali tim yang kami bangun dan jalankan bersamanya.",
+    "subtitle": "Mightycraft adalah bagian dari keluarga hosting yang lebih luas. Kenali tim yang kami bangun dan jalankan bersamanya.",
     "visit": "Kunjungi {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Perangkat keras & infrastruktur",
-        "description": "Coritan adalah penyedia perangkat keras dan infrastruktur yang menjalankan MCServerHost, membangun dan mengoperasikan server bare-metal, jaringan, dan jaringan inti berperlindungan DDoS tempat setiap server berjalan."
+        "description": "Coritan adalah penyedia perangkat keras dan infrastruktur yang menjalankan Mightycraft, membangun dan mengoperasikan server bare-metal, jaringan, dan jaringan inti berperlindungan DDoS tempat setiap server berjalan."
       }
     }
   },

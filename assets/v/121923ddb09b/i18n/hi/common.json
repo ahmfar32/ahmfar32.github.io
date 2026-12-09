@@ -394,7 +394,7 @@
       "ports_one": "+{{count}} पोर्ट",
       "ports_other": "+{{count}} पोर्ट",
       "perk": {
-        "ad_free": "MCServerHost विज्ञापन नहीं",
+        "ad_free": "Mightycraft विज्ञापन नहीं",
         "queue_priority": "स्टार्ट कतार में पहला स्थान",
         "schedules": "शेड्यूल",
         "snapshot_download": "स्नैपशॉट डाउनलोड",

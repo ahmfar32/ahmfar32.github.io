@@ -281,7 +281,7 @@
       "proxyProtocol": "PROXY protocol",
       "proxyProtocolHelp": "Aktifkan jika server Anda mendukung PROXY protocol",
       "includeInList": "Sertakan di daftar server",
-      "includeInListHelp": "Tampilkan server Anda di daftar server MCServerHost",
+      "includeInListHelp": "Tampilkan server Anda di daftar server Mightycraft",
       "category": "Kategori",
       "planTitle": "Server eksternal",
       "planSubtitle": "Proxy subdomain kustom",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Apakah ada paket gratis?",
-        "answer": "Ya. Paket gratis memiliki RAM 4 GB, penyimpanan 10 GB, dan perlindungan DDoS, serta tidak memerlukan kartu. Selama ada pemain online, setiap 15 menit sebuah pesan singkat di chat menyebutkan bahwa server di-hosting oleh MCServerHost. Paket berbayar tidak memiliki pesan itu. Server tidur beberapa menit setelah pemain terakhir keluar dan aktif kembali saat seseorang bergabung. Setiap akun dapat memiliki satu server gratis."
+        "answer": "Ya. Paket gratis memiliki RAM 4 GB, penyimpanan 10 GB, dan perlindungan DDoS, serta tidak memerlukan kartu. Selama ada pemain online, setiap 15 menit sebuah pesan singkat di chat menyebutkan bahwa server di-hosting oleh Mightycraft. Paket berbayar tidak memiliki pesan itu. Server tidur beberapa menit setelah pemain terakhir keluar dan aktif kembali saat seseorang bergabung. Setiap akun dapat memiliki satu server gratis."
       },
       {
         "question": "Bisakah saya mengganti paket nanti?",

@@ -410,7 +410,7 @@
       "ports_few": "+{{count}} منافذ",
       "ports_many": "+{{count}} منفذا",
       "perk": {
-        "ad_free": "بدون إعلان MCServerHost",
+        "ad_free": "بدون إعلان Mightycraft",
         "queue_priority": "المركز الأول في طابور التشغيل",
         "schedules": "الجداول",
         "snapshot_download": "تنزيل اللقطات",

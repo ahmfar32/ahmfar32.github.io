@@ -402,7 +402,7 @@
       "ports_few": "+{{count}} porty",
       "ports_many": "+{{count}} portów",
       "perk": {
-        "ad_free": "bez reklamy MCServerHost",
+        "ad_free": "bez reklamy Mightycraft",
         "queue_priority": "pierwsze miejsce w kolejce startowej",
         "schedules": "harmonogramy",
         "snapshot_download": "pobieranie migawek",

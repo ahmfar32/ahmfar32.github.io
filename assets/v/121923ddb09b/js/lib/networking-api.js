@@ -1,5 +1,5 @@
 /**
- * MCServerHost floating-IP APIs: pools, order, attach/detach, PTR, and the
+ * Mightycraft floating-IP APIs: pools, order, attach/detach, PTR, and the
  * DDoS protection of one address (`portal/shield`, keyed by the same service
  * id as `portal/ips/{id}`).
  */

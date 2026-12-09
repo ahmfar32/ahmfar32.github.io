@@ -398,7 +398,7 @@
       "ports_other": "+{{count}} de porturi",
       "ports_few": "+{{count}} porturi",
       "perk": {
-        "ad_free": "fără reclama MCServerHost",
+        "ad_free": "fără reclama Mightycraft",
         "queue_priority": "primul loc la coada de pornire",
         "schedules": "programe",
         "snapshot_download": "descărcări de snapshoturi",

@@ -402,7 +402,7 @@
       "ports_few": "+{{count}} порта",
       "ports_many": "+{{count}} портов",
       "perk": {
-        "ad_free": "без рекламы MCServerHost",
+        "ad_free": "без рекламы Mightycraft",
         "queue_priority": "первое место в очереди запуска",
         "schedules": "расписания",
         "snapshot_download": "скачивание снимков",

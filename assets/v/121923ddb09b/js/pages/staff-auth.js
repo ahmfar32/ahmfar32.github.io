@@ -4,7 +4,7 @@
  *
  * It borrows the console's own shape rather than the customer login's: a rail
  * carrying the brand lockup from the console bar (logo, Staff chip,
- * "MCServerHost") and three lines on what is behind the door, then the form.
+ * "Mightycraft") and three lines on what is behind the door, then the form.
  * Under 1024px the rail folds into a strip above the form. The point of the
  * rail is to be recognizable at a glance as not the customer sign-in, which is
  * where members kept ending up.
@@ -84,7 +84,7 @@ function StaffGate({ title, lede, children, foot, wide = false }) {
         <a class="mcsh-staff-brand mcsh-staff-gate__brand" href="/" onClick=${go('/')}>
           <img src="/assets/images/logo-128.png" alt="" width="28" height="28" />
           <span class="mcsh-staff-mark">Staff</span>
-          <span class="mcsh-staff-gate__brand-name">MCServerHost</span>
+          <span class="mcsh-staff-gate__brand-name">Mightycraft</span>
         </a>
         <div class="mcsh-staff-gate__intro">
           <ul class="mcsh-staff-gate__points">
@@ -98,7 +98,7 @@ function StaffGate({ title, lede, children, foot, wide = false }) {
         </div>
         <a class="mcsh-staff-gate__back" href="/" onClick=${go('/')}>
           <${Icon} name="arrow-left" size=${16} />
-          <span class="mcsh-staff-hide-sm">Back to MCServerHost</span>
+          <span class="mcsh-staff-hide-sm">Back to Mightycraft</span>
           <span class="mcsh-staff-gate__back-short">Back</span>
         </a>
       </aside>

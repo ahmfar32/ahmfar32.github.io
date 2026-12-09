@@ -11,7 +11,7 @@
     "registeredUsers": "Utilizatori înregistrați"
   },
   "features": {
-    "heading": "De ce să alegi <hl>MCServerHost</hl>?",
+    "heading": "De ce să alegi <hl>Mightycraft</hl>?",
     "subtitle": "Descoperă cel mai avansat hosting pentru servere Minecraft, cu hardware premium, configurare instantanee și un plan gratuit de neegalat.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Recenzii despre hosting",
     "titleHighlight": "Minecraft",
-    "subtitle": "Vezi de ce mii de oameni aleg MCServerHost pentru serverele lor Minecraft.",
+    "subtitle": "Vezi de ce mii de oameni aleg Mightycraft pentru serverele lor Minecraft.",
     "previousSlide": "Recenziile anterioare",
     "nextSlide": "Recenziile următoare",
     "goToSlide": "Mergi la diapozitivul {{number}}",
     "items": [
       {
-        "text": "De-a lungul anilor am încercat mai mulți furnizori de hosting Minecraft gratuit și majoritatea aveau cozi sau lag constant. MCServerHost a fost surprinzător de stabil. Planul gratuit de 4 GB este mai mult decât suficient pentru grupul meu mic de prieteni (5–6 jucători). Configurarea a durat mai puțin de un minut și am jucat chiar în seara aceea.",
+        "text": "De-a lungul anilor am încercat mai mulți furnizori de hosting Minecraft gratuit și majoritatea aveau cozi sau lag constant. Mightycraft a fost surprinzător de stabil. Planul gratuit de 4 GB este mai mult decât suficient pentru grupul meu mic de prieteni (5–6 jucători). Configurarea a durat mai puțin de un minut și am jucat chiar în seara aceea.",
         "name": "Daniel Morris",
         "title": "Statele Unite"
       },
@@ -159,7 +159,7 @@
     "badge": "Celelalte branduri ale noastre",
     "title": "Fă cunoștință cu",
     "titleHighlight": "familia",
-    "subtitle": "MCServerHost face parte dintr-o familie mai largă de furnizori de hosting. Fă cunoștință cu echipele pe care le construim și le conducem alături de el.",
+    "subtitle": "Mightycraft face parte dintr-o familie mai largă de furnizori de hosting. Fă cunoștință cu echipele pe care le construim și le conducem alături de el.",
     "visit": "Vizitează {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Hardware și infrastructură",
-        "description": "Coritan este furnizorul de hardware și infrastructură din spatele MCServerHost: construiește și administrează serverele bare-metal, rețeaua și backbone-ul protejat împotriva DDoS pe care rulează fiecare server."
+        "description": "Coritan este furnizorul de hardware și infrastructură din spatele Mightycraft: construiește și administrează serverele bare-metal, rețeaua și backbone-ul protejat împotriva DDoS pe care rulează fiecare server."
       }
     }
   },

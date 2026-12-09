@@ -281,7 +281,7 @@
       "proxyProtocol": "Proxy Protocol",
       "proxyProtocolHelp": "Enable if your server supports PROXY protocol",
       "includeInList": "Include in Server List",
-      "includeInListHelp": "Show your server on the MCServerHost server list",
+      "includeInListHelp": "Show your server on the Mightycraft server list",
       "category": "Category",
       "planTitle": "External Server",
       "planSubtitle": "Custom Subdomain Proxy",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Is there a free plan?",
-        "answer": "Yes. The free plan has 4 GB of RAM, 10 GB of storage and DDoS protection, and it needs no card. While players are online, a short chat message every 15 minutes says the server is hosted by MCServerHost. A paid plan has no message. The server sleeps a few minutes after the last player leaves and wakes when someone joins. Each account can have one free server."
+        "answer": "Yes. The free plan has 4 GB of RAM, 10 GB of storage and DDoS protection, and it needs no card. While players are online, a short chat message every 15 minutes says the server is hosted by Mightycraft. A paid plan has no message. The server sleeps a few minutes after the last player leaves and wakes when someone joins. Each account can have one free server."
       },
       {
         "question": "Can I change my plan later?",

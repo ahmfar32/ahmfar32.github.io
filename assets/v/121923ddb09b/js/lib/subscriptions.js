@@ -1,7 +1,7 @@
 /**
- * Subscription helpers for the MCServerHost account area.
+ * Subscription helpers for the Mightycraft account area.
  *
- * Live MCSH subscriptions speak cents (`monthly_price_cents`), integer RAM,
+ * Live Mightycraft subscriptions speak cents (`monthly_price_cents`), integer RAM,
  * and a five-way status (active / unpaid / suspended / cancelled / terminated).
  * Coritan's org portal speaks dollars (`amount` is the cycle price), product
  * metadata for RAM / disk / vCPU, and adds `pending` / `awaiting_payment` /

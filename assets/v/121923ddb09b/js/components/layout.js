@@ -757,7 +757,7 @@ export function Footer() {
           <div>
             <a class="mcsh-footer__brand" href="/" onClick=${go('/')}>
               <img src=${logoSrc()} alt="" width="28" height="28" />
-              <span translate="no">MCServerHost</span>
+              <span translate="no">Mightycraft</span>
             </a>
             <p class="mcsh-footer__tag">${t('footer.tagline')}</p>
             <div class="mcsh-footer__social">

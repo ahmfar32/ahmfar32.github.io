@@ -281,7 +281,7 @@
       "proxyProtocol": "Protocole PROXY",
       "proxyProtocolHelp": "Activez si votre serveur prend en charge le protocole PROXY",
       "includeInList": "Inclure dans la liste des serveurs",
-      "includeInListHelp": "Affichez votre serveur dans la liste des serveurs MCServerHost",
+      "includeInListHelp": "Affichez votre serveur dans la liste des serveurs Mightycraft",
       "category": "Catégorie",
       "planTitle": "Serveur externe",
       "planSubtitle": "Proxy avec sous-domaine personnalisé",
@@ -430,7 +430,7 @@
       },
       {
         "question": "Existe-t-il une offre gratuite ?",
-        "answer": "Oui. L'offre gratuite comprend 4 Go de RAM, 10 Go de stockage et la protection DDoS, et elle ne demande aucune carte. Tant que des joueurs sont en ligne, un court message dans le chat indique toutes les 15 minutes que le serveur est hébergé par MCServerHost. Une offre payante n'a pas ce message. Le serveur se met en veille quelques minutes après le départ du dernier joueur et se réveille quand quelqu'un se connecte. Chaque compte peut avoir un serveur gratuit."
+        "answer": "Oui. L'offre gratuite comprend 4 Go de RAM, 10 Go de stockage et la protection DDoS, et elle ne demande aucune carte. Tant que des joueurs sont en ligne, un court message dans le chat indique toutes les 15 minutes que le serveur est hébergé par Mightycraft. Une offre payante n'a pas ce message. Le serveur se met en veille quelques minutes après le départ du dernier joueur et se réveille quand quelqu'un se connecte. Chaque compte peut avoir un serveur gratuit."
       },
       {
         "question": "Puis-je changer d'offre plus tard ?",

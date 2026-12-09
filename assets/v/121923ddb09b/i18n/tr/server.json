@@ -609,7 +609,7 @@
     "sftpConnectionDetails": "Bağlantı bilgileri",
     "sftpConnectionDetailsDesc": "SFTP istemcinizi sunucunuza bağlamak için aşağıdaki bilgileri kullanın.",
     "sftpPassword": "Şifre",
-    "sftpPasswordValue": "MCServerHost giriş şifrenizle aynı",
+    "sftpPasswordValue": "Mightycraft giriş şifrenizle aynı",
     "sftpHowToConnect": "Nasıl bağlanılır",
     "sftpStep1": "SFTP istemcinizi açın (FileZilla veya WinSCP)",
     "sftpStep2": "Yukarıdaki bağlantı bilgilerinden ana bilgisayar, port, kullanıcı adı ve şifreyi girin",
@@ -1074,7 +1074,7 @@
         },
         {
           "question": "Ücretsiz sunucu para tutar mı?",
-          "answer": "Hayır. Süre sınırı yoktur ve kredi kartı istemez. Oyuncular çevrimiçiyken her 15 dakikada bir kısa bir sohbet mesajı sunucunun MCServerHost tarafından barındırıldığını söyler. Ücretli bir plan bu mesajı kaldırır."
+          "answer": "Hayır. Süre sınırı yoktur ve kredi kartı istemez. Oyuncular çevrimiçiyken her 15 dakikada bir kısa bir sohbet mesajı sunucunun Mightycraft tarafından barındırıldığını söyler. Ücretli bir plan bu mesajı kaldırır."
         },
         {
           "question": "Kaç ücretsiz sunucu oluşturabilirim?",
@@ -1976,7 +1976,7 @@
       "databasesExtra_other": "{{count}} ek veritabanı"
     },
     "perk": {
-      "ad_free": "MCServerHost reklamı yok",
+      "ad_free": "Mightycraft reklamı yok",
       "queue_priority": "Sırada öncelik",
       "schedules": "Zamanlamalar",
       "snapshot_download": "Anlık görüntü indirme",

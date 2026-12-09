@@ -31,7 +31,7 @@ export function withHighlight(sentence, className = 'mcsh-accent') {
   while (match) {
     if (match.index > last) parts.push(plain(text.slice(last, match.index)));
     parts.push(
-      html`<span class=${className} translate=${/MCServerHost/.test(match[1]) ? 'no' : undefined}>${plain(match[1])}</span>`,
+      html`<span class=${className} translate=${/Mightycraft/.test(match[1]) ? 'no' : undefined}>${plain(match[1])}</span>`,
     );
     last = pattern.lastIndex;
     match = pattern.exec(text);

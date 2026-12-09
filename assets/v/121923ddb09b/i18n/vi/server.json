@@ -609,7 +609,7 @@
     "sftpConnectionDetails": "Thông tin kết nối",
     "sftpConnectionDetailsDesc": "Dùng thông tin bên dưới để kết nối ứng dụng SFTP với máy chủ của bạn.",
     "sftpPassword": "Mật khẩu",
-    "sftpPasswordValue": "Giống mật khẩu đăng nhập MCServerHost của bạn",
+    "sftpPasswordValue": "Giống mật khẩu đăng nhập Mightycraft của bạn",
     "sftpHowToConnect": "Cách kết nối",
     "sftpStep1": "Mở ứng dụng SFTP của bạn (FileZilla hoặc WinSCP)",
     "sftpStep2": "Nhập host, cổng, tên người dùng và mật khẩu từ phần thông tin kết nối ở trên",
@@ -1074,7 +1074,7 @@
         },
         {
           "question": "Máy chủ miễn phí có tốn phí không?",
-          "answer": "Không. Máy chủ không giới hạn thời gian và không cần thẻ tín dụng. Khi có người chơi trực tuyến, cứ 15 phút một tin nhắn ngắn trong khung chat cho biết máy chủ được lưu trữ bởi MCServerHost. Gói trả phí sẽ bỏ tin nhắn này."
+          "answer": "Không. Máy chủ không giới hạn thời gian và không cần thẻ tín dụng. Khi có người chơi trực tuyến, cứ 15 phút một tin nhắn ngắn trong khung chat cho biết máy chủ được lưu trữ bởi Mightycraft. Gói trả phí sẽ bỏ tin nhắn này."
         },
         {
           "question": "Tôi tạo được bao nhiêu máy chủ miễn phí?",
@@ -1976,7 +1976,7 @@
       "databasesExtra_other": "{{count}} cơ sở dữ liệu bổ sung"
     },
     "perk": {
-      "ad_free": "Không có quảng cáo MCServerHost",
+      "ad_free": "Không có quảng cáo Mightycraft",
       "queue_priority": "Ưu tiên hàng đợi",
       "schedules": "Lịch",
       "snapshot_download": "Tải bản chụp nhanh",

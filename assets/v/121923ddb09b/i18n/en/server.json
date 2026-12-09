@@ -609,7 +609,7 @@
     "sftpConnectionDetails": "Connection Details",
     "sftpConnectionDetailsDesc": "Use the details below to connect your SFTP client to your server.",
     "sftpPassword": "Password",
-    "sftpPasswordValue": "Same as your MCServerHost login password",
+    "sftpPasswordValue": "Same as your Mightycraft login password",
     "sftpHowToConnect": "How to Connect",
     "sftpStep1": "Open your SFTP client (FileZilla or WinSCP)",
     "sftpStep2": "Enter the Host, Port, Username and Password from the connection details above",
@@ -1074,7 +1074,7 @@
         },
         {
           "question": "Does the free server cost anything?",
-          "answer": "No. It has no time limit and needs no credit card. While players are online, a short chat message every 15 minutes says the server is hosted by MCServerHost. A paid plan removes it."
+          "answer": "No. It has no time limit and needs no credit card. While players are online, a short chat message every 15 minutes says the server is hosted by Mightycraft. A paid plan removes it."
         },
         {
           "question": "How many free servers can I create?",
@@ -1976,7 +1976,7 @@
       "databasesExtra_other": "{{count}} extra databases"
     },
     "perk": {
-      "ad_free": "No MCServerHost advertisement",
+      "ad_free": "No Mightycraft advertisement",
       "queue_priority": "Queue priority",
       "schedules": "Schedules",
       "snapshot_download": "Snapshot download",

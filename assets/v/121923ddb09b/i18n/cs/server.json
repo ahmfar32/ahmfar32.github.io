@@ -621,7 +621,7 @@
     "sftpConnectionDetails": "Údaje pro připojení",
     "sftpConnectionDetailsDesc": "Pomocí údajů níže připojte svého SFTP klienta k serveru.",
     "sftpPassword": "Heslo",
-    "sftpPasswordValue": "Stejné jako vaše přihlašovací heslo do MCServerHost",
+    "sftpPasswordValue": "Stejné jako vaše přihlašovací heslo do Mightycraft",
     "sftpHowToConnect": "Jak se připojit",
     "sftpStep1": "Otevřete svého SFTP klienta (FileZilla nebo WinSCP)",
     "sftpStep2": "Zadejte hostitele, port, uživatelské jméno a heslo z údajů pro připojení výše",
@@ -1092,7 +1092,7 @@
         },
         {
           "question": "Stojí server zdarma něco?",
-          "answer": "Ne. Nemá časový limit a nevyžaduje platební kartu. Dokud jsou hráči online, krátká zpráva v chatu každých 15 minut říká, že server hostuje MCServerHost. Placený tarif ji odstraní."
+          "answer": "Ne. Nemá časový limit a nevyžaduje platební kartu. Dokud jsou hráči online, krátká zpráva v chatu každých 15 minut říká, že server hostuje Mightycraft. Placený tarif ji odstraní."
         },
         {
           "question": "Kolik serverů zdarma mohu vytvořit?",
@@ -1991,7 +1991,7 @@
       "databasesExtra_many": "{{count}} databáze navíc"
     },
     "perk": {
-      "ad_free": "Bez reklamy MCServerHost",
+      "ad_free": "Bez reklamy Mightycraft",
       "queue_priority": "Přednost ve frontě",
       "schedules": "Plánované úlohy",
       "snapshot_download": "Stažení snapshotů",

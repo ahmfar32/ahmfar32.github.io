@@ -10,12 +10,12 @@
     "goHome": "Retour à l'accueil",
     "getHelpOnDiscord": "Aide sur Discord",
     "needAssistance": "Besoin d'aide ? Notre communauté est là pour vous !",
-    "logoAlt": "Logo MCServerHost",
+    "logoAlt": "Logo Mightycraft",
     "discordAlt": "Discord"
   },
   "maintenance": {
     "title": "Nous revenons bientôt",
-    "description": "MCServerHost effectue une maintenance planifiée pour améliorer votre expérience.",
+    "description": "Mightycraft effectue une maintenance planifiée pour améliorer votre expérience.",
     "backIn": "Nous serons de retour dans",
     "days": "Jours",
     "hours": "Heures",

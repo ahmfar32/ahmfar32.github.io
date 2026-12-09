@@ -143,7 +143,7 @@
     "continueToPayment": "Към плащането",
     "solanaAddress": "Адрес за депозит в Solana",
     "solanaOnly": "Само в мрежата Solana.",
-    "acceptedTokens": "Приемаме USDC, USDT, SOL и MCSH. Минимум: 5 USDC/USDT, 0.05 SOL, 100 MCSH.",
+    "acceptedTokens": "Приемаме USDC, USDT, SOL и Mightycraft. Минимум: 5 USDC/USDT, 0.05 SOL, 100 Mightycraft.",
     "swapDescription": "Обменяйте между USD, USDC, USDT и SOL.",
     "swapFee": "Такса {{amount}}",
     "perSwap": "на обмяна.",

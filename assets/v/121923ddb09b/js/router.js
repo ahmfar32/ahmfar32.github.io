@@ -772,7 +772,7 @@ return{failed:error};
 }
 
 componentDidCatch(error){
-console.error('MCServerHost page failed to render',error);
+console.error('Mightycraft page failed to render',error);
 reportError(error,true);
 }
 

@@ -11,7 +11,7 @@
     "registeredUsers": "Registrovaných uživatelů"
   },
   "features": {
-    "heading": "Proč si vybrat <hl>MCServerHost</hl>?",
+    "heading": "Proč si vybrat <hl>Mightycraft</hl>?",
     "subtitle": "Zažijte nejpokročilejší hosting Minecraft serverů s prémiovým hardwarem, okamžitým nastavením a nepřekonatelným tarifem zdarma.",
     "items": {
       "hardware": {
@@ -53,13 +53,13 @@
   "testimonials": {
     "title": "Recenze hostingu",
     "titleHighlight": "Minecraft",
-    "subtitle": "Podívejte se, proč si tisíce lidí vybírají MCServerHost pro své Minecraft servery.",
+    "subtitle": "Podívejte se, proč si tisíce lidí vybírají Mightycraft pro své Minecraft servery.",
     "previousSlide": "Předchozí recenze",
     "nextSlide": "Další recenze",
     "goToSlide": "Přejít na snímek {{number}}",
     "items": [
       {
-        "text": "Za ty roky jsem vyzkoušel několik bezplatných Minecraft hostingů a většina z nich měla fronty nebo neustálé lagy. MCServerHost je překvapivě stabilní. Bezplatný tarif se 4 GB je víc než dost pro mou malou skupinu přátel (5-6 hráčů). Nastavení trvalo méně než minutu a ten samý večer jsme hráli.",
+        "text": "Za ty roky jsem vyzkoušel několik bezplatných Minecraft hostingů a většina z nich měla fronty nebo neustálé lagy. Mightycraft je překvapivě stabilní. Bezplatný tarif se 4 GB je víc než dost pro mou malou skupinu přátel (5-6 hráčů). Nastavení trvalo méně než minutu a ten samý večer jsme hráli.",
         "name": "Daniel Morris",
         "title": "USA"
       },
@@ -159,7 +159,7 @@
     "badge": "Naše další značky",
     "title": "Poznejte",
     "titleHighlight": "Rodinu",
-    "subtitle": "MCServerHost je součástí širší hostingové rodiny. Poznejte týmy, které rozvíjíme společně s ním.",
+    "subtitle": "Mightycraft je součástí širší hostingové rodiny. Poznejte týmy, které rozvíjíme společně s ním.",
     "visit": "Přejít na {{domain}}",
     "items": {
       "minehost": {
@@ -168,7 +168,7 @@
       },
       "coritan": {
         "tagline": "Hardware a infrastruktura",
-        "description": "Coritan je poskytovatel hardwaru a infrastruktury, na které MCServerHost běží. Staví a provozuje fyzické servery, síť i backbone chráněný proti DDoS útokům, na němž běží každý server."
+        "description": "Coritan je poskytovatel hardwaru a infrastruktury, na které Mightycraft běží. Staví a provozuje fyzické servery, síť i backbone chráněný proti DDoS útokům, na němž běží každý server."
       }
     }
   },

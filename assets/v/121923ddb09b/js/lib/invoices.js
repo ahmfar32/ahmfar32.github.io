@@ -1,7 +1,7 @@
 /**
- * Invoice helpers for the MCServerHost account area.
+ * Invoice helpers for the Mightycraft account area.
  *
- * Live MCSH invoices speak cents (`total_cents`) and a four-way status
+ * Live Mightycraft invoices speak cents (`total_cents`) and a four-way status
  * (paid / unpaid / cancelled / refunded). Coritan's org portal speaks dollars
  * (`total`) and adds `overdue` and `draft`. These functions are the only place
  * that translation happens, so a row and the detail page cannot disagree about

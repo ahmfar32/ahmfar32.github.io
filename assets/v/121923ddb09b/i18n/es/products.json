@@ -281,7 +281,7 @@
       "proxyProtocol": "Protocolo PROXY",
       "proxyProtocolHelp": "Actívalo si tu servidor admite el protocolo PROXY",
       "includeInList": "Incluir en la lista de servidores",
-      "includeInListHelp": "Muestra tu servidor en la lista de servidores de MCServerHost",
+      "includeInListHelp": "Muestra tu servidor en la lista de servidores de Mightycraft",
       "category": "Categoría",
       "planTitle": "Servidor externo",
       "planSubtitle": "Proxy con subdominio personalizado",
@@ -430,7 +430,7 @@
       },
       {
         "question": "¿Hay un plan gratis?",
-        "answer": "Sí. El plan gratis tiene 4 GB de RAM, 10 GB de almacenamiento y protección DDoS, y no necesita tarjeta. Mientras hay jugadores conectados, un breve mensaje en el chat dice cada 15 minutos que el servidor está alojado en MCServerHost. Un plan de pago no tiene ese mensaje. El servidor se duerme unos minutos después de que se va el último jugador y se despierta cuando alguien entra. Cada cuenta puede tener un servidor gratis."
+        "answer": "Sí. El plan gratis tiene 4 GB de RAM, 10 GB de almacenamiento y protección DDoS, y no necesita tarjeta. Mientras hay jugadores conectados, un breve mensaje en el chat dice cada 15 minutos que el servidor está alojado en Mightycraft. Un plan de pago no tiene ese mensaje. El servidor se duerme unos minutos después de que se va el último jugador y se despierta cuando alguien entra. Cada cuenta puede tener un servidor gratis."
       },
       {
         "question": "¿Puedo cambiar de plan más adelante?",
