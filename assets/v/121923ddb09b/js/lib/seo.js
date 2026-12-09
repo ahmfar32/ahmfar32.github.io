@@ -86,7 +86,7 @@ return{
 
 const HUB_META={
 '/':{
-title:'Mightycraft:ServerHost',
+title:'Mightycraft: Free Minecraft Server Hosting',
 description:
 'Mightycraft gives you a free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel.',
 },
