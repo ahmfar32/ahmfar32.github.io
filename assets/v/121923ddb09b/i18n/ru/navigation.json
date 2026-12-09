@@ -30,7 +30,7 @@
     "joinMobile": "Войти",
     "dismiss": "Скрыть баннер"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Загрузка…",
     "backToHome": "Вернуться на главную"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Премиум-хостинг серверов Майнкрафт с отличной производительностью, надёжностью и поддержкой 24/7.",
     "allRightsReserved": "Все права защищены.",
-    "tradingName": "MCServerHost: торговое наименование Coritan LLC.",
+    "tradingName": "Mightycraft: торговое наименование Coritan LLC.",
     "languages": "Языки",
     "sections": {
       "services": "Услуги",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: хостинг серверов Майнкрафт, который просто работает",
+    "ogImageAlt": "Mightycraft: хостинг серверов Майнкрафт, который просто работает",
     "home": {
-      "title": "MCServerHost: бесплатный хостинг серверов Майнкрафт",
-      "description": "MCServerHost даёт бесплатный сервер Майнкрафт и платные тарифы от 2 до 64 ГБ с защитой от DDoS, мгновенной настройкой и полной панелью управления."
+      "title": "Mightycraft: бесплатный хостинг серверов Майнкрафт",
+      "description": "Mightycraft даёт бесплатный сервер Майнкрафт и платные тарифы от 2 до 64 ГБ с защитой от DDoS, мгновенной настройкой и полной панелью управления."
     },
     "products": {
       "title": "Тарифы хостинга серверов Майнкрафт",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "Статус системы",
-      "description": "Нагрузка, память и диск каждого узла MCServerHost в реальном времени, с разбивкой по локациям, а также все открытые инциденты."
+      "description": "Нагрузка, память и диск каждого узла Mightycraft в реальном времени, с разбивкой по локациям, а также все открытые инциденты."
     },
     "community": {
       "title": "Сообщество Майнкрафт: серверы и руководства",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Скачать плагин MCSH и инструменты",
-      "description": "Скачайте плагин MCSH и другие инструменты, которые помогают управлять сервером Minecraft на MCServerHost, следить за ним и расширять его."
+      "description": "Скачайте плагин MCSH и другие инструменты, которые помогают управлять сервером Minecraft на Mightycraft, следить за ним и расширять его."
     },
     "careers": {
       "title": "Вакансии в команде поддержки",
-      "description": "Присоединяйтесь к команде поддержки MCServerHost и помогайте владельцам серверов Minecraft. Гибкий график, удалённая работа и бесплатный хостинг сервера."
+      "description": "Присоединяйтесь к команде поддержки Mightycraft и помогайте владельцам серверов Minecraft. Гибкий график, удалённая работа и бесплатный хостинг сервера."
     },
     "email": {
       "title": "Почтовый хостинг и SMTP-релей",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Политика возвратов",
-      "description": "Когда MCServerHost возвращает платёж, как работает кредит при понижении тарифа и что происходит с приостановленной услугой."
+      "description": "Когда Mightycraft возвращает платёж, как работает кредит при понижении тарифа и что происходит с приостановленной услугой."
     },
     "contact": {
       "title": "Контакты",
-      "description": "Как связаться с MCServerHost и что за компания стоит за ним."
+      "description": "Как связаться с Mightycraft и что за компания стоит за ним."
     },
     "tos": {
       "title": "Условия использования",
-      "description": "Условия использования MCServerHost: аккаунты, хостинг, оплата, допустимое использование и доступность."
+      "description": "Условия использования Mightycraft: аккаунты, хостинг, оплата, допустимое использование и доступность."
     },
     "privacy": {
       "title": "Политика конфиденциальности",
-      "description": "Как MCServerHost собирает, использует и защищает данные аккаунта, оплаты и услуг."
+      "description": "Как Mightycraft собирает, использует и защищает данные аккаунта, оплаты и услуг."
     },
     "login": {
       "title": "Вход",
-      "description": "Войдите в MCServerHost."
+      "description": "Войдите в Mightycraft."
     },
     "signup": {
       "title": "Создать аккаунт",
-      "description": "Создайте аккаунт MCServerHost и запустите свой первый сервер."
+      "description": "Создайте аккаунт Mightycraft и запустите свой первый сервер."
     },
     "forgot-password": {
       "title": "Забыли пароль",
-      "description": "Сбросьте пароль MCServerHost."
+      "description": "Сбросьте пароль Mightycraft."
     },
     "reset-password": {
       "title": "Сброс пароля",
-      "description": "Выберите новый пароль MCServerHost."
+      "description": "Выберите новый пароль Mightycraft."
     },
     "verify-email": {
       "title": "Подтверждение почты",
-      "description": "Подтвердите свой адрес электронной почты MCServerHost."
+      "description": "Подтвердите свой адрес электронной почты Mightycraft."
     },
     "servers": {
       "title": "Серверы",
-      "description": "Ваши серверы MCServerHost."
+      "description": "Ваши серверы Mightycraft."
     },
     "account": {
       "title": "Личный кабинет",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Поддержка",
-      "description": "Тикеты поддержки MCServerHost."
+      "description": "Тикеты поддержки Mightycraft."
     },
     "support-tickets": {
       "title": "Тикеты | Поддержка",
-      "description": "Ваши тикеты поддержки MCServerHost."
+      "description": "Ваши тикеты поддержки Mightycraft."
     },
     "support-new": {
       "title": "Новый тикет | Поддержка",
-      "description": "Откройте тикет в поддержку MCServerHost."
+      "description": "Откройте тикет в поддержку Mightycraft."
     },
     "support-priority": {
       "title": "Приоритетная поддержка серверов Minecraft",
-      "description": "Добавьте приоритетную поддержку к аккаунту MCServerHost. Ваши тикеты идут в начало очереди, для каждого сервера Minecraft на аккаунте."
+      "description": "Добавьте приоритетную поддержку к аккаунту Mightycraft. Ваши тикеты идут в начало очереди, для каждого сервера Minecraft на аккаунте."
     },
     "not-found": {
       "title": "Страница не найдена",
-      "description": "Такой страницы MCServerHost не существует."
+      "description": "Такой страницы Mightycraft не существует."
     },
     "query": {
       "community": "Сообщество",

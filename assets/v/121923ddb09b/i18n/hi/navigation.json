@@ -30,7 +30,7 @@
     "joinMobile": "जुड़ें",
     "dismiss": "बैनर हटाएँ"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "लोड हो रहा है…",
     "backToHome": "होम पर वापस जाएँ"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "असाधारण प्रदर्शन, विश्वसनीयता और 24/7 सपोर्ट के साथ प्रीमियम Minecraft सर्वर होस्टिंग।",
     "allRightsReserved": "सर्वाधिकार सुरक्षित।",
-    "tradingName": "MCServerHost, Coritan LLC का व्यापारिक नाम है।",
+    "tradingName": "Mightycraft, Coritan LLC का व्यापारिक नाम है।",
     "languages": "भाषाएँ",
     "sections": {
       "services": "सेवाएँ",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: Minecraft सर्वर होस्टिंग जो बिना झंझट काम करती है",
+    "ogImageAlt": "Mightycraft: Minecraft सर्वर होस्टिंग जो बिना झंझट काम करती है",
     "home": {
-      "title": "MCServerHost: मुफ़्त Minecraft सर्वर होस्टिंग",
-      "description": "MCServerHost पर मुफ़्त Minecraft सर्वर पाएँ। DDoS सुरक्षा, तुरंत सेटअप, पूरा कंट्रोल पैनल और 2 GB से 64 GB तक के सशुल्क प्लान उपलब्ध हैं।"
+      "title": "Mightycraft: मुफ़्त Minecraft सर्वर होस्टिंग",
+      "description": "Mightycraft पर मुफ़्त Minecraft सर्वर पाएँ। DDoS सुरक्षा, तुरंत सेटअप, पूरा कंट्रोल पैनल और 2 GB से 64 GB तक के सशुल्क प्लान उपलब्ध हैं।"
     },
     "products": {
       "title": "Minecraft सर्वर होस्टिंग प्लान",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "सिस्टम स्थिति",
-      "description": "हर MCServerHost नोड का लाइव लोड, मेमोरी और डिस्क उपयोग लोकेशन के हिसाब से समूह में देखें, और अभी चालू किसी भी घटना की ताज़ा जानकारी पढ़ें।"
+      "description": "हर Mightycraft नोड का लाइव लोड, मेमोरी और डिस्क उपयोग लोकेशन के हिसाब से समूह में देखें, और अभी चालू किसी भी घटना की ताज़ा जानकारी पढ़ें।"
     },
     "community": {
       "title": "Minecraft समुदाय",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "डाउनलोड: MCSH प्लगइन और टूल",
-      "description": "MCSH प्लगइन और दूसरे टूल डाउनलोड करें, जो MCServerHost पर आपके Minecraft सर्वर को मैनेज करने, मॉनिटर करने और बढ़ाने में मदद करते हैं।"
+      "description": "MCSH प्लगइन और दूसरे टूल डाउनलोड करें, जो Mightycraft पर आपके Minecraft सर्वर को मैनेज करने, मॉनिटर करने और बढ़ाने में मदद करते हैं।"
     },
     "careers": {
       "title": "करियर: सपोर्ट टीम से जुड़ें",
-      "description": "MCServerHost की सपोर्ट टीम से जुड़ें और Minecraft सर्वर मालिकों की मदद करें। हम लचीले घंटे, रिमोट वर्क और मुफ़्त सर्वर होस्टिंग देते हैं।"
+      "description": "Mightycraft की सपोर्ट टीम से जुड़ें और Minecraft सर्वर मालिकों की मदद करें। हम लचीले घंटे, रिमोट वर्क और मुफ़्त सर्वर होस्टिंग देते हैं।"
     },
     "email": {
       "title": "ईमेल होस्टिंग और SMTP रिले",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "रिफ़ंड नीति",
-      "description": "MCServerHost कब भुगतान रिफ़ंड करता है, डाउनग्रेड क्रेडिट कैसे काम करता है, और निलंबित सेवा का क्या होता है।"
+      "description": "Mightycraft कब भुगतान रिफ़ंड करता है, डाउनग्रेड क्रेडिट कैसे काम करता है, और निलंबित सेवा का क्या होता है।"
     },
     "contact": {
       "title": "संपर्क",
-      "description": "MCServerHost से कैसे संपर्क करें, और इसके पीछे की कंपनी।"
+      "description": "Mightycraft से कैसे संपर्क करें, और इसके पीछे की कंपनी।"
     },
     "tos": {
       "title": "सेवा की शर्तें",
-      "description": "खातों, होस्टिंग, बिलिंग, स्वीकार्य उपयोग और उपलब्धता को कवर करने वाली MCServerHost सेवा की शर्तें।"
+      "description": "खातों, होस्टिंग, बिलिंग, स्वीकार्य उपयोग और उपलब्धता को कवर करने वाली Mightycraft सेवा की शर्तें।"
     },
     "privacy": {
       "title": "गोपनीयता नीति",
-      "description": "MCServerHost खाता, बिलिंग और सेवा डेटा कैसे एकत्र करता है, उपयोग करता है और सुरक्षित रखता है।"
+      "description": "Mightycraft खाता, बिलिंग और सेवा डेटा कैसे एकत्र करता है, उपयोग करता है और सुरक्षित रखता है।"
     },
     "login": {
       "title": "लॉग इन",
-      "description": "MCServerHost में साइन इन करें।"
+      "description": "Mightycraft में साइन इन करें।"
     },
     "signup": {
       "title": "खाता बनाएँ",
-      "description": "MCServerHost खाता बनाएँ और अपना पहला सर्वर तैनात करें।"
+      "description": "Mightycraft खाता बनाएँ और अपना पहला सर्वर तैनात करें।"
     },
     "forgot-password": {
       "title": "पासवर्ड भूल गए",
-      "description": "अपना MCServerHost पासवर्ड रीसेट करें।"
+      "description": "अपना Mightycraft पासवर्ड रीसेट करें।"
     },
     "reset-password": {
       "title": "पासवर्ड रीसेट करें",
-      "description": "नया MCServerHost पासवर्ड चुनें।"
+      "description": "नया Mightycraft पासवर्ड चुनें।"
     },
     "verify-email": {
       "title": "ईमेल सत्यापित करें",
-      "description": "अपना MCServerHost ईमेल पता पुष्टि करें।"
+      "description": "अपना Mightycraft ईमेल पता पुष्टि करें।"
     },
     "servers": {
       "title": "सर्वर",
-      "description": "आपके MCServerHost सर्वर।"
+      "description": "आपके Mightycraft सर्वर।"
     },
     "account": {
       "title": "क्लाइंट क्षेत्र",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "सहायता",
-      "description": "MCServerHost सहायता टिकट।"
+      "description": "Mightycraft सहायता टिकट।"
     },
     "support-tickets": {
       "title": "टिकट | सहायता",
-      "description": "आपके MCServerHost सहायता टिकट।"
+      "description": "आपके Mightycraft सहायता टिकट।"
     },
     "support-new": {
       "title": "नया टिकट | सहायता",
-      "description": "MCServerHost सहायता टिकट खोलें।"
+      "description": "Mightycraft सहायता टिकट खोलें।"
     },
     "support-priority": {
       "title": "Minecraft सर्वर के लिए प्राथमिकता सपोर्ट",
-      "description": "अपने MCServerHost खाते में प्राथमिकता सपोर्ट जोड़ें। आपके टिकट कतार में सबसे आगे रहते हैं, खाते के हर Minecraft सर्वर के लिए।"
+      "description": "अपने Mightycraft खाते में प्राथमिकता सपोर्ट जोड़ें। आपके टिकट कतार में सबसे आगे रहते हैं, खाते के हर Minecraft सर्वर के लिए।"
     },
     "not-found": {
       "title": "पेज नहीं मिला",
-      "description": "वह MCServerHost पेज मौजूद नहीं है।"
+      "description": "वह Mightycraft पेज मौजूद नहीं है।"
     },
     "query": {
       "community": "समुदाय",

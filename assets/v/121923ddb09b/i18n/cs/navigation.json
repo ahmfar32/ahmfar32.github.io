@@ -30,7 +30,7 @@
     "joinMobile": "Připojit",
     "dismiss": "Zavřít banner"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Načítání…",
     "backToHome": "Zpět domů"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Prémiový hosting Minecraft serverů s výjimečným výkonem, spolehlivostí a podporou 24/7.",
     "allRightsReserved": "Všechna práva vyhrazena.",
-    "tradingName": "MCServerHost je obchodní název společnosti Coritan LLC.",
+    "tradingName": "Mightycraft je obchodní název společnosti Coritan LLC.",
     "languages": "Jazyky",
     "sections": {
       "services": "Služby",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: hosting Minecraft serverů, který prostě funguje",
+    "ogImageAlt": "Mightycraft: hosting Minecraft serverů, který prostě funguje",
     "home": {
-      "title": "MCServerHost: hosting Minecraft serverů zdarma",
-      "description": "MCServerHost nabízí Minecraft server zdarma a placené tarify od 2 do 64 GB s ochranou proti DDoS, okamžitým nastavením a plnohodnotným ovládacím panelem."
+      "title": "Mightycraft: hosting Minecraft serverů zdarma",
+      "description": "Mightycraft nabízí Minecraft server zdarma a placené tarify od 2 do 64 GB s ochranou proti DDoS, okamžitým nastavením a plnohodnotným ovládacím panelem."
     },
     "products": {
       "title": "Tarify hostingu Minecraft serverů",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "Stav systému",
-      "description": "Sledujte aktuální zátěž, paměť a využití disku každého uzlu MCServerHost podle umístění a prohlédněte si aktuální incidenty."
+      "description": "Sledujte aktuální zátěž, paměť a využití disku každého uzlu Mightycraft podle umístění a prohlédněte si aktuální incidenty."
     },
     "community": {
       "title": "Minecraft komunita: servery a návody",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Ke stažení: plugin MCSH a nástroje",
-      "description": "Stáhněte si plugin MCSH a další nástroje, které vám pomohou spravovat, hlídat a rozšiřovat váš Minecraft server na MCServerHost."
+      "description": "Stáhněte si plugin MCSH a další nástroje, které vám pomohou spravovat, hlídat a rozšiřovat váš Minecraft server na Mightycraft."
     },
     "careers": {
       "title": "Kariéra v týmu podpory",
-      "description": "Přidejte se k týmu podpory MCServerHost a pomáhejte majitelům Minecraft serverů. Pružná pracovní doba, práce na dálku a hosting serveru zdarma."
+      "description": "Přidejte se k týmu podpory Mightycraft a pomáhejte majitelům Minecraft serverů. Pružná pracovní doba, práce na dálku a hosting serveru zdarma."
     },
     "email": {
       "title": "E-mailový hosting a SMTP relay",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Zásady vracení peněz",
-      "description": "Kdy MCServerHost vrací platbu, jak funguje kredit při přechodu na nižší tarif a co se stane s pozastavenou službou."
+      "description": "Kdy Mightycraft vrací platbu, jak funguje kredit při přechodu na nižší tarif a co se stane s pozastavenou službou."
     },
     "contact": {
       "title": "Kontakt",
-      "description": "Jak se spojit s MCServerHost a kdo je firma za ním."
+      "description": "Jak se spojit s Mightycraft a kdo je firma za ním."
     },
     "tos": {
       "title": "Podmínky služby",
-      "description": "Podmínky služby MCServerHost pokrývající účty, hosting, fakturaci, přijatelné použití a dostupnost."
+      "description": "Podmínky služby Mightycraft pokrývající účty, hosting, fakturaci, přijatelné použití a dostupnost."
     },
     "privacy": {
       "title": "Zásady ochrany osobních údajů",
-      "description": "Jak MCServerHost shromažďuje, používá a chrání údaje o účtu, fakturaci a službách."
+      "description": "Jak Mightycraft shromažďuje, používá a chrání údaje o účtu, fakturaci a službách."
     },
     "login": {
       "title": "Přihlásit se",
-      "description": "Přihlaste se do MCServerHost."
+      "description": "Přihlaste se do Mightycraft."
     },
     "signup": {
       "title": "Vytvořit účet",
-      "description": "Vytvořte si účet MCServerHost a spusťte svůj první server."
+      "description": "Vytvořte si účet Mightycraft a spusťte svůj první server."
     },
     "forgot-password": {
       "title": "Zapomenuté heslo",
-      "description": "Obnovte své heslo k MCServerHost."
+      "description": "Obnovte své heslo k Mightycraft."
     },
     "reset-password": {
       "title": "Obnovit heslo",
-      "description": "Zvolte nové heslo k MCServerHost."
+      "description": "Zvolte nové heslo k Mightycraft."
     },
     "verify-email": {
       "title": "Ověřit e-mail",
-      "description": "Potvrďte svou e-mailovou adresu u MCServerHost."
+      "description": "Potvrďte svou e-mailovou adresu u Mightycraft."
     },
     "servers": {
       "title": "Servery",
-      "description": "Vaše servery MCServerHost."
+      "description": "Vaše servery Mightycraft."
     },
     "account": {
       "title": "Klientská zóna",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Podpora",
-      "description": "Tikety podpory MCServerHost."
+      "description": "Tikety podpory Mightycraft."
     },
     "support-tickets": {
       "title": "Tikety | Podpora",
-      "description": "Vaše tikety podpory MCServerHost."
+      "description": "Vaše tikety podpory Mightycraft."
     },
     "support-new": {
       "title": "Nový tiket | Podpora",
-      "description": "Otevřete tiket podpory MCServerHost."
+      "description": "Otevřete tiket podpory Mightycraft."
     },
     "support-priority": {
       "title": "Prioritní podpora pro Minecraft servery",
-      "description": "Přidejte si prioritní podporu ke svému účtu MCServerHost. Vaše tikety jdou na začátek fronty, pro každý Minecraft server na účtu."
+      "description": "Přidejte si prioritní podporu ke svému účtu Mightycraft. Vaše tikety jdou na začátek fronty, pro každý Minecraft server na účtu."
     },
     "not-found": {
       "title": "Stránka nenalezena",
-      "description": "Tato stránka MCServerHost neexistuje."
+      "description": "Tato stránka Mightycraft neexistuje."
     },
     "query": {
       "community": "Komunita",

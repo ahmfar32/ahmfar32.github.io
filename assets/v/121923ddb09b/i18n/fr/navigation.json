@@ -30,7 +30,7 @@
     "joinMobile": "Rejoindre",
     "dismiss": "Fermer la bannière"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Chargement…",
     "backToHome": "Retour à l'accueil"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Hébergement premium de serveurs Minecraft avec des performances exceptionnelles, une fiabilité totale et un support 24/7.",
     "allRightsReserved": "Tous droits réservés.",
-    "tradingName": "MCServerHost est un nom commercial de Coritan LLC.",
+    "tradingName": "Mightycraft est un nom commercial de Coritan LLC.",
     "languages": "Langues",
     "sections": {
       "services": "Services",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost : hébergement de serveur Minecraft qui fonctionne tout simplement",
+    "ogImageAlt": "Mightycraft : hébergement de serveur Minecraft qui fonctionne tout simplement",
     "home": {
-      "title": "MCServerHost : hébergement de serveur Minecraft gratuit",
-      "description": "MCServerHost offre un serveur Minecraft gratuit et des offres de 2 à 64 Go, avec protection DDoS, mise en route immédiate et panneau de contrôle complet."
+      "title": "Mightycraft : hébergement de serveur Minecraft gratuit",
+      "description": "Mightycraft offre un serveur Minecraft gratuit et des offres de 2 à 64 Go, avec protection DDoS, mise en route immédiate et panneau de contrôle complet."
     },
     "products": {
       "title": "Hébergement de serveur Minecraft : offres",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "État du système",
-      "description": "Consultez en direct la charge, la mémoire et l'usage disque de chaque nœud MCServerHost, par emplacement, et lisez les incidents en cours."
+      "description": "Consultez en direct la charge, la mémoire et l'usage disque de chaque nœud Mightycraft, par emplacement, et lisez les incidents en cours."
     },
     "community": {
       "title": "Communauté Minecraft",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Télécharger le plugin MCSH pour Minecraft",
-      "description": "Téléchargez le plugin MCSH et d'autres outils pour gérer, surveiller et étendre votre serveur Minecraft hébergé chez MCServerHost."
+      "description": "Téléchargez le plugin MCSH et d'autres outils pour gérer, surveiller et étendre votre serveur Minecraft hébergé chez Mightycraft."
     },
     "careers": {
       "title": "Recrutement : rejoignez l'équipe support",
-      "description": "Rejoignez l'équipe support de MCServerHost et aidez les propriétaires de serveurs Minecraft. Horaires flexibles, télétravail et serveur gratuit."
+      "description": "Rejoignez l'équipe support de Mightycraft et aidez les propriétaires de serveurs Minecraft. Horaires flexibles, télétravail et serveur gratuit."
     },
     "email": {
       "title": "Hébergement e-mail et relais SMTP",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Politique de remboursement",
-      "description": "Quand MCServerHost rembourse un paiement, comment fonctionne le crédit de rétrogradation et ce qu'il advient d'un service suspendu."
+      "description": "Quand Mightycraft rembourse un paiement, comment fonctionne le crédit de rétrogradation et ce qu'il advient d'un service suspendu."
     },
     "contact": {
       "title": "Contact",
-      "description": "Comment joindre MCServerHost, et l'entreprise derrière."
+      "description": "Comment joindre Mightycraft, et l'entreprise derrière."
     },
     "tos": {
       "title": "Conditions d'utilisation",
-      "description": "Les conditions d'utilisation de MCServerHost, couvrant les comptes, l'hébergement, la facturation, l'usage acceptable et la disponibilité."
+      "description": "Les conditions d'utilisation de Mightycraft, couvrant les comptes, l'hébergement, la facturation, l'usage acceptable et la disponibilité."
     },
     "privacy": {
       "title": "Politique de confidentialité",
-      "description": "Comment MCServerHost collecte, utilise et protège les données de compte, de facturation et de service."
+      "description": "Comment Mightycraft collecte, utilise et protège les données de compte, de facturation et de service."
     },
     "login": {
       "title": "Se connecter",
-      "description": "Connectez-vous à MCServerHost."
+      "description": "Connectez-vous à Mightycraft."
     },
     "signup": {
       "title": "Créer un compte",
-      "description": "Créez un compte MCServerHost et déployez votre premier serveur."
+      "description": "Créez un compte Mightycraft et déployez votre premier serveur."
     },
     "forgot-password": {
       "title": "Mot de passe oublié",
-      "description": "Réinitialisez votre mot de passe MCServerHost."
+      "description": "Réinitialisez votre mot de passe Mightycraft."
     },
     "reset-password": {
       "title": "Réinitialiser le mot de passe",
-      "description": "Choisissez un nouveau mot de passe MCServerHost."
+      "description": "Choisissez un nouveau mot de passe Mightycraft."
     },
     "verify-email": {
       "title": "Vérifier l'e-mail",
-      "description": "Confirmez votre adresse e-mail MCServerHost."
+      "description": "Confirmez votre adresse e-mail Mightycraft."
     },
     "servers": {
       "title": "Serveurs",
-      "description": "Vos serveurs MCServerHost."
+      "description": "Vos serveurs Mightycraft."
     },
     "account": {
       "title": "Espace client",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Support",
-      "description": "Tickets de support MCServerHost."
+      "description": "Tickets de support Mightycraft."
     },
     "support-tickets": {
       "title": "Tickets | Support",
-      "description": "Vos tickets de support MCServerHost."
+      "description": "Vos tickets de support Mightycraft."
     },
     "support-new": {
       "title": "Nouveau ticket | Support",
-      "description": "Ouvrez un ticket de support MCServerHost."
+      "description": "Ouvrez un ticket de support Mightycraft."
     },
     "support-priority": {
       "title": "Support prioritaire pour serveurs Minecraft",
-      "description": "Ajoutez le support prioritaire à votre compte MCServerHost. Vos tickets passent en tête de file, pour chaque serveur Minecraft du compte."
+      "description": "Ajoutez le support prioritaire à votre compte Mightycraft. Vos tickets passent en tête de file, pour chaque serveur Minecraft du compte."
     },
     "not-found": {
       "title": "Page introuvable",
-      "description": "Cette page MCServerHost n'existe pas."
+      "description": "Cette page Mightycraft n'existe pas."
     },
     "query": {
       "community": "Communauté",

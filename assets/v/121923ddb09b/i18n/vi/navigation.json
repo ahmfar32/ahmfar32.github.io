@@ -30,7 +30,7 @@
     "joinMobile": "Tham gia",
     "dismiss": "Ẩn biểu ngữ"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Đang tải…",
     "backToHome": "Quay lại trang chủ"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Dịch vụ máy chủ Minecraft cao cấp với hiệu năng vượt trội, độ tin cậy cao và hỗ trợ 24/7.",
     "allRightsReserved": "Bảo lưu mọi quyền.",
-    "tradingName": "MCServerHost là tên thương mại của Coritan LLC.",
+    "tradingName": "Mightycraft là tên thương mại của Coritan LLC.",
     "languages": "Ngôn ngữ",
     "sections": {
       "services": "Dịch vụ",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: dịch vụ máy chủ Minecraft chạy ổn định, không rắc rối",
+    "ogImageAlt": "Mightycraft: dịch vụ máy chủ Minecraft chạy ổn định, không rắc rối",
     "home": {
       "title": "Hosting máy chủ Minecraft miễn phí",
-      "description": "MCServerHost cung cấp máy chủ Minecraft miễn phí và gói trả phí từ 2 GB đến 64 GB, có chống DDoS, thiết lập tức thì và bảng điều khiển đầy đủ."
+      "description": "Mightycraft cung cấp máy chủ Minecraft miễn phí và gói trả phí từ 2 GB đến 64 GB, có chống DDoS, thiết lập tức thì và bảng điều khiển đầy đủ."
     },
     "products": {
       "title": "Thuê máy chủ Minecraft: gói hosting",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "Trạng thái hệ thống",
-      "description": "Xem tải, bộ nhớ và ổ đĩa đang dùng của mọi node MCServerHost theo thời gian thực, nhóm theo vị trí, và đọc mọi sự cố đang diễn ra."
+      "description": "Xem tải, bộ nhớ và ổ đĩa đang dùng của mọi node Mightycraft theo thời gian thực, nhóm theo vị trí, và đọc mọi sự cố đang diễn ra."
     },
     "community": {
       "title": "Cộng đồng Minecraft",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Tải xuống",
-      "description": "Tải xuống plugin MCSH và các công cụ khác giúp bạn quản lý, theo dõi và mở rộng máy chủ Minecraft của mình trên MCServerHost."
+      "description": "Tải xuống plugin MCSH và các công cụ khác giúp bạn quản lý, theo dõi và mở rộng máy chủ Minecraft của mình trên Mightycraft."
     },
     "careers": {
       "title": "Tuyển dụng",
-      "description": "Gia nhập đội ngũ hỗ trợ MCServerHost và giúp đỡ chủ máy chủ Minecraft. Chúng tôi có giờ làm linh hoạt, làm việc từ xa và hosting máy chủ miễn phí."
+      "description": "Gia nhập đội ngũ hỗ trợ Mightycraft và giúp đỡ chủ máy chủ Minecraft. Chúng tôi có giờ làm linh hoạt, làm việc từ xa và hosting máy chủ miễn phí."
     },
     "email": {
       "title": "Hosting email và SMTP relay",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Chính sách hoàn tiền",
-      "description": "Khi nào MCServerHost hoàn tiền một khoản thanh toán, tín dụng hạ cấp hoạt động ra sao, và điều gì xảy ra với dịch vụ bị tạm ngưng."
+      "description": "Khi nào Mightycraft hoàn tiền một khoản thanh toán, tín dụng hạ cấp hoạt động ra sao, và điều gì xảy ra với dịch vụ bị tạm ngưng."
     },
     "contact": {
       "title": "Liên hệ",
-      "description": "Cách liên hệ với MCServerHost, và công ty đứng sau dịch vụ này."
+      "description": "Cách liên hệ với Mightycraft, và công ty đứng sau dịch vụ này."
     },
     "tos": {
       "title": "Điều khoản dịch vụ",
-      "description": "Điều khoản dịch vụ của MCServerHost, gồm tài khoản, hosting, thanh toán, việc sử dụng được phép và tính sẵn sàng của dịch vụ."
+      "description": "Điều khoản dịch vụ của Mightycraft, gồm tài khoản, hosting, thanh toán, việc sử dụng được phép và tính sẵn sàng của dịch vụ."
     },
     "privacy": {
       "title": "Chính sách quyền riêng tư",
-      "description": "Cách MCServerHost thu thập, sử dụng và bảo vệ dữ liệu tài khoản, thanh toán và dịch vụ."
+      "description": "Cách Mightycraft thu thập, sử dụng và bảo vệ dữ liệu tài khoản, thanh toán và dịch vụ."
     },
     "login": {
       "title": "Đăng nhập",
-      "description": "Đăng nhập vào MCServerHost."
+      "description": "Đăng nhập vào Mightycraft."
     },
     "signup": {
       "title": "Tạo tài khoản",
-      "description": "Tạo tài khoản MCServerHost và khởi chạy máy chủ đầu tiên của bạn."
+      "description": "Tạo tài khoản Mightycraft và khởi chạy máy chủ đầu tiên của bạn."
     },
     "forgot-password": {
       "title": "Quên mật khẩu",
-      "description": "Đặt lại mật khẩu MCServerHost của bạn."
+      "description": "Đặt lại mật khẩu Mightycraft của bạn."
     },
     "reset-password": {
       "title": "Đặt lại mật khẩu",
-      "description": "Chọn mật khẩu MCServerHost mới."
+      "description": "Chọn mật khẩu Mightycraft mới."
     },
     "verify-email": {
       "title": "Xác minh email",
-      "description": "Xác nhận địa chỉ email MCServerHost của bạn."
+      "description": "Xác nhận địa chỉ email Mightycraft của bạn."
     },
     "servers": {
       "title": "Máy chủ",
-      "description": "Máy chủ MCServerHost của bạn."
+      "description": "Máy chủ Mightycraft của bạn."
     },
     "account": {
       "title": "Khu vực khách hàng",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Hỗ trợ",
-      "description": "Phiếu hỗ trợ MCServerHost."
+      "description": "Phiếu hỗ trợ Mightycraft."
     },
     "support-tickets": {
       "title": "Phiếu hỗ trợ | Hỗ trợ",
-      "description": "Phiếu hỗ trợ MCServerHost của bạn."
+      "description": "Phiếu hỗ trợ Mightycraft của bạn."
     },
     "support-new": {
       "title": "Phiếu hỗ trợ mới | Hỗ trợ",
-      "description": "Mở phiếu hỗ trợ MCServerHost."
+      "description": "Mở phiếu hỗ trợ Mightycraft."
     },
     "support-priority": {
       "title": "Hỗ trợ ưu tiên cho máy chủ Minecraft",
-      "description": "Thêm hỗ trợ ưu tiên vào tài khoản MCServerHost của bạn. Phiếu hỗ trợ của bạn được xếp lên đầu hàng đợi, cho mọi máy chủ Minecraft trong tài khoản."
+      "description": "Thêm hỗ trợ ưu tiên vào tài khoản Mightycraft của bạn. Phiếu hỗ trợ của bạn được xếp lên đầu hàng đợi, cho mọi máy chủ Minecraft trong tài khoản."
     },
     "not-found": {
       "title": "Không tìm thấy trang",
-      "description": "Trang MCServerHost này không tồn tại."
+      "description": "Trang Mightycraft này không tồn tại."
     },
     "query": {
       "community": "Cộng đồng",

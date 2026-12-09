@@ -30,7 +30,7 @@
     "joinMobile": "Deelnemen",
     "dismiss": "Banner sluiten"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Laden…",
     "backToHome": "Terug naar home"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Premium Minecraft-serverhosting met uitzonderlijke prestaties, betrouwbaarheid en 24/7 ondersteuning.",
     "allRightsReserved": "Alle rechten voorbehouden.",
-    "tradingName": "MCServerHost is een handelsnaam van Coritan LLC.",
+    "tradingName": "Mightycraft is een handelsnaam van Coritan LLC.",
     "languages": "Talen",
     "sections": {
       "services": "Diensten",
@@ -122,9 +122,9 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: Minecraft-serverhosting die gewoon werkt",
+    "ogImageAlt": "Mightycraft: Minecraft-serverhosting die gewoon werkt",
     "home": {
-      "title": "Minecraft-serverhosting & gratis server | MCServerHost",
+      "title": "Minecraft-serverhosting & gratis server | Mightycraft",
       "description": "Huur een Minecraft-server of start gratis, met pakketten van 2 tot 64 GB, DDoS-bescherming, directe installatie en een volledig controlepaneel."
     },
     "products": {
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "Systeemstatus en serverbelasting",
-      "description": "Bekijk live de belasting, het geheugen en het schijfgebruik van elke MCServerHost-node, per locatie gegroepeerd, en lees elke open storingsmelding."
+      "description": "Bekijk live de belasting, het geheugen en het schijfgebruik van elke Mightycraft-node, per locatie gegroepeerd, en lees elke open storingsmelding."
     },
     "community": {
       "title": "Minecraft-community: servers en handleidingen",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Downloads: MCSH-plugin voor Minecraft",
-      "description": "Download de MCSH-plugin en andere tools waarmee je jouw Minecraft-server op MCServerHost kunt beheren, controleren en uitbreiden."
+      "description": "Download de MCSH-plugin en andere tools waarmee je jouw Minecraft-server op Mightycraft kunt beheren, controleren en uitbreiden."
     },
     "careers": {
       "title": "Vacatures bij het supportteam",
-      "description": "Kom bij het MCServerHost-supportteam en help eigenaren van Minecraft-servers. We bieden flexibele uren, werken op afstand en gratis serverhosting."
+      "description": "Kom bij het Mightycraft-supportteam en help eigenaren van Minecraft-servers. We bieden flexibele uren, werken op afstand en gratis serverhosting."
     },
     "email": {
       "title": "E-mailhosting en SMTP-relay",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Terugbetalingsbeleid",
-      "description": "Wanneer MCServerHost een betaling terugbetaalt, hoe downgradetegoed werkt en wat er met een opgeschorte dienst gebeurt."
+      "description": "Wanneer Mightycraft een betaling terugbetaalt, hoe downgradetegoed werkt en wat er met een opgeschorte dienst gebeurt."
     },
     "contact": {
       "title": "Contact",
-      "description": "Hoe je MCServerHost bereikt, en het bedrijf erachter."
+      "description": "Hoe je Mightycraft bereikt, en het bedrijf erachter."
     },
     "tos": {
       "title": "Servicevoorwaarden",
-      "description": "De servicevoorwaarden van MCServerHost over accounts, hosting, facturering, acceptabel gebruik en beschikbaarheid."
+      "description": "De servicevoorwaarden van Mightycraft over accounts, hosting, facturering, acceptabel gebruik en beschikbaarheid."
     },
     "privacy": {
       "title": "Privacybeleid",
-      "description": "Hoe MCServerHost account-, facturerings- en dienstgegevens verzamelt, gebruikt en beschermt."
+      "description": "Hoe Mightycraft account-, facturerings- en dienstgegevens verzamelt, gebruikt en beschermt."
     },
     "login": {
       "title": "Inloggen",
-      "description": "Log in bij MCServerHost."
+      "description": "Log in bij Mightycraft."
     },
     "signup": {
       "title": "Account aanmaken",
-      "description": "Maak een MCServerHost-account aan en zet je eerste server op."
+      "description": "Maak een Mightycraft-account aan en zet je eerste server op."
     },
     "forgot-password": {
       "title": "Wachtwoord vergeten",
-      "description": "Stel je MCServerHost-wachtwoord opnieuw in."
+      "description": "Stel je Mightycraft-wachtwoord opnieuw in."
     },
     "reset-password": {
       "title": "Wachtwoord opnieuw instellen",
-      "description": "Kies een nieuw MCServerHost-wachtwoord."
+      "description": "Kies een nieuw Mightycraft-wachtwoord."
     },
     "verify-email": {
       "title": "E-mail verifiëren",
-      "description": "Bevestig je MCServerHost-e-mailadres."
+      "description": "Bevestig je Mightycraft-e-mailadres."
     },
     "servers": {
       "title": "Servers",
-      "description": "Je MCServerHost-servers."
+      "description": "Je Mightycraft-servers."
     },
     "account": {
       "title": "Klantenomgeving",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Ondersteuning",
-      "description": "MCServerHost-ondersteuningstickets."
+      "description": "Mightycraft-ondersteuningstickets."
     },
     "support-tickets": {
       "title": "Tickets | Ondersteuning",
-      "description": "Je MCServerHost-ondersteuningstickets."
+      "description": "Je Mightycraft-ondersteuningstickets."
     },
     "support-new": {
       "title": "Nieuw ticket | Ondersteuning",
-      "description": "Open een MCServerHost-ondersteuningsticket."
+      "description": "Open een Mightycraft-ondersteuningsticket."
     },
     "support-priority": {
       "title": "Prioriteitsondersteuning Minecraft-servers",
-      "description": "Voeg prioriteitsondersteuning toe aan je MCServerHost-account. Je tickets gaan vooraan in de rij, voor elke Minecraft-server op het account."
+      "description": "Voeg prioriteitsondersteuning toe aan je Mightycraft-account. Je tickets gaan vooraan in de rij, voor elke Minecraft-server op het account."
     },
     "not-found": {
       "title": "Pagina niet gevonden",
-      "description": "Die MCServerHost-pagina bestaat niet."
+      "description": "Die Mightycraft-pagina bestaat niet."
     },
     "query": {
       "community": "Community",

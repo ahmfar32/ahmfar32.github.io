@@ -30,7 +30,7 @@
     "joinMobile": "Katılın",
     "dismiss": "Başlığı kapat"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Yükleniyor…",
     "backToHome": "Ana sayfaya dön"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Üstün performans, güvenilirlik ve 7/24 destek sunan premium Minecraft sunucu barındırma hizmeti.",
     "allRightsReserved": "Tüm hakları saklıdır.",
-    "tradingName": "MCServerHost, Coritan LLC'nin ticari adıdır.",
+    "tradingName": "Mightycraft, Coritan LLC'nin ticari adıdır.",
     "languages": "Diller",
     "sections": {
       "services": "Hizmetler",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: Sorunsuz çalışan Minecraft sunucu kiralama",
+    "ogImageAlt": "Mightycraft: Sorunsuz çalışan Minecraft sunucu kiralama",
     "home": {
-      "title": "MCServerHost: Minecraft Sunucu Kiralama ve Ücretsiz Sunucu",
-      "description": "MCServerHost ile ücretsiz bir Minecraft sunucusu kurun. DDoS koruması, anında kurulum, tam kontrol paneli ve 2 GB'tan 64 GB'a ücretli planlar."
+      "title": "Mightycraft: Minecraft Sunucu Kiralama ve Ücretsiz Sunucu",
+      "description": "Mightycraft ile ücretsiz bir Minecraft sunucusu kurun. DDoS koruması, anında kurulum, tam kontrol paneli ve 2 GB'tan 64 GB'a ücretli planlar."
     },
     "products": {
       "title": "Minecraft Sunucu Kiralama Planları",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "Sistem Durumu",
-      "description": "Her MCServerHost düğümünün canlı yük, bellek ve disk kullanımını konuma göre gruplanmış olarak görün ve devam eden kesintileri takip edin."
+      "description": "Her Mightycraft düğümünün canlı yük, bellek ve disk kullanımını konuma göre gruplanmış olarak görün ve devam eden kesintileri takip edin."
     },
     "community": {
       "title": "Minecraft Topluluğu",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "İndirmeler: MCSH Eklentisi ve Araçlar",
-      "description": "MCServerHost üzerindeki Minecraft sunucunuzu yönetmenize, izlemenize ve genişletmenize yardımcı olan MCSH eklentisini ve diğer araçları indirin."
+      "description": "Mightycraft üzerindeki Minecraft sunucunuzu yönetmenize, izlemenize ve genişletmenize yardımcı olan MCSH eklentisini ve diğer araçları indirin."
     },
     "careers": {
       "title": "Kariyer: Destek Ekibine Katılın",
-      "description": "MCServerHost destek ekibine katılın ve Minecraft sunucu sahiplerine yardım edin. Esnek saatler, uzaktan çalışma ve ücretsiz sunucu barındırma sunuyoruz."
+      "description": "Mightycraft destek ekibine katılın ve Minecraft sunucu sahiplerine yardım edin. Esnek saatler, uzaktan çalışma ve ücretsiz sunucu barındırma sunuyoruz."
     },
     "email": {
       "title": "E-posta barındırma ve SMTP relay",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "İade Politikası",
-      "description": "MCServerHost'un bir ödemeyi ne zaman iade ettiği, düşürme kredisinin nasıl çalıştığı ve askıya alınan bir hizmete ne olduğu."
+      "description": "Mightycraft'un bir ödemeyi ne zaman iade ettiği, düşürme kredisinin nasıl çalıştığı ve askıya alınan bir hizmete ne olduğu."
     },
     "contact": {
       "title": "İletişim",
-      "description": "MCServerHost'a nasıl ulaşılır ve arkasındaki şirket."
+      "description": "Mightycraft'a nasıl ulaşılır ve arkasındaki şirket."
     },
     "tos": {
       "title": "Hizmet Şartları",
-      "description": "Hesaplar, barındırma, faturalandırma, kabul edilebilir kullanım ve erişilebilirliği kapsayan MCServerHost hizmet şartları."
+      "description": "Hesaplar, barındırma, faturalandırma, kabul edilebilir kullanım ve erişilebilirliği kapsayan Mightycraft hizmet şartları."
     },
     "privacy": {
       "title": "Gizlilik Politikası",
-      "description": "MCServerHost'un hesap, faturalandırma ve hizmet verilerini nasıl topladığı, kullandığı ve koruduğu."
+      "description": "Mightycraft'un hesap, faturalandırma ve hizmet verilerini nasıl topladığı, kullandığı ve koruduğu."
     },
     "login": {
       "title": "Giriş yap",
-      "description": "MCServerHost'a giriş yapın."
+      "description": "Mightycraft'a giriş yapın."
     },
     "signup": {
       "title": "Hesap oluştur",
-      "description": "Bir MCServerHost hesabı oluşturun ve ilk sunucunuzu kurun."
+      "description": "Bir Mightycraft hesabı oluşturun ve ilk sunucunuzu kurun."
     },
     "forgot-password": {
       "title": "Şifremi unuttum",
-      "description": "MCServerHost şifrenizi sıfırlayın."
+      "description": "Mightycraft şifrenizi sıfırlayın."
     },
     "reset-password": {
       "title": "Şifreyi sıfırla",
-      "description": "Yeni bir MCServerHost şifresi seçin."
+      "description": "Yeni bir Mightycraft şifresi seçin."
     },
     "verify-email": {
       "title": "E-postayı doğrula",
-      "description": "MCServerHost e-posta adresinizi onaylayın."
+      "description": "Mightycraft e-posta adresinizi onaylayın."
     },
     "servers": {
       "title": "Sunucular",
-      "description": "MCServerHost sunucularınız."
+      "description": "Mightycraft sunucularınız."
     },
     "account": {
       "title": "Müşteri Alanı",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Destek",
-      "description": "MCServerHost destek biletleri."
+      "description": "Mightycraft destek biletleri."
     },
     "support-tickets": {
       "title": "Biletler | Destek",
-      "description": "MCServerHost destek biletleriniz."
+      "description": "Mightycraft destek biletleriniz."
     },
     "support-new": {
       "title": "Yeni bilet | Destek",
-      "description": "Bir MCServerHost destek bileti açın."
+      "description": "Bir Mightycraft destek bileti açın."
     },
     "support-priority": {
       "title": "Minecraft sunucuları için öncelikli destek",
-      "description": "MCServerHost hesabınıza öncelikli destek ekleyin. Biletleriniz sıranın önüne geçer, hesaptaki her Minecraft sunucusu için."
+      "description": "Mightycraft hesabınıza öncelikli destek ekleyin. Biletleriniz sıranın önüne geçer, hesaptaki her Minecraft sunucusu için."
     },
     "not-found": {
       "title": "Sayfa bulunamadı",
-      "description": "Böyle bir MCServerHost sayfası yok."
+      "description": "Böyle bir Mightycraft sayfası yok."
     },
     "query": {
       "community": "Topluluk",

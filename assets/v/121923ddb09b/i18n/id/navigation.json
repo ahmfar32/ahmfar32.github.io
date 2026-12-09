@@ -30,7 +30,7 @@
     "joinMobile": "Bergabung",
     "dismiss": "Tutup banner"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Memuat…",
     "backToHome": "Kembali ke beranda"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Hosting server Minecraft premium dengan performa luar biasa, keandalan, dan dukungan 24/7.",
     "allRightsReserved": "Hak cipta dilindungi undang-undang.",
-    "tradingName": "MCServerHost adalah nama dagang Coritan LLC.",
+    "tradingName": "Mightycraft adalah nama dagang Coritan LLC.",
     "languages": "Bahasa",
     "sections": {
       "services": "Layanan",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: hosting server Minecraft yang langsung berfungsi",
+    "ogImageAlt": "Mightycraft: hosting server Minecraft yang langsung berfungsi",
     "home": {
-      "title": "Hosting server Minecraft gratis | MCServerHost",
-      "description": "MCServerHost menyediakan server Minecraft gratis dan paket berbayar 2 sampai 64 GB, dengan perlindungan DDoS, penyiapan instan, dan panel kontrol lengkap."
+      "title": "Hosting server Minecraft gratis | Mightycraft",
+      "description": "Mightycraft menyediakan server Minecraft gratis dan paket berbayar 2 sampai 64 GB, dengan perlindungan DDoS, penyiapan instan, dan panel kontrol lengkap."
     },
     "products": {
       "title": "Paket hosting server Minecraft",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "Status sistem",
-      "description": "Pantau beban, memori, dan penggunaan disk setiap node MCServerHost secara langsung, dikelompokkan per lokasi, dan baca insiden yang sedang terbuka."
+      "description": "Pantau beban, memori, dan penggunaan disk setiap node Mightycraft secara langsung, dikelompokkan per lokasi, dan baca insiden yang sedang terbuka."
     },
     "community": {
       "title": "Komunitas Minecraft",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Unduhan",
-      "description": "Unduh plugin MCSH dan alat lain yang membantu Anda mengelola, memantau, dan memperluas server Minecraft Anda di MCServerHost."
+      "description": "Unduh plugin MCSH dan alat lain yang membantu Anda mengelola, memantau, dan memperluas server Minecraft Anda di Mightycraft."
     },
     "careers": {
       "title": "Karier",
-      "description": "Bergabunglah dengan tim dukungan MCServerHost dan bantu pemilik server Minecraft. Kami menawarkan jam fleksibel, kerja jarak jauh, dan hosting gratis."
+      "description": "Bergabunglah dengan tim dukungan Mightycraft dan bantu pemilik server Minecraft. Kami menawarkan jam fleksibel, kerja jarak jauh, dan hosting gratis."
     },
     "email": {
       "title": "Hosting email dan relai SMTP",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Kebijakan Pengembalian Dana",
-      "description": "Kapan MCServerHost mengembalikan dana pembayaran, cara kerja kredit downgrade, dan apa yang terjadi pada layanan yang ditangguhkan."
+      "description": "Kapan Mightycraft mengembalikan dana pembayaran, cara kerja kredit downgrade, dan apa yang terjadi pada layanan yang ditangguhkan."
     },
     "contact": {
       "title": "Kontak",
-      "description": "Cara menghubungi MCServerHost, dan perusahaan di baliknya."
+      "description": "Cara menghubungi Mightycraft, dan perusahaan di baliknya."
     },
     "tos": {
       "title": "Ketentuan Layanan",
-      "description": "Ketentuan layanan MCServerHost, mencakup akun, hosting, penagihan, penggunaan yang dapat diterima, dan ketersediaan."
+      "description": "Ketentuan layanan Mightycraft, mencakup akun, hosting, penagihan, penggunaan yang dapat diterima, dan ketersediaan."
     },
     "privacy": {
       "title": "Kebijakan Privasi",
-      "description": "Cara MCServerHost mengumpulkan, menggunakan, dan melindungi data akun, penagihan, dan layanan."
+      "description": "Cara Mightycraft mengumpulkan, menggunakan, dan melindungi data akun, penagihan, dan layanan."
     },
     "login": {
       "title": "Masuk",
-      "description": "Masuk ke MCServerHost."
+      "description": "Masuk ke Mightycraft."
     },
     "signup": {
       "title": "Buat akun",
-      "description": "Buat akun MCServerHost dan jalankan server pertama Anda."
+      "description": "Buat akun Mightycraft dan jalankan server pertama Anda."
     },
     "forgot-password": {
       "title": "Lupa kata sandi",
-      "description": "Atur ulang kata sandi MCServerHost Anda."
+      "description": "Atur ulang kata sandi Mightycraft Anda."
     },
     "reset-password": {
       "title": "Atur ulang kata sandi",
-      "description": "Pilih kata sandi MCServerHost yang baru."
+      "description": "Pilih kata sandi Mightycraft yang baru."
     },
     "verify-email": {
       "title": "Verifikasi email",
-      "description": "Konfirmasi alamat email MCServerHost Anda."
+      "description": "Konfirmasi alamat email Mightycraft Anda."
     },
     "servers": {
       "title": "Server",
-      "description": "Server MCServerHost Anda."
+      "description": "Server Mightycraft Anda."
     },
     "account": {
       "title": "Area klien",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Dukungan",
-      "description": "Tiket dukungan MCServerHost."
+      "description": "Tiket dukungan Mightycraft."
     },
     "support-tickets": {
       "title": "Tiket | Dukungan",
-      "description": "Tiket dukungan MCServerHost Anda."
+      "description": "Tiket dukungan Mightycraft Anda."
     },
     "support-new": {
       "title": "Tiket baru | Dukungan",
-      "description": "Buka tiket dukungan MCServerHost."
+      "description": "Buka tiket dukungan Mightycraft."
     },
     "support-priority": {
       "title": "Dukungan prioritas untuk server Minecraft",
-      "description": "Tambahkan dukungan prioritas ke akun MCServerHost Anda. Tiket Anda masuk ke urutan terdepan, untuk setiap server Minecraft di akun tersebut."
+      "description": "Tambahkan dukungan prioritas ke akun Mightycraft Anda. Tiket Anda masuk ke urutan terdepan, untuk setiap server Minecraft di akun tersebut."
     },
     "not-found": {
       "title": "Halaman tidak ditemukan",
-      "description": "Halaman MCServerHost itu tidak ada."
+      "description": "Halaman Mightycraft itu tidak ada."
     },
     "query": {
       "community": "Komunitas",

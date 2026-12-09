@@ -30,7 +30,7 @@
     "joinMobile": "انضمام",
     "dismiss": "إخفاء الشريط"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "جاري التحميل…",
     "backToHome": "العودة إلى الرئيسية"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "استضافة سيرفرات ماين كرافت متميزة بأداء استثنائي وموثوقية ودعم 24/7.",
     "allRightsReserved": "جميع الحقوق محفوظة.",
-    "tradingName": "MCServerHost اسم تجاري لشركة Coritan LLC.",
+    "tradingName": "Mightycraft اسم تجاري لشركة Coritan LLC.",
     "languages": "اللغات",
     "sections": {
       "services": "الخدمات",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: استضافة سيرفرات ماين كرافت تعمل كما يجب",
+    "ogImageAlt": "Mightycraft: استضافة سيرفرات ماين كرافت تعمل كما يجب",
     "home": {
-      "title": "MCServerHost: استضافة سيرفرات ماين كرافت مجانية",
-      "description": "احصل على سيرفر ماين كرافت مجاني من MCServerHost، أو اختر باقة مدفوعة من 2 إلى 64 GB مع حماية من هجمات DDoS وإعداد فوري ولوحة تحكم كاملة."
+      "title": "Mightycraft: استضافة سيرفرات ماين كرافت مجانية",
+      "description": "احصل على سيرفر ماين كرافت مجاني من Mightycraft، أو اختر باقة مدفوعة من 2 إلى 64 GB مع حماية من هجمات DDoS وإعداد فوري ولوحة تحكم كاملة."
     },
     "products": {
       "title": "باقات استضافة سيرفرات ماين كرافت",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "حالة النظام",
-      "description": "اطلع مباشرة على حمل كل عقدة في MCServerHost واستخدامها للذاكرة والقرص، مرتبة حسب الموقع، واقرأ تفاصيل أي حادثة مفتوحة حاليا."
+      "description": "اطلع مباشرة على حمل كل عقدة في Mightycraft واستخدامها للذاكرة والقرص، مرتبة حسب الموقع، واقرأ تفاصيل أي حادثة مفتوحة حاليا."
     },
     "community": {
       "title": "مجتمع ماين كرافت: سيرفرات وأدلة",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "تنزيل plugin MCSH وأدوات الإدارة",
-      "description": "قم بتنزيل plugin MCSH وغيره من الأدوات التي تساعدك على إدارة سيرفر ماين كرافت على MCServerHost ومراقبته وتوسيع إمكانياته."
+      "description": "قم بتنزيل plugin MCSH وغيره من الأدوات التي تساعدك على إدارة سيرفر ماين كرافت على Mightycraft ومراقبته وتوسيع إمكانياته."
     },
     "careers": {
       "title": "الوظائف: انضم إلى فريق الدعم",
-      "description": "انضم إلى فريق دعم MCServerHost وساعد أصحاب سيرفرات ماين كرافت. نوفر لك ساعات عمل مرنة، والعمل عن بعد، واستضافة سيرفر مجانية."
+      "description": "انضم إلى فريق دعم Mightycraft وساعد أصحاب سيرفرات ماين كرافت. نوفر لك ساعات عمل مرنة، والعمل عن بعد، واستضافة سيرفر مجانية."
     },
     "email": {
       "title": "استضافة البريد الإلكتروني ومرحل SMTP",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "سياسة الاسترداد",
-      "description": "متى تسترد MCServerHost الدفعة، وكيف يعمل رصيد خفض الباقة، وماذا يحدث للخدمة المعلقة."
+      "description": "متى تسترد Mightycraft الدفعة، وكيف يعمل رصيد خفض الباقة، وماذا يحدث للخدمة المعلقة."
     },
     "contact": {
       "title": "التواصل معنا",
-      "description": "كيف تتواصل مع MCServerHost والشركة التي تقف وراءها."
+      "description": "كيف تتواصل مع Mightycraft والشركة التي تقف وراءها."
     },
     "tos": {
       "title": "شروط الخدمة",
-      "description": "شروط خدمة MCServerHost، وتشمل الحسابات والاستضافة والفوترة والاستخدام المقبول وتوفر الخدمة."
+      "description": "شروط خدمة Mightycraft، وتشمل الحسابات والاستضافة والفوترة والاستخدام المقبول وتوفر الخدمة."
     },
     "privacy": {
       "title": "سياسة الخصوصية",
-      "description": "كيف تجمع MCServerHost بيانات الحساب والفوترة والخدمة وتستخدمها وتحميها."
+      "description": "كيف تجمع Mightycraft بيانات الحساب والفوترة والخدمة وتستخدمها وتحميها."
     },
     "login": {
       "title": "تسجيل الدخول",
-      "description": "سجل الدخول إلى MCServerHost."
+      "description": "سجل الدخول إلى Mightycraft."
     },
     "signup": {
       "title": "إنشاء حساب",
-      "description": "أنشئ حسابا في MCServerHost وأطلق أول سيرفر لك."
+      "description": "أنشئ حسابا في Mightycraft وأطلق أول سيرفر لك."
     },
     "forgot-password": {
       "title": "نسيت كلمة المرور",
-      "description": "أعد تعيين كلمة مرور MCServerHost."
+      "description": "أعد تعيين كلمة مرور Mightycraft."
     },
     "reset-password": {
       "title": "إعادة تعيين كلمة المرور",
-      "description": "اختر كلمة مرور جديدة لحسابك في MCServerHost."
+      "description": "اختر كلمة مرور جديدة لحسابك في Mightycraft."
     },
     "verify-email": {
       "title": "التحقق من البريد الإلكتروني",
-      "description": "أكد عنوان بريدك الإلكتروني في MCServerHost."
+      "description": "أكد عنوان بريدك الإلكتروني في Mightycraft."
     },
     "servers": {
       "title": "السيرفرات",
-      "description": "سيرفراتك على MCServerHost."
+      "description": "سيرفراتك على Mightycraft."
     },
     "account": {
       "title": "منطقة العملاء",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "الدعم",
-      "description": "تذاكر دعم MCServerHost."
+      "description": "تذاكر دعم Mightycraft."
     },
     "support-tickets": {
       "title": "التذاكر | الدعم",
-      "description": "تذاكر دعم MCServerHost الخاصة بك."
+      "description": "تذاكر دعم Mightycraft الخاصة بك."
     },
     "support-new": {
       "title": "تذكرة جديدة | الدعم",
-      "description": "افتح تذكرة دعم في MCServerHost."
+      "description": "افتح تذكرة دعم في Mightycraft."
     },
     "support-priority": {
       "title": "الدعم ذو الأولوية لسيرفرات ماين كرافت",
-      "description": "أضف الدعم ذا الأولوية إلى حسابك في MCServerHost. تتقدم تذاكرك إلى مقدمة الطابور، لكل سيرفر ماين كرافت في الحساب."
+      "description": "أضف الدعم ذا الأولوية إلى حسابك في Mightycraft. تتقدم تذاكرك إلى مقدمة الطابور، لكل سيرفر ماين كرافت في الحساب."
     },
     "not-found": {
       "title": "الصفحة غير موجودة",
-      "description": "هذه الصفحة غير موجودة في MCServerHost."
+      "description": "هذه الصفحة غير موجودة في Mightycraft."
     },
     "query": {
       "community": "المجتمع",

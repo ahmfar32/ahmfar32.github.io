@@ -30,7 +30,7 @@
     "joinMobile": "Join",
     "dismiss": "Dismiss banner"
   },
-  "logoAlt": "MCServerHost",
+  "logoAlt": "Mightycraft",
   "router": {
     "loading": "Loading…",
     "backToHome": "Back to home"
@@ -80,7 +80,7 @@
   "footer": {
     "tagline": "Premium Minecraft server hosting with exceptional performance, reliability, and 24/7 support.",
     "allRightsReserved": "All rights reserved.",
-    "tradingName": "MCServerHost is a trading name of Coritan LLC.",
+    "tradingName": "Mightycraft is a trading name of Coritan LLC.",
     "languages": "Languages",
     "sections": {
       "services": "Services",
@@ -122,10 +122,10 @@
     }
   },
   "seo": {
-    "ogImageAlt": "MCServerHost: Minecraft server hosting that just works",
+    "ogImageAlt": "Mightycraft: Minecraft server hosting that just works",
     "home": {
       "title": "Mightycraft:ServerHost",
-      "description": "MCServerHost gives you a free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel."
+      "description": "Mightycraft gives you a free Minecraft server and paid plans from 2 GB to 64 GB, with DDoS protection, instant setup and a full control panel."
     },
     "products": {
       "title": "Minecraft Server Hosting Plans",
@@ -137,7 +137,7 @@
     },
     "status": {
       "title": "System Status",
-      "description": "Check live load, memory and disk use for every MCServerHost node, grouped by location, and read any incident that is open."
+      "description": "Check live load, memory and disk use for every Mightycraft node, grouped by location, and read any incident that is open."
     },
     "community": {
       "title": "Minecraft Community",
@@ -169,11 +169,11 @@
     },
     "downloads": {
       "title": "Downloads",
-      "description": "Download the MCSH plugin and other tools that help you manage, monitor and extend your Minecraft server on MCServerHost."
+      "description": "Download the MCSH plugin and other tools that help you manage, monitor and extend your Minecraft server on Mightycraft."
     },
     "careers": {
       "title": "Careers",
-      "description": "Join the MCServerHost support team and help Minecraft server owners. We offer flexible hours, remote work and free server hosting."
+      "description": "Join the Mightycraft support team and help Minecraft server owners. We offer flexible hours, remote work and free server hosting."
     },
     "email": {
       "title": "Email Hosting and SMTP Relay",
@@ -185,43 +185,43 @@
     },
     "refund-policy": {
       "title": "Refund Policy",
-      "description": "When MCServerHost refunds a payment, how downgrade credit works, and what happens to a suspended service."
+      "description": "When Mightycraft refunds a payment, how downgrade credit works, and what happens to a suspended service."
     },
     "contact": {
       "title": "Contact",
-      "description": "How to reach MCServerHost, and the company behind it."
+      "description": "How to reach Mightycraft, and the company behind it."
     },
     "tos": {
       "title": "Terms of Service",
-      "description": "The MCServerHost terms of service, covering accounts, hosting, billing, acceptable use and availability."
+      "description": "The Mightycraft terms of service, covering accounts, hosting, billing, acceptable use and availability."
     },
     "privacy": {
       "title": "Privacy Policy",
-      "description": "How MCServerHost collects, uses and protects account, billing and service data."
+      "description": "How Mightycraft collects, uses and protects account, billing and service data."
     },
     "login": {
       "title": "Log in",
-      "description": "Sign in to MCServerHost."
+      "description": "Sign in to Mightycraft."
     },
     "signup": {
       "title": "Create account",
-      "description": "Create an MCServerHost account and deploy your first server."
+      "description": "Create an Mightycraft account and deploy your first server."
     },
     "forgot-password": {
       "title": "Forgot password",
-      "description": "Reset your MCServerHost password."
+      "description": "Reset your Mightycraft password."
     },
     "reset-password": {
       "title": "Reset password",
-      "description": "Choose a new MCServerHost password."
+      "description": "Choose a new Mightycraft password."
     },
     "verify-email": {
       "title": "Verify email",
-      "description": "Confirm your MCServerHost email address."
+      "description": "Confirm your Mightycraft email address."
     },
     "servers": {
       "title": "Servers",
-      "description": "Your MCServerHost servers."
+      "description": "Your Mightycraft servers."
     },
     "account": {
       "title": "Client Area",
@@ -241,23 +241,23 @@
     },
     "support": {
       "title": "Support",
-      "description": "MCServerHost support tickets."
+      "description": "Mightycraft support tickets."
     },
     "support-tickets": {
       "title": "Tickets | Support",
-      "description": "Your MCServerHost support tickets."
+      "description": "Your Mightycraft support tickets."
     },
     "support-new": {
       "title": "New ticket | Support",
-      "description": "Open a MCServerHost support ticket."
+      "description": "Open a Mightycraft support ticket."
     },
     "support-priority": {
       "title": "Priority Support for Minecraft Servers",
-      "description": "Add Priority Support to your MCServerHost account. Your tickets go to the front of the queue, for every Minecraft server on the account."
+      "description": "Add Priority Support to your Mightycraft account. Your tickets go to the front of the queue, for every Minecraft server on the account."
     },
     "not-found": {
       "title": "Page not found",
-      "description": "That MCServerHost page does not exist."
+      "description": "That Mightycraft page does not exist."
     },
     "query": {
       "community": "Community",
