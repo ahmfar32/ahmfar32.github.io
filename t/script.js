@@ -2,6 +2,10 @@
 "use strict";
 if(window.__ctTrack)return;
 window.__ctTrack=1;
+// The static demo (GitHub Pages, or a local copy) has no /t backend. Reporting
+// would only fill the console with 404s, so the beacon stays off there.
+var DEMO_HOST=/(^|\.)github\.io$/i.test(location.hostname)||location.hostname==="localhost"||location.hostname==="127.0.0.1"||location.hostname==="";
+if(DEMO_HOST)return;
 var T=(function(){
   try{
     var n=document.querySelector('script[src*="/t/script.js"]');

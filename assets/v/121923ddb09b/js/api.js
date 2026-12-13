@@ -5,6 +5,10 @@
 
 
 
+// Mightycraft's browser-local backend. It must be evaluated before anything
+// talks to the API: it answers `/api/v1/orgs/mcserverhost/*` from localStorage
+// and replaces the Wings console socket, so GitHub Pages can run the panel.
+import'./lib/mock-backend.js';
 import{getToken,getRefreshToken,setTokens,clearTokens,endSupportSession,isImpersonated,supportSessionCustomerId}from'./auth.js';
 import{isStaffLoggedIn}from'./staff-auth.js';
 import{useT}from'./lib/i18n.js';
