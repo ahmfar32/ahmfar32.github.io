@@ -151,7 +151,7 @@ function createServer(db, user, options = {}) {
     pricingId: options.pricingId ?? (product?.metadata?.free_tier ? 401 : 459),
     planName: options.planLabel || product?.name || 'Free',
     productSlug: product?.slug || 'mcs-minecraft-cx-free',
-    free: Boolean(options.complimentary) || Boolean(product?.metadata?.free_tier),
+    free: Boolean(product?.metadata?.free_tier),
     ramMb: numbers.ramMb,
     vcpu: numbers.vcpu,
     diskMb: numbers.diskMb,
@@ -165,10 +165,11 @@ function createServer(db, user, options = {}) {
     description: options.description || 'A Mightycraft demo server.',
     power: 'running',
     startedAt: Date.now(),
-    sleepPolicy: 'free',
+    sleepPolicy: product?.metadata?.free_tier ? 'free' : 'none',
     createdAt,
     updatedAt: createdAt,
     gift: Boolean(options.gift),
+    comped: Boolean(options.complimentary),
   };
   db.servers.push(server);
   db.files[uuid] = initialFiles(server);
@@ -231,14 +232,14 @@ function seedIfNeeded(db) {
       name: 'Mightycraft Elite',
       hostname: 'Mightycraft Elite',
       subdomain: 'mightcraft',
-      productId: 146,
-      pricingId: 432,
+      productId: 155,
+      pricingId: 459,
       planLabel: 'Mightycraft Elite',
       complimentary: true,
       locationId: 1,
       specialization: 'minecraft-paper',
       version: '1.21.4',
-      description: 'The 16 GB Mightycraft Elite plan, free for this Mightycraft account.',
+      description: 'The 64 GB Mightycraft Elite plan, free for this Mightycraft account.',
       gift: true,
     });
     db.seeded = true;
@@ -264,6 +265,30 @@ function seedIfNeeded(db) {
   }
 }
 
+/** Repair servers saved by an older demo build: a comped plan is not the free tier. */
+function normaliseServers(db) {
+  for (const server of db.servers) {
+    const product = findProduct(server.productId);
+    server.free = Boolean(product?.metadata?.free_tier);
+    server.sleepPolicy = server.free ? 'free' : 'none';
+    if (server.gift) server.comped = true;
+    // The first demo seed was 16 GB. Anyone who still has it gets the best
+    // plan instead, without touching a server they created themselves.
+    if (String(server.uuid) === DEMO_UUID && String(server.productId) === '146') {
+      const best = findProduct(155);
+      const numbers = planNumbers(best);
+      server.productId = 155;
+      server.pricingId = 459;
+      server.planName = 'Mightycraft Elite';
+      server.productSlug = best?.slug || server.productSlug;
+      server.ramMb = numbers.ramMb;
+      server.vcpu = numbers.vcpu;
+      server.diskMb = numbers.diskMb;
+      server.description = 'The 64 GB Mightycraft Elite plan, free for this Mightycraft account.';
+    }
+  }
+}
+
 function loadDb() {
   const stored = readStored();
   const db = stored && stored.version === DB_VERSION ? stored : freshDb();
@@ -273,6 +298,7 @@ function loadDb() {
   db.tokens = db.tokens && typeof db.tokens === 'object' ? db.tokens : {};
   db.seq = db.seq && typeof db.seq === 'object' ? db.seq : { user: 1000, service: 5000 };
   seedIfNeeded(db);
+  normaliseServers(db);
   // A power transition left behind by a reload settles to its end state.
   for (const server of db.servers) {
     if (server.power === 'starting' || server.power === 'restarting') server.power = 'running';
@@ -453,6 +479,7 @@ function toServiceRow(server) {
     permissions: ['*'],
     sleep_policy: server.sleepPolicy,
     is_free: server.free,
+    comped: Boolean(server.gift) || Boolean(server.comped),
     description: server.description,
     location_name: server.locationName,
     node_name: server.nodeName,

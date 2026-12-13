@@ -1134,7 +1134,7 @@ function PlanWidget({ uuid, server, onChanged, upgradeAsk = 0, upgradeFrom = '' 
       billing?.org_pricing_id,
       serviceTier(billing),
       onFree ? billingPeriod : (billing?.billing_cycle || 'monthly'),
-    );
+    ).map((row) => (billing?.comped ? { ...row, price: 0, monthly: 0 } : row));
   // The card is drawn whole from the first frame, with bars where the plans
   // will be, so what arrives changes words and not boxes.
   const loading = ladder == null || (items == null && listing);
