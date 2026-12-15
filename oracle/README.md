@@ -2,17 +2,22 @@
 
 الهدف: السيرفر الحقيقي يشتغل على VM مجانية دائمة، وجهازك يتقفل تماماً. الموقع والـ API على Cloudflare Workers + D1، والملفات/السكربتات على GitHub.
 
-## 1) اعمل VM
+## 1) جيب الـ VM منين؟
 
-1. سجّل في Oracle Cloud (Always Free).
-2. Create VM instance:
+افتح: https://www.oracle.com/cloud/free/ واعمل **Sign Up**.  
+الموقع هيطلب بطاقة ائتمان/خصم للتحقق من الهوية، لكن غالباً مفيش خصم طالما مش ترقّي الحساب. بعد التسجيل:
+
+1. اختار **Home Region** قريب منك (مثلاً Frankfurt أو London). ملاحظة: الـ Home Region مش ممكن يتغيّر بعد كده، والـ Always Free بيتعمل فيه فقط.
+2. من القائمة: **Compute → Instances → Create instance**.
+3. Create VM instance:
    - Image: Ubuntu 24.04
-   - Shape: VM.Standard.A1.Flex (ARM) — 4 OCPU / 24 GB مجاني
-   - Boot volume: 50 GB
+   - Shape: VM.Standard.A1.Flex (ARM) — 2 OCPU / 12 GB (حد Always Free)
+   - Boot volume: 50 GB (داخل الـ 200 GB المجانية)
 3. في **Ingress Rules** للـ subnet، افتح:
    - TCP `25565` من `0.0.0.0/0`
    - UDP `25565` من `0.0.0.0/0`
-4. حمّل الـ SSH private key وادخل:
+4. لو ظهر `Out of host capacity`، جرّب Availability Domain تاني أو جرّب بعد ساعات. ده شائع في الـ ARM المجاني.
+5. حمّل الـ SSH private key وادخل:
    ```bash
    ssh -i key.key ubuntu@IP_OF_VM
    ```
