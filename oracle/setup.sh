@@ -87,6 +87,11 @@ if [ ! -x "$ROOT/tools/cloudflared" ]; then
   chmod +x "$ROOT/tools/cloudflared"
 fi
 
+echo "==> allow the console bridge to restart Minecraft without a password"
+printf '%s\n' 'ubuntu ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart mightycraft-minecraft, /usr/bin/systemctl stop mightycraft-minecraft, /usr/bin/systemctl start mightycraft-minecraft' \
+  | sudo tee /etc/sudoers.d/mightycraft >/dev/null
+sudo chmod 440 /etc/sudoers.d/mightycraft
+
 echo "==> systemd units"
 for unit in mightycraft-firewall mightycraft-minecraft mightycraft-console mightycraft-cftunnel; do
   curl -fL --retry 3 -o "/tmp/${unit}.service" "$RAW/systemd/${unit}.service"

@@ -378,7 +378,7 @@ const server=http.createServer(async (req,res)=>{
           try{ await rcon('stop'); }catch{}
           await new Promise(r=>setTimeout(r,5000));
           const ps='bash';
-          require('child_process').spawn(ps,['-lc','systemctl restart mightycraft-minecraft'],{detached:true,stdio:'ignore'}).unref();
+          require('child_process').spawn(ps,['-lc','sudo -n systemctl restart mightycraft-minecraft'],{detached:true,stdio:'ignore'}).unref();
         }
         return json(res,200,{ok:true,path:String(body.path||''),size:content.length,restart_required:restartRequired,results});
       }
@@ -406,7 +406,7 @@ const server=http.createServer(async (req,res)=>{
             await new Promise(r=>setTimeout(r,6000));
           }
           const ps='bash';
-          require('child_process').spawn(ps,['-lc','systemctl restart mightycraft-minecraft'],{detached:true,stdio:'ignore'}).unref();
+          require('child_process').spawn(ps,['-lc','sudo -n systemctl restart mightycraft-minecraft'],{detached:true,stdio:'ignore'}).unref();
           return json(res,200,{ok:true,signal,status:'starting'});
         }
         return json(res,422,{error:'unknown signal'});
