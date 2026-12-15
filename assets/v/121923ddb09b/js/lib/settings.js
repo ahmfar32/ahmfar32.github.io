@@ -32,8 +32,14 @@ export function hostedParts(server) {
     .trim()
     .toLowerCase()
     .replace(/\.$/, '');
-  if (sub && base) {
-    return { subdomain: sub, base_domain: base, fqdn: `${sub}.${base}` };
+  // A server whose join address is a real external host (a tunnel or a custom
+  // address) shows that address instead of the synthetic <sub>.<base> name.
+  const composed = sub && base ? `${sub}.${base}` : '';
+  if (join && composed && join !== composed) {
+    return { subdomain: sub, base_domain: '', fqdn: join };
+  }
+  if (composed) {
+    return { subdomain: sub, base_domain: base, fqdn: composed };
   }
   if (join) {
     const parsed = splitFqdn(join);

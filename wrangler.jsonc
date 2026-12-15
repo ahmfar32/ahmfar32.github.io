@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "mightycraft",
+  "main": "server/worker.js",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mightycraft",
+      "database_id": "304257f5-867e-4a29-a3d1-f49c3cfa7f3d"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

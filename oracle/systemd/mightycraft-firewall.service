@@ -1,0 +1,13 @@
+[Unit]
+Description=Mightycraft inbound firewall rules
+Before=mightycraft-minecraft.service
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/bash -lc 'iptables -C INPUT -p tcp --dport 25565 -j ACCEPT 2>/dev/null || iptables -I INPUT -p tcp --dport 25565 -j ACCEPT; iptables -C INPUT -p udp --dport 25565 -j ACCEPT 2>/dev/null || iptables -I INPUT -p udp --dport 25565 -j ACCEPT; iptables -C INPUT -p tcp --dport 25575 ! -i lo -j DROP 2>/dev/null || iptables -I INPUT -p tcp --dport 25575 ! -i lo -j DROP; iptables -C INPUT -p tcp --dport 8788 ! -i lo -j DROP 2>/dev/null || iptables -I INPUT -p tcp --dport 8788 ! -i lo -j DROP'
+
+[Install]
+WantedBy=multi-user.target

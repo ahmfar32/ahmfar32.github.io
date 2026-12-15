@@ -1,0 +1,20 @@
+[Unit]
+Description=Mightycraft authenticated console bridge
+After=network-online.target mightycraft-minecraft.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/mightycraft
+Environment=MIGHTY_ROOT=/home/ubuntu/mightycraft
+Environment=MIGHTY_CONSOLE_TOKEN=mct_25802580_mighty_real_console
+ExecStart=/usr/bin/node /home/ubuntu/mightycraft/console.cjs
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/ubuntu/mightycraft/logs/console.out.log
+StandardError=append:/home/ubuntu/mightycraft/logs/console.err.log
+
+[Install]
+WantedBy=multi-user.target

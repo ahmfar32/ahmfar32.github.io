@@ -1,0 +1,19 @@
+[Unit]
+Description=Mightycraft Paper 26.4 Minecraft server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/home/ubuntu/mightycraft/server
+Environment=JAVA_HOME=/opt/java
+ExecStart=/opt/java/bin/java -Xms1G -Xmx4G -XX:+UseG1GC -jar paper.jar nogui
+Restart=always
+RestartSec=10
+StandardOutput=append:/home/ubuntu/mightycraft/server/auto.log
+StandardError=append:/home/ubuntu/mightycraft/server/auto.err.log
+
+[Install]
+WantedBy=multi-user.target

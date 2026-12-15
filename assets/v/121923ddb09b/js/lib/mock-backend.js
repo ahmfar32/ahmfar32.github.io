@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Mightycraft demo backend.
  *
  * GitHub Pages serves static files only: it cannot run PHP, a database or a
@@ -23,13 +23,42 @@ const DB_VERSION = 1;
 const ORG_PATH = '/api/v1/orgs/mcserverhost';
 const BASE_DOMAIN = 'mightycraft.gg';
 const MB = 1024 * 1024;
+// This module is also the server's API (see `server/backend.js`). There the
+// shim answers `/api`; in a browser it only answers it on the static hosts,
+// where no server exists. On the Cloudflare deployment the real backend does.
+const SERVER_SIDE = globalThis.__MIGHTY_SERVER === true;
+const STATIC_HOSTS = /(^|\.)github\.io$|^(localhost|127\.0\.0\.1|\[::1\]|::1)$/i;
+const INTERCEPT_API = SERVER_SIDE
+  || (typeof location !== 'undefined' && STATIC_HOSTS.test(location.hostname));
 const DEMO_EMAIL = 'mightmess150@gmail.com';
 const DEMO_PASSWORD = '25802580';
 const DEMO_USERNAME = 'MightyAdmin';
 const DEMO_UUID = 'd3f1a2b4-5c6d-4e7f-8a9b-0c1d2e3f4a5b';
+// The address of the real Paper server that runs outside Cloudflare. On the
+// Cloudflare Worker this is published by the cloud VM into D1; the fallback is
+// for the static/local clone.
+const REAL_JOIN_ADDRESS = globalThis.__MIGHTY_JOIN_ADDRESS || 'cheerleader-destined.tun.ply.gg';
+const REAL_CONSOLE_URL = 'wss://adjacent-cables-predictions-outdoors.trycloudflare.com';
+const REAL_CONSOLE_TOKEN = 'mct_25802580_mighty_real_console';
+const DEMO_SERVER = {
+  uuid: DEMO_UUID,
+  name: 'Mightycraft Elite',
+  hostname: 'Mightycraft Elite',
+  subdomain: 'mightcraft',
+  productId: 155,
+  pricingId: 459,
+  planLabel: 'Mightycraft Elite',
+  complimentary: true,
+  locationId: 1,
+  specialization: 'minecraft-paper',
+  version: '26.4',
+  joinAddress: REAL_JOIN_ADDRESS,
+  description: 'A real Paper 26.4 server, 64 GB Mightycraft Elite plan, free for this Mightycraft account.',
+  gift: true,
+};
 const WRITE_AT_HEADER = 'Coritan-Wrote-At';
 
-/* ── storage ─────────────────────────────────────────────────────────── */
+/* â”€â”€ storage â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function storage() {
   try {
@@ -67,7 +96,7 @@ function hashContent(text) {
   return `h${value.length.toString(36)}${h.toString(36)}`;
 }
 
-/* ── default server content ──────────────────────────────────────────── */
+/* â”€â”€ default server content â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 const SERVER_PROPERTIES = `#Minecraft server properties
 #Mightycraft demo server - served from your browser
@@ -102,7 +131,7 @@ function initialFiles(server) {
   };
 }
 
-/* ── seed ────────────────────────────────────────────────────────────── */
+/* â”€â”€ seed â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function freshDb() {
   return {
@@ -146,7 +175,7 @@ function createServer(db, user, options = {}) {
     hostname: options.hostname || options.name || 'My Server',
     subdomain,
     baseDomain: BASE_DOMAIN,
-    joinAddress: `${subdomain}.${BASE_DOMAIN}`,
+    joinAddress: options.joinAddress || `${subdomain}.${BASE_DOMAIN}`,
     productId: product?.id ?? 135,
     pricingId: options.pricingId ?? (product?.metadata?.free_tier ? 401 : 459),
     planName: options.planLabel || product?.name || 'Free',
@@ -160,7 +189,7 @@ function createServer(db, user, options = {}) {
     locationCode: location.code,
     nodeName: `mighty-${location.code}-01`,
     specialization: options.specialization || 'minecraft-paper',
-    version: options.version || '1.21.4',
+    version: options.version || '26.4',
     edition: 'java',
     description: options.description || 'A Mightycraft demo server.',
     power: 'running',
@@ -227,21 +256,7 @@ function seedIfNeeded(db) {
       created_at: nowIso(),
     };
     db.users.push(user);
-    createServer(db, user, {
-      uuid: DEMO_UUID,
-      name: 'Mightycraft Elite',
-      hostname: 'Mightycraft Elite',
-      subdomain: 'mightcraft',
-      productId: 155,
-      pricingId: 459,
-      planLabel: 'Mightycraft Elite',
-      complimentary: true,
-      locationId: 1,
-      specialization: 'minecraft-paper',
-      version: '1.21.4',
-      description: 'The 64 GB Mightycraft Elite plan, free for this Mightycraft account.',
-      gift: true,
-    });
+    createServer(db, user, DEMO_SERVER);
     db.seeded = true;
   }
   // A database from an older run may have lost the demo account; the servers
@@ -318,7 +333,7 @@ function save() {
   }
 }
 
-/* ── small helpers ───────────────────────────────────────────────────── */
+/* â”€â”€ small helpers â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function lower(value) {
   return String(value || '').toLowerCase();
@@ -413,7 +428,7 @@ function requireUser(init) {
   return user;
 }
 
-/* ── service / server projections ────────────────────────────────────── */
+/* â”€â”€ service / server projections â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function toServiceRow(server) {
   const join = server.joinAddress;
@@ -554,7 +569,7 @@ function refreshUpdated(server) {
   save();
 }
 
-/* ── console simulation ──────────────────────────────────────────────── */
+/* â”€â”€ console simulation â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 const consoleHistory = new Map();
 const openSockets = new Map();
@@ -562,8 +577,8 @@ const openSockets = new Map();
 function consoleLines(uuid) {
   if (!consoleHistory.has(uuid)) {
     consoleHistory.set(uuid, [
-      '[Mightycraft] Demo backend: this console is simulated in your browser.',
-      '[Mightycraft] Commands, power buttons and files work; no Minecraft process runs on GitHub Pages.',
+      '[Mightycraft] This panel is simulated; commands and files are demo actions.',
+      `[Mightycraft] The real Paper ${DEMO_SERVER.version} server is online at ${REAL_JOIN_ADDRESS}.`,
     ]);
   }
   return consoleHistory.get(uuid);
@@ -814,7 +829,7 @@ class DemoConsoleSocket {
   removeEventListener() {}
 }
 
-/* ── storefront shapes ───────────────────────────────────────────────── */
+/* â”€â”€ storefront shapes â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 const SOFTWARE = [
   { slug: 'minecraft-paper', name: 'Paper', description: 'A high-performance Spigot fork. The recommended choice for plugins and survival servers.', group: 'recommended', family: 'paper', mcjars: 'PAPER', edition: 'java', icon: 'https://s3.mcjars.app/icons/paper.png', color: '#444444', versioned: true },
@@ -864,18 +879,20 @@ function specializationRow(item) {
 }
 
 const VERSIONS = [
-  '1.21.4', '1.21.3', '1.21.1', '1.20.6', '1.20.4', '1.20.1', '1.19.4', '1.18.2', '1.16.5', '1.12.2', '1.8.9',
+  '26.4', '26.3', '26.2', '26.1',
+  '1.21.11', '1.21.9', '1.21.8', '1.21.7', '1.21.6', '1.21.5', '1.21.4', '1.21.3', '1.21.1',
+  '1.20.6', '1.20.4', '1.20.1', '1.19.4', '1.18.2', '1.16.5', '1.12.2', '1.8.9',
 ];
 
 function versionRows() {
   return VERSIONS.map((name, index) => ({
     version_id: name,
     name,
-    required_java: index < 4 ? 21 : 17,
+    required_java: index < 12 ? 25 : 21,
     supported: true,
     build_number: 1,
-    recommended_runtime_name: index < 4 ? 'Java 25' : 'Java 17',
-    recommended_runtime_slug: index < 4 ? 'java-25' : 'java-17',
+    recommended_runtime_name: index < 12 ? 'Java 25' : 'Java 21',
+    recommended_runtime_slug: index < 12 ? 'java-25' : 'java-21',
   }));
 }
 
@@ -947,11 +964,13 @@ const STATUS_NODES = LOCATIONS.map((loc, index) => ({
   queued_starts: 0,
 }));
 
-/* ── WebSocket replacement ───────────────────────────────────────────── */
+/* â”€â”€ WebSocket replacement â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function installWebSocket() {
   const Native = window.WebSocket;
   if (!Native || Native.__mightycraftDemo) return;
+  // Workers have no browser WebSocket constructor; the console socket only
+  // exists in the panel, so there is nothing to replace on the server.
   function DemoWebSocket(url, protocols) {
     if (typeof url === 'string' && url.includes('/t/session')) return new DemoConsoleSocket(url);
     return protocols === undefined ? new Native(url) : new Native(url, protocols);
@@ -964,7 +983,7 @@ function installWebSocket() {
   window.WebSocket = DemoWebSocket;
 }
 
-/* ── Turnstile without Cloudflare ────────────────────────────────────── */
+/* â”€â”€ Turnstile without Cloudflare â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function installTurnstile() {
   if (window.turnstile) return;
@@ -1004,16 +1023,17 @@ function installTurnstile() {
   };
 }
 
-/* ── demo badge ──────────────────────────────────────────────────────── */
+/* â”€â”€ demo badge â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function installBadge() {
+  if (typeof document === 'undefined' || !document?.body) return;
   const add = () => {
     if (document.getElementById('mc-demo-badge')) return;
     const path = window.location.pathname;
     if (!/^\/(servers|services|account|checkout|login|signup)/.test(path)) return;
     const badge = document.createElement('div');
     badge.id = 'mc-demo-badge';
-    badge.textContent = 'Mightycraft demo · servers are simulated';
+    badge.textContent = 'Mightycraft demo - Elite server runs on a real Paper backend';
     badge.style.cssText = [
       'position:fixed', 'left:14px', 'bottom:14px', 'z-index:2147483000',
       'padding:7px 11px', 'border-radius:999px', 'pointer-events:none',
@@ -1028,7 +1048,7 @@ function installBadge() {
   else add();
 }
 
-/* ── routes ──────────────────────────────────────────────────────────── */
+/* â”€â”€ routes â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function parseBody(init) {
   if (!init || init.body == null) return {};
@@ -1183,7 +1203,7 @@ function routeAuth(rel, method, query, body, init) {
         created_at: nowIso(),
         last_seen_at: nowIso(),
         ip_address: '127.0.0.1',
-        user_agent: navigator.userAgent,
+        user_agent: globalThis.navigator?.userAgent || 'mightycraft',
         current: true,
       }],
     });
@@ -1253,8 +1273,8 @@ function routeStorefront(rel, method, query, body, init) {
       effective_stop_command: 'stop',
       versioned: item.versioned,
       versions: versionRows(),
-      current_version: '1.21.4',
-      defaults: { software_version: '1.21.4', runtime_template_slug: 'java-25' },
+      current_version: '26.4',
+      defaults: { software_version: '26.4', runtime_template_slug: 'java-25' },
       runtimes: [{ slug: 'java-25', name: 'Java 25', java: 25 }, { slug: 'java-21', name: 'Java 21', java: 21 }, { slug: 'java-17', name: 'Java 17', java: 17 }],
     });
   }
@@ -1322,7 +1342,7 @@ function routeStorefront(rel, method, query, body, init) {
       complimentary: free,
       locationId: config.location_id,
       specialization: config.specialization_slug || 'minecraft-paper',
-      version: config.software_version || '1.21.4',
+      version: config.software_version || '26.4',
       description: config.description || '',
       gift,
     });
@@ -1474,6 +1494,8 @@ function routePortal(rel, method, query, body, init) {
     if (tail === 'keep' && method === 'POST') return ok({ ok: true });
 
     if (tail === 'websocket' && method === 'GET') {
+      // The comped real server drives the actual Paper process: route its panel console to the live RCON bridge.
+      if (server.uuid === DEMO_UUID && REAL_CONSOLE_URL) return ok({ socket: REAL_CONSOLE_URL, token: REAL_CONSOLE_TOKEN });
       return ok({ socket: '/t/session', token: server.uuid });
     }
 
@@ -1486,8 +1508,11 @@ function routePortal(rel, method, query, body, init) {
     if (tail === 'subdomain' && method === 'PATCH') {
       const next = slugify(body.subdomain);
       if (!next) fail(422, 'Choose a subdomain with letters, digits or dashes.');
+      const previous = `${server.subdomain}.${server.baseDomain}`;
       server.subdomain = uniqueSubdomain({ servers: db.servers.filter((row) => row.uuid !== server.uuid) }, next);
-      server.joinAddress = `${server.subdomain}.${server.baseDomain}`;
+      // Only rename the join address when it is the generated subdomain one;
+      // an external tunnel/custom address stays as it is.
+      if (server.joinAddress === previous) server.joinAddress = `${server.subdomain}.${server.baseDomain}`;
       refreshUpdated(server);
       return ok({ subdomain: server.subdomain, base_domain: server.baseDomain, join_address: server.joinAddress, fqdn: server.joinAddress });
     }
@@ -1602,7 +1627,7 @@ function routePortal(rel, method, query, body, init) {
       return ok({
         versions: versionRows(),
         current_version: server.version,
-        defaults: { software_version: '1.21.4', runtime_template_slug: 'java-25' },
+        defaults: { software_version: '26.4', runtime_template_slug: 'java-25' },
         runtimes: [{ slug: 'java-25', name: 'Java 25', java: 25 }, { slug: 'java-21', name: 'Java 21', java: 21 }, { slug: 'java-17', name: 'Java 17', java: 17 }],
       });
     }
@@ -1744,7 +1769,7 @@ function gameSettings(server) {
   return out;
 }
 
-/* ── fetch interception ──────────────────────────────────────────────── */
+/* â”€â”€ fetch interception â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 function jsonResponse(status, body) {
   if (status === 204) {
@@ -1794,7 +1819,7 @@ function installFetch() {
     try {
       const raw = typeof input === 'string' ? input : (input?.url || String(input));
       const url = new URL(raw, window.location.href);
-      if (url.origin === window.location.origin && (url.pathname === ORG_PATH || url.pathname.startsWith(`${ORG_PATH}/`))) {
+      if (INTERCEPT_API && url.origin === window.location.origin && (url.pathname === ORG_PATH || url.pathname.startsWith(`${ORG_PATH}/`))) {
         const answer = handle(init?.method || (typeof input === 'object' && input?.method) || 'GET', url, init || {});
         if (answer) return answer;
       }
@@ -1816,7 +1841,7 @@ function installFetch() {
   window.fetch = demoFetch;
 }
 
-/* ── install ─────────────────────────────────────────────────────────── */
+/* â”€â”€ install â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 installTurnstile();
 installWebSocket();
@@ -1824,4 +1849,60 @@ installFetch();
 installBadge();
 save();
 
+/**
+ * The comped Elite server belongs to the demo account, so it is restored when a
+ * saved database has lost it (deleted from the panel, or a database that was
+ * seeded before the 64 GB plan existed). `server/backend.js` calls this on every
+ * request, which keeps the live deployment's account on its best plan.
+ */
+export function ensureDemoAccount() {
+  let changed = false;
+  let user = db.users.find((u) => lower(u.email) === DEMO_EMAIL);
+  if (!user) {
+    db.seq.user += 1;
+    user = {
+      id: db.seq.user,
+      uuid: randomId(),
+      email: DEMO_EMAIL,
+      username: DEMO_USERNAME,
+      password: DEMO_PASSWORD,
+      first_name: 'Mighty',
+      last_name: 'Craft',
+      email_verified: true,
+      has_password: true,
+      root_admin: false,
+      marketing_consent: false,
+      created_at: nowIso(),
+    };
+    db.users.push(user);
+    changed = true;
+  }
+  let demo = db.servers.find((s) => String(s.uuid) === DEMO_UUID);
+  if (!demo) {
+    demo = createServer(db, user, DEMO_SERVER);
+    changed = true;
+  }
+  // Keep the comped server pointed at the real, running server and the newest
+  // version even on databases that were seeded earlier.
+  if (demo) {
+    if (demo.joinAddress !== DEMO_SERVER.joinAddress) {
+      demo.joinAddress = DEMO_SERVER.joinAddress;
+      changed = true;
+    }
+    if (demo.version !== DEMO_SERVER.version) {
+      demo.version = DEMO_SERVER.version;
+      changed = true;
+    }
+    if (demo.hostname !== DEMO_SERVER.hostname) {
+      demo.hostname = DEMO_SERVER.hostname;
+      changed = true;
+    }
+  }
+  if (changed) save();
+  return changed;
+}
+
 export const mockBackend = db;
+
+
+

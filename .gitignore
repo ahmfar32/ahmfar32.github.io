@@ -1,0 +1,19 @@
+.wrangler/
+node_modules/
+*.log
+.DS_Store
+
+# Local real-server runtime files are downloaded/generated on the VM.
+server/jdk/
+server/paper.jar
+server/libraries/
+server/cache/
+server/versions/
+server/.paper/
+server/logs/
+server/session.lock
+state/
+
+# Credentials are never committed.
+oracle/tools/playit.toml
+oracle/data/playit.toml
